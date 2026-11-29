@@ -1,0 +1,266 @@
+{
+ "edition": "pm",
+ "date_short": "11.29 SUN",
+ "title": "오늘의\n국내 이슈\n저녁 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "스페인 조기 총선\n새 법무장관 임명",
+  "hi": "하원 350석",
+  "count": false
+ },
+ "question": "스페인 총선 결과, 어떻게 보세요?",
+ "keywords": [
+  "스페인총선",
+  "법무부장관",
+  "경주산불"
+ ],
+ "issues": [
+  {
+   "region": "경주 산불",
+   "short": "경주 양남면 야산 산불 · 7시간여 만에 주불 진화 · 산림청 자료 기준 진화 완료·산불 단계 해제",
+   "headline": "경주 양남면\n산불\n주불 진화",
+   "ill": {
+    "kind": "icon",
+    "label": "산림청 자료 기준 진화 완료 · 산불 단계 해제"
+   },
+   "icon": [
+    "Evergreen tree",
+    "Helicopter",
+    "Fire engine"
+   ],
+   "motion": "bob",
+   "stat1": "7시간여",
+   "stat1_label": "주불 진화까지 걸린 시간",
+   "stat2": "해제",
+   "stat2_label": "산불 단계 · 산림청 자료 기준",
+   "source": "KTV 국민방송 · KBS 재난포털(산림청 자료)",
+   "hook": {
+    "q": "경주 산불\n큰불 잡혀",
+    "hi": "7시간여 만에",
+    "count": false
+   },
+   "summary": "오늘 새벽 경주 양남면 야산에서 난 산불은 일곱 시간여 만에 큰불이 잡혔습니다. 산림청 자료 기준 진화가 완료돼 산불 단계도 해제됐습니다.",
+   "question": "우리 동네 산불 대비, 되어 있나요?",
+   "keywords": [
+    "경주산불",
+    "산림청"
+   ]
+  },
+  {
+   "region": "스페인 총선",
+   "short": "스페인 조기 총선 · 하원 350명·상원 선출 · 본토 투표 29일 09~20시(현지), 한국 시간 17시~30일 04시",
+   "headline": "스페인\n조기 총선\n오늘 투표",
+   "ill": {
+    "kind": "number",
+    "value": 350,
+    "suffix": "명",
+    "label": "하원 의원 선출 · 상원 의원도 함께 (스페인 내무부)"
+   },
+   "icon": [
+    "Writing hand",
+    "Envelope",
+    "Sun"
+   ],
+   "motion": "sway",
+   "stat1": "350명",
+   "stat1_label": "하원 의원 선출",
+   "stat2": "17시~04시",
+   "stat2_label": "한국 시간 본토 투표 (현지 09~20시)",
+   "source": "스페인 정부·내무부 · 로이터",
+   "hook": {
+    "q": "스페인\n오늘 조기 총선",
+    "hi": "하원 350석",
+    "count": false
+   },
+   "summary": "스페인 조기 총선에서 유권자들은 하원 의원 350명과 상원 의원을 뽑습니다. 본토 기준 우리 시간 오늘 오후 5시부터 내일 새벽 4시까지 투표가 진행됩니다. 어느 정당이 가장 많은 의석을 얻고 연정을 꾸릴 수 있느냐가 볼 대목입니다.",
+   "question": "스페인 총선 결과, 어떻게 보세요?",
+   "keywords": [
+    "스페인총선",
+    "연정"
+   ]
+  },
+  {
+   "region": "법무부 장관",
+   "short": "이 대통령, 27일 이용철 법무부 장관 임명안 재가 · 청와대 29일 발표 · 30일 취임식 예정",
+   "headline": "이용철\n법무장관\n임명",
+   "ill": {
+    "kind": "icon",
+    "label": "27일 재가 · 29일 청와대 발표 · 30일 취임식 예정"
+   },
+   "icon": [
+    "Fountain pen",
+    "Page with curl",
+    "Bookmark"
+   ],
+   "motion": "drive",
+   "stat1": "11/30",
+   "stat1_label": "취임식 예정",
+   "stat2": "석 달여",
+   "stat2_label": "비어 있던 법무부 장관 자리",
+   "source": "연합뉴스(청와대 발표)",
+   "hook": {
+    "q": "법무장관\n석 달 만에 임명",
+    "hi": "30일 취임",
+    "count": false
+   },
+   "summary": "청와대는 이재명 대통령이 지난 27일 이용철 법무부 장관 임명안을 재가했다고 오늘 밝혔습니다. 신임 장관은 새 형사사법체계 정착을 최우선 과제로 꼽았고, 취임식은 내일 열릴 예정입니다.",
+   "question": "새 법무장관에게 바라는 점은?",
+   "keywords": [
+    "법무부장관",
+    "형사사법체계"
+   ]
+  }
+ ],
+ "market": {
+  "date_label": "11/27(금) 정규장 마감 · 일요일 휴장",
+  "headline": "코스피 +4.34%\n코스닥 +8.13%",
+  "headline_short": "코스피 +4.34%, 코스닥 +8.13%",
+  "rows": [
+   {
+    "name": "코스피",
+    "value": 4915.68,
+    "pct": 4.34
+   },
+   {
+    "name": "코스닥",
+    "value": 708.99,
+    "pct": 8.13
+   }
+  ],
+  "note": "11/27 15:30 정규장 종가 · 일요일 휴장 · 원·달러 1,337.9원(서울 15:30)"
+ },
+ "oneliner": "스페인은 투표 중\n법무부는 새 장관",
+ "scripts": [
+  "일요일 국내 증시 휴장. 스페인 조기 총선, 새 법무장관 임명. 오늘 이슈, 핵심만 정리.",
+  "오늘 새벽 경주 양남면 산불, 일곱 시간여 만에 주불 진화. 산불 단계도 해제.",
+  "스페인 조기 총선, 하원 350명과 상원 선출. 우리 시간 오늘 오후 5시부터 내일 새벽 4시까지 투표.",
+  "이재명 대통령, 27일 이용철 법무부 장관 임명안 재가. 청와대 오늘 발표, 취임식은 내일.",
+  "금요일 코스피 4.34퍼센트 오른 4,915.68, 코스닥 8.13퍼센트 오른 708.99 마감. 원·달러 환율 1,337.9원.",
+  "오늘의 한 줄. 스페인은 투표 중, 법무부는 새 장관. 스페인 총선 결과, 어떻게 보세요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-11-29_1700_pm.md",
+  "drive_id": "1jtub10G8hcHTi0NQXQerDemEbUY09cme",
+  "job_id": "cardnews-20261129-1700",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Abacus",
+  "Airplane",
+  "Alarm clock",
+  "Balance scale",
+  "Ballot box with ballot",
+  "Bank",
+  "Bar chart",
+  "Battery",
+  "Bed",
+  "Bell",
+  "Bookmark tabs",
+  "Brain",
+  "Briefcase",
+  "Building construction",
+  "Calendar",
+  "Chains",
+  "Chart decreasing",
+  "Chart increasing",
+  "Cityscape",
+  "Classical building",
+  "Clipboard",
+  "Cloud",
+  "Coin",
+  "Computer disk",
+  "Construction",
+  "Crab",
+  "Credit card",
+  "Crossed swords",
+  "Crown",
+  "Desktop computer",
+  "Dollar banknote",
+  "Droplet",
+  "Ear",
+  "Electric plug",
+  "Eye",
+  "Factory",
+  "Fire",
+  "Flag in hole",
+  "Floppy disk",
+  "Fuel pump",
+  "Gear",
+  "Gem stone",
+  "Globe showing Americas",
+  "Globe showing Asia-Australia",
+  "Globe showing Europe-Africa",
+  "Globe with meridians",
+  "Graduation cap",
+  "Handshake",
+  "Headphone",
+  "High voltage",
+  "Hospital",
+  "Hourglass done",
+  "Hourglass not done",
+  "Hourglass with flowing sand",
+  "Japanese castle",
+  "Laptop",
+  "Locked with key",
+  "Loudspeaker",
+  "Luggage",
+  "Magnifying glass tilted left",
+  "Magnifying glass tilted right",
+  "Maple leaf",
+  "Mechanical arm",
+  "Megaphone",
+  "Memo",
+  "Microscope",
+  "Milky way",
+  "Mobile phone",
+  "Money bag",
+  "Money with wings",
+  "Night with stars",
+  "Office building",
+  "Oil drum",
+  "Open book",
+  "Package",
+  "Page facing up",
+  "Party popper",
+  "Pie chart",
+  "Pill",
+  "Prohibited",
+  "Puzzle piece",
+  "Receipt",
+  "Repeat button",
+  "Robot",
+  "Rocket",
+  "Satellite",
+  "Satellite antenna",
+  "School",
+  "Scroll",
+  "Seedling",
+  "Shield",
+  "Shopping basket",
+  "Shopping cart",
+  "Snowflake",
+  "Sparkles",
+  "Speaking head",
+  "Speech balloon",
+  "Spiral calendar",
+  "Spiral notepad",
+  "Statue of Liberty",
+  "Stethoscope",
+  "Stop button",
+  "Stopwatch",
+  "Teacher",
+  "Tear-off calendar",
+  "Test tube",
+  "Thermometer",
+  "Trophy",
+  "Turkey",
+  "Up arrow",
+  "Up-right arrow",
+  "Video camera",
+  "World map"
+ ]
+}
