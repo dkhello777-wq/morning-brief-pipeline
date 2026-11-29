@@ -36,7 +36,11 @@ def _commons(params, source=""):
         if ii.get("mime") not in ("image/jpeg", "image/png") or min(ii.get("width", 0), ii.get("height", 0)) < 700: continue
         if not FREE.match(lic): continue
         artist = re.sub(r"<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()
-        artist = re.sub(r"\s+", " ", artist)[:40] or "Wikimedia Commons"
+        artist = re.sub(r"\s+", " ", artist)
+        # "No machine-readable author provided. Name~commonswiki assumed (based on copyright claims)." -> "Name"
+        artist = re.sub(r"^No machine-readable author provided\.\s*", "", artist)
+        artist = re.sub(r"~\w+\s+assumed\b.*$", "", artist).strip()
+        artist = artist[:40] or "Wikimedia Commons"
         img = _get(ii.get("thumburl") or ii["url"], timeout=40)
         lic_url = re.sub(r"<[^>]+>", "", md.get("LicenseUrl", {}).get("value", "")).strip()
         meta = {"file": p.get("title", ""), "page": ii.get("descriptionurl", ""), "author": artist, "license": lic,
