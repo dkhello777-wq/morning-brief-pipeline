@@ -1,0 +1,251 @@
+{
+ "edition": "pm",
+ "date_short": "12.05 SAT",
+ "title": "오늘의\n국내 이슈\n저녁 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "미국 주식\n하루 23시간 거래",
+  "hi": "한국시간 월요일 오전부터",
+  "count": false
+ },
+ "question": "밤에도 미국 주식, 직접 사고팔 건가요?",
+ "keywords": [
+  "미국주식",
+  "23시간거래",
+  "방송재허가"
+ ],
+ "issues": [
+  {
+   "region": "미국 23시간 거래",
+   "short": "나스닥·NYSE 아카, 하루 23시간·주 5일 거래 시작 예정 · 현지 12/6(일) 오후 9시 = 한국시간 12/7(월) 오전 11시 · 정규장 시간은 그대로 · NYSE 본장이 아닌 전자거래소 아카 · 증권사별 지원 여부는 확인 필요",
+   "headline": "미국 주식\n하루 23시간\n거래 시작",
+   "ill": {
+    "kind": "number",
+    "value": 23,
+    "suffix": "시간",
+    "label": "나스닥·NYSE 아카 하루 거래 시간 · 주 5일 · 한국시간 12/7(월) 11시 시작 예정"
+   },
+   "icon": [
+    "Crescent moon",
+    "Night with stars",
+    "Owl"
+   ],
+   "motion": "bob",
+   "stat1": "12/7 11시",
+   "stat1_label": "한국시간 시작 예정 (현지 12/6 오후 9시)",
+   "stat2": "주 5일",
+   "stat2_label": "정규장 시간은 그대로",
+   "source": "나스닥 · NYSE 아카 공지",
+   "hook": {
+    "q": "미국 주식\n하루 23시간 거래",
+    "hi": "한국시간 월요일 오전부터",
+    "count": false
+   },
+   "summary": "나스닥과 뉴욕증권거래소 계열 전자거래소 아카가 하루 23시간, 주 5일 거래를 시작합니다. 한국 시간으로 월요일 오전 11시부터입니다. 정규장 시간이 바뀌는 건 아닙니다.",
+   "question": "밤에도 미국 주식, 직접 사고팔 건가요?",
+   "keywords": [
+    "미국주식",
+    "23시간거래"
+   ]
+  },
+  {
+   "region": "로봇 AI",
+   "short": "멀티버스 컴퓨팅, 로봇 제어 모델 '애시' 공개 (12/4) · 회사 자체 시험에서 메모리 8GB 소형 보드에서도 작동 · 시험 결과를 상용 성능으로 일반화하지 않음",
+   "headline": "로봇 AI\n애시\n8GB 보드에서",
+   "ill": {
+    "kind": "number",
+    "value": 8,
+    "suffix": "GB",
+    "label": "소형 보드 메모리 용량 · 개발사 자체 시험 (멀티버스 컴퓨팅 12/4)"
+   },
+   "icon": [
+    "Robot",
+    "Mechanical arm",
+    "Battery"
+   ],
+   "motion": "pulse",
+   "stat1": "8GB",
+   "stat1_label": "소형 보드 메모리 · 개발사 시험",
+   "stat2": "자체 시험",
+   "stat2_label": "상용 성능으로 일반화 안 함",
+   "source": "멀티버스 컴퓨팅 발표 (12/4)",
+   "hook": {
+    "q": "작은 보드에서\n도는 로봇 AI?",
+    "hi": "메모리 8GB",
+    "count": false
+   },
+   "summary": "멀티버스 컴퓨팅이 로봇 제어 모델 애시를 공개했습니다. 회사 시험에서 메모리 8기가바이트짜리 소형 보드에서도 작동했습니다.",
+   "question": "집안 로봇, 언제쯤 쓰게 될까요?",
+   "keywords": [
+    "로봇AI",
+    "멀티버스컴퓨팅"
+   ]
+  },
+  {
+   "region": "방송 재허가",
+   "short": "방송미디어통신위원회, 2027년 지상파·종편·보도채널 재허가·재승인 기본계획 의결 (12/4) · 대상 33개 사업자(방송국 수 아님) · 공적 책임·공정성 심사 비중 확대",
+   "headline": "방송 재허가\n33개 사업자\n공정성 비중↑",
+   "ill": {
+    "kind": "number",
+    "value": 33,
+    "suffix": "개",
+    "label": "2027년 재허가·재승인 대상 방송사업자 · 방송국 수 아님 (방미통위 12/4)"
+   },
+   "icon": [
+    "Television",
+    "Radio",
+    "Balance scale"
+   ],
+   "motion": "sway",
+   "stat1": "33개",
+   "stat1_label": "지상파·종편·보도 사업자",
+   "stat2": "확대",
+   "stat2_label": "공적 책임·공정성 심사 비중",
+   "source": "방송미디어통신위원회 (12/4)",
+   "hook": {
+    "q": "방송 재허가\n심사 바뀐다",
+    "hi": "33개 사업자 대상",
+    "count": false
+   },
+   "summary": "방송미디어통신위원회는 내년 지상파와 종편·보도채널 33개 사업자의 재허가·재승인 기본계획을 의결했습니다. 공적 책임과 공정성 심사 비중이 커집니다.",
+   "question": "방송 공정성 심사 강화, 어떻게 보세요?",
+   "keywords": [
+    "방송재허가",
+    "방미통위"
+   ]
+  }
+ ],
+ "market": {
+  "date_label": "12/4(금) 정규장 마감 · 12/5 토요일 휴장",
+  "headline": "코스피 −5.01%\n코스닥 −5.92%",
+  "headline_short": "코스피 −5.01%, 코스닥 −5.92%",
+  "rows": [
+   {
+    "name": "코스피",
+    "value": 5241.55,
+    "pct": -5.01
+   },
+   {
+    "name": "코스닥",
+    "value": 711.39,
+    "pct": -5.92
+   }
+  ],
+  "note": "토요일 휴장 · 원·달러 주간 마감 1,322.7원(+1.4원) · 전 거래일 대비"
+ },
+ "oneliner": "미국 주식은 밤에도\n방송 심사는 깐깐하게",
+ "scripts": [
+  "미국 주식 야간 거래가 한국 시간 월요일 오전부터 확대됩니다. 오늘 이슈, 핵심만 정리.",
+  "나스닥과 뉴욕증권거래소 계열 아카, 하루 23시간 거래. 한국 시간 월요일 오전 11시부터, 정규장은 그대로.",
+  "멀티버스 컴퓨팅, 로봇 제어 모델 애시 공개. 회사 시험에서 메모리 8기가바이트 소형 보드에서도 작동.",
+  "방송미디어통신위원회, 지상파·종편·보도 33개 사업자 재허가 기본계획 의결. 공정성 심사 비중이 커집니다.",
+  "토요일 국내 증시는 휴장. 어제 코스피는 5.01, 코스닥은 5.92퍼센트 하락. 환율은 1,322원 70전.",
+  "오늘의 한 줄. 미국 주식은 밤에도, 방송 심사는 깐깐하게. 밤에도 미국 주식, 직접 사고팔 건가요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-05_1700_pm.md",
+  "drive_id": "1pe8JkFViZ6MB4Dr9Xl8VKRASCjKBbKsa",
+  "job_id": "cardnews-20261205-1700",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Alarm clock",
+  "Anatomical heart",
+  "Anchor",
+  "Baby bottle",
+  "Balance scale",
+  "Bank",
+  "Bar chart",
+  "Bell",
+  "Bento box",
+  "Bookmark tabs",
+  "Brain",
+  "Bread",
+  "Bridge at night",
+  "Briefcase",
+  "Camera with flash",
+  "Candle",
+  "Card file box",
+  "Card index",
+  "Card index dividers",
+  "Carrot",
+  "Chart increasing",
+  "Check mark button",
+  "Cheese wedge",
+  "Clapper board",
+  "Classical building",
+  "Compass",
+  "Computer mouse",
+  "Construction worker",
+  "Date",
+  "Desktop computer",
+  "Detective",
+  "Ear with hearing aid",
+  "Euro banknote",
+  "Factory",
+  "Film frames",
+  "Fire",
+  "Framed picture",
+  "Fuel pump",
+  "Gear",
+  "Graduation cap",
+  "Hammer and wrench",
+  "Heavy dollar sign",
+  "High voltage",
+  "Hospital",
+  "Hourglass with flowing sand",
+  "House",
+  "House with garden",
+  "Incoming envelope",
+  "Key",
+  "Keyboard",
+  "Label",
+  "Laptop",
+  "Link",
+  "Lock with ink pen",
+  "Locked",
+  "Magnifying glass tilted left",
+  "Man office worker",
+  "Mechanical arm",
+  "Memo",
+  "Microscope",
+  "Mobile phone",
+  "Mobile phone with arrow",
+  "Money bag",
+  "Motor boat",
+  "Musical notes",
+  "Name badge",
+  "Newspaper",
+  "No entry",
+  "Oil drum",
+  "Package",
+  "Placard",
+  "Pound banknote",
+  "Railway car",
+  "Repeat button",
+  "Round pushpin",
+  "School",
+  "Shield",
+  "Shopping basket",
+  "Speech balloon",
+  "Station",
+  "Steam locomotive",
+  "Stethoscope",
+  "Technologist",
+  "Telephone",
+  "Test tube",
+  "Timer clock",
+  "Trackball",
+  "Train",
+  "Tram",
+  "Turtle",
+  "Upwards button",
+  "Wilted flower",
+  "Wrapped gift",
+  "Yen banknote"
+ ]
+}
