@@ -1,0 +1,189 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.03 THU",
+ "title": "간밤의\nAI 소식\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "월 20달러로\nAI 비서 쓴다?",
+  "hi": "플러스 전 세계",
+  "count": false
+ },
+ "question": "월 20달러 AI 비서, 어떤 일부터 맡기겠어요?",
+ "keywords": [
+  "AI뉴스",
+  "챗GPT",
+  "닷츠"
+ ],
+ "issues": [
+  {
+   "region": "챗GPT 플러스",
+   "short": "오픈AI, 상시 작동 AI 비서 '닷츠'를 월 20달러 챗GPT 플러스에 전 세계 제공 (12/2) · 유럽경제지역·영국·스위스도 처음 포함 · 플러스·프로·비즈니스는 한시적으로 사용량 확대 · 닷츠 탭 있는 새 모바일 앱도 배포",
+   "headline": "AI 비서 닷츠\n월 20달러\n플러스에도",
+   "ill": {
+    "kind": "number",
+    "value": 20,
+    "suffix": "달러",
+    "label": "챗GPT 플러스 월 요금 · 닷츠 포함 · 전 세계 (오픈AI 12/2)"
+   },
+   "icon": [
+    "Alarm clock",
+    "Bell",
+    "Incoming envelope"
+   ],
+   "motion": "bob",
+   "stat1": "20$",
+   "stat1_label": "챗GPT 플러스 월 요금 · 닷츠 포함",
+   "stat2": "EEA·영국",
+   "stat2_label": "유럽경제지역·영국·스위스에 첫 제공",
+   "source": "오픈AI 공식 블로그 · Engadget (12/2)",
+   "hook": {
+    "q": "월 20달러로\nAI 비서 쓴다?",
+    "hi": "플러스 전 세계",
+    "count": false
+   },
+   "summary": "오픈AI가 2일 상시 작동 AI 비서 '닷츠'를 월 20달러 챗GPT 플러스 가입자에게 전 세계에서 제공한다고 밝혔습니다. 유럽경제지역·영국·스위스에도 처음 열렸고, 플러스·프로·비즈니스 플랜은 한시적으로 사용량을 늘려 제공합니다. 닷츠 전용 탭이 있는 새 모바일 앱도 함께 배포되며, 닷츠에 이메일 주소를 주는 기능은 준비 중입니다.",
+   "question": "월 20달러 AI 비서, 어떤 일부터 맡기겠어요?",
+   "keywords": [
+    "챗GPT",
+    "AI비서"
+   ]
+  },
+  {
+   "region": "AI 연구 벤치마크",
+   "short": "UC버클리 BAIR 블로그, 벤치마크 'FrontierCS 2' 공개 (12/2) · 컴퓨터과학 13개 분야 논문 48편의 핵심 코드를 지우고 AI 에이전트가 5시간 안에 저자 결과를 모든 지표에서 넘어서는지 평가 · 최고 성적 28편(58%) · 12개 에이전트 평가에서 16편은 아무도 통과 못 함",
+   "headline": "논문 48편\nAI도 16편은\n못 넘었다",
+   "ill": {
+    "kind": "number",
+    "value": 16,
+    "suffix": "편",
+    "label": "12개 에이전트 모두 통과 못 한 과제 · 48편 중 (FrontierCS 2, 12/2)"
+   },
+   "icon": [
+    "Graduation cap",
+    "Microscope",
+    "Test tube"
+   ],
+   "motion": "pulse",
+   "stat1": "48편",
+   "stat1_label": "컴퓨터과학 13개 분야 논문 과제",
+   "stat2": "5시간",
+   "stat2_label": "제한 시간 · 모든 지표에서 저자 결과 넘어야 통과",
+   "source": "BAIR 블로그 FrontierCS 2 (12/2)",
+   "hook": {
+    "q": "AI가 논문\n저자 이길까?",
+    "hi": "16편은 모두 실패",
+    "count": false
+   },
+   "summary": "UC버클리 BAIR 블로그에 공개된 벤치마크 'FrontierCS 2'는 컴퓨터과학 13개 분야 논문 48편의 핵심 코드를 지운 뒤, AI 에이전트가 5시간 안에 저자의 결과를 모든 지표에서 넘어서는지 봅니다. 최고 성적은 48편 중 28편이었고, 12개 에이전트 평가에서 16편은 아무도 통과하지 못했습니다.",
+   "question": "AI가 연구 코드까지 고치면, 연구자의 일은 어떻게 바뀔까요?",
+   "keywords": [
+    "AI연구",
+    "벤치마크"
+   ]
+  },
+  {
+   "region": "영국 NHS 승인",
+   "short": "영국 NICE, AI 심장 위험 예측 도구 '카리하트' 잉글랜드 NHS 사용 권고 (12/2) · 가슴 통증으로 심장 CT를 찍는 환자의 기존 영상에서 관상동맥 주변 지방 변화로 숨은 염증 찾아 10년 심혈관 사망 위험 계산 · 잉글랜드서 연 약 30만 명 CT 촬영 · 혈관 막힘 있는 환자군은 3년간 근거 수집 조건",
+   "headline": "심장마비 위험\nAI로 예측\nNHS 승인",
+   "ill": {
+    "kind": "number",
+    "value": 30,
+    "suffix": "만 명",
+    "label": "잉글랜드 연간 심장 CT 촬영 인원 · 카리하트 적용 대상 (옥스퍼드대병원 12/2)"
+   },
+   "icon": [
+    "Anatomical heart",
+    "Stethoscope",
+    "Hospital"
+   ],
+   "motion": "sway",
+   "stat1": "10년",
+   "stat1_label": "심혈관 사망 위험 예측 기간",
+   "stat2": "3년",
+   "stat2_label": "혈관 막힘 환자군 추가 근거 수집 기간",
+   "source": "옥스퍼드대병원 NHS 트러스트 · Caristo (12/2)",
+   "hook": {
+    "q": "심장마비\n10년 전 예측?",
+    "hi": "영국 NHS 승인",
+    "count": false
+   },
+   "summary": "영국 국립보건임상연구원(NICE)이 2일 옥스퍼드대 스핀아웃 카리스토의 AI 도구 '카리하트'를 잉글랜드 NHS에서 쓰도록 권고했습니다. 가슴 통증으로 심장 CT를 찍는 환자의 기존 영상에서 관상동맥 주변 지방 변화를 분석해 숨은 염증을 찾고, 10년 심혈관 사망 위험을 계산합니다. 잉글랜드에서는 해마다 약 30만 명이 이 CT를 찍으며, 혈관 막힘이 있는 환자군은 3년간 추가 근거를 모으는 조건입니다.",
+   "question": "건강검진에 AI 위험 예측이 들어오면 받아 보시겠어요?",
+   "keywords": [
+    "의료AI",
+    "NHS"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "자피어",
+  "short": "자피어, AI 에이전트가 만든 자동화(Zap) 공개 베타 (12/1) · 챗GPT·클로드·커서 등 대화창에서 반복 업무를 말하면 에이전트가 Zap을 만들어 배포, 대화를 닫아도 자피어에서 계속 실행 · 무료 계정 포함 · 12/31까지 무료 계정에 Pro 체험",
+  "headline": "대화창에서\n반복 업무\n자동화 만들기",
+  "point1": "AI 에이전트가 자동화를 만들고 자피어가 계속 돌림",
+  "point1_sub": "챗GPT·클로드·커서 등 어떤 AI 에이전트든 · 무료 계정 포함 공개 베타 · 12/31까지 Pro 체험",
+  "point2": "같은 부탁을 두 번 이상 하게 될 때 쓰면 됩니다.",
+  "point2_sub": "AI 비서에 자피어를 커넥터·MCP로 연결 · MCP 호출은 2027년 1/5까지 무료",
+  "verdict": "써먹기",
+  "source": "자피어 공식 블로그 (12/1)",
+  "icon": [
+   "Gear",
+   "Repeat button",
+   "Link"
+  ]
+ },
+ "market": {
+  "date_label": "12/2 마감 (KST 06:00)",
+  "headline": "엔비디아 −3.00%\n알파벳 −2.78%\n나스닥 −0.45%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 24689.01,
+    "pct": -0.45
+   },
+   {
+    "name": "엔비디아",
+    "value": 151.72,
+    "pct": -3.0
+   },
+   {
+    "name": "알파벳(구글)",
+    "value": 291.63,
+    "pct": -2.78
+   }
+  ],
+  "note": "나스닥 3거래일 만에 하락 · 엔비디아도 3일 연속 상승 끊김 (Yahoo Finance · AP)"
+ },
+ "oneliner": "비서는 20달러\n연구는 AI가 고치고\n심장은 10년 예측",
+ "scripts": [
+  "월 20달러로 AI 비서? 닷츠가 플러스에 왔다. 오늘 AI, 핵심만 정리.",
+  "오픈AI가 AI 비서 닷츠를 월 20달러 챗GPT 플러스에 전 세계로 열었습니다. 새 앱도 함께.",
+  "버클리 벤치마크, AI가 논문 저자 결과를 넘은 건 48편 중 최고 28편. 16편은 모두 실패.",
+  "영국 NICE, 심장 CT로 10년 심혈관 위험을 재는 AI 도구를 NHS에 쓰도록 권고했습니다.",
+  "자피어, 챗GPT나 클로드 대화창으로 반복 업무 자동화를 만듭니다. 무료 계정도 베타. 같은 부탁 두 번 할 때 쓰면 됩니다.",
+  "나스닥 0.45, 엔비디아 3, 알파벳 2.78퍼센트 하락 마감. 다우만 올랐습니다.",
+  "오늘의 한 줄. 비서는 20달러, 연구는 AI가 고치고, 심장은 10년 예측. 월 20달러 AI 비서, 어떤 일부터 맡기겠어요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "recent_icons": [
+  "House",
+  "Yen banknote",
+  "Oil drum",
+  "Fuel pump",
+  "Classical building",
+  "Wilted flower",
+  "Carrot",
+  "Man office worker",
+  "Bridge at night",
+  "Mobile phone",
+  "Brain",
+  "Mechanical arm",
+  "Anchor",
+  "Film frames",
+  "Railway car",
+  "Baby bottle",
+  "Construction worker",
+  "Locked"
+ ]
+}
