@@ -1,0 +1,272 @@
+{
+ "edition": "am",
+ "date_short": "12.08 TUE",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "LG엔솔 공장\n15곳 중 10곳 재가동",
+  "hi": "12/7 밤 10시 회사 발표",
+  "count": false
+ },
+ "question": "사이버 공격, 우리 회사는 안전할까요?",
+ "keywords": [
+  "LG에너지솔루션",
+  "영덕",
+  "메타"
+ ],
+ "issues": [
+  {
+   "region": "LG에너지솔루션",
+   "short": "사이버 공격으로 생산 멈췄던 LG에너지솔루션, 12/7 오후 10시 기준 글로벌 생산시설 15곳 중 10곳 재가동 (회사 발표) · 나머지 5곳은 점검 뒤 순차 재개 계획 · 전체 정상화·공격 유형 확정 아님",
+   "headline": "LG엔솔\n15곳 중 10곳\n재가동",
+   "ill": {
+    "kind": "number",
+    "value": 10,
+    "decimals": 0,
+    "suffix": "곳",
+    "label": "생산시설 15곳 중 재가동 · 12/7 22:00 회사 발표 기준 (연합뉴스·로이터)"
+   },
+   "icon": [
+    "Electric plug",
+    "Shield",
+    "Check mark button"
+   ],
+   "motion": "pulse",
+   "stat1": "10곳",
+   "stat1_label": "15곳 중 재가동 · 12/7 22:00 기준",
+   "stat2": "5곳",
+   "stat2_label": "점검 뒤 순차 재개 계획",
+   "source": "연합뉴스 · 로이터 (12/7)",
+   "hook": {
+    "q": "LG엔솔 공장\n15곳 중 10곳 재가동",
+    "hi": "12/7 밤 10시 회사 발표",
+    "count": false
+   },
+   "summary": "사이버 공격으로 생산을 멈췄던 엘지에너지솔루션은 어젯밤 열 시 기준 열다섯 곳 중 열 곳을 재가동했다고 밝혔습니다. 나머지는 점검 뒤 순차 재개할 계획입니다.",
+   "question": "사이버 공격, 우리 회사는 안전할까요?",
+   "keywords": [
+    "LG에너지솔루션",
+    "사이버공격"
+   ]
+  },
+  {
+   "region": "경북 영덕",
+   "short": "겨울비에 경북 영덕 회동저수지 제방 일부 유실 · 영덕군 12/7 밤 대피령 해제, 대피 주민 115명 귀가 · 귀가는 대피령 해제에 따른 것으로 완전 복구 아님",
+   "headline": "영덕 저수지\n제방 일부 유실\n주민 115명 귀가",
+   "ill": {
+    "kind": "number",
+    "value": 115,
+    "decimals": 0,
+    "suffix": "명",
+    "label": "대피령 해제로 귀가한 주민 · 완전 복구 아님 (뉴스핌·경북매일 12/8)"
+   },
+   "icon": [
+    "Water wave",
+    "House",
+    "Construction"
+   ],
+   "motion": "sway",
+   "stat1": "115명",
+   "stat1_label": "대피 주민 귀가 (12/7 밤)",
+   "stat2": "해제",
+   "stat2_label": "대피령 해제 · 완전 복구 아님",
+   "source": "뉴스핌 · 경북매일 (12/8)",
+   "hook": {
+    "q": "영덕 저수지\n제방 일부 유실",
+    "hi": "주민 115명 귀가",
+    "count": false
+   },
+   "summary": "겨울비에 경북 영덕 회동저수지 제방 일부가 유실됐습니다. 군이 어젯밤 대피령을 해제하면서 주민 백열다섯 명이 집으로 돌아갔습니다.",
+   "question": "겨울 폭우, 대비하고 계세요?",
+   "keywords": [
+    "영덕",
+    "회동저수지"
+   ]
+  },
+  {
+   "region": "프랑스 교육 예산",
+   "short": "프랑스 정부, 2027년 예산안에서 교육·고등교육 예산 총 20억 유로 증액 추진 (12/7 발표) · 고등교육 정원 확대·장학금 대상 확대 계획 · 기존 증액분에 새 제안 더한 총액 · 의회 최종 의결 아님",
+   "headline": "프랑스\n교육 예산\n20억 유로 증액",
+   "ill": {
+    "kind": "number",
+    "value": 20,
+    "decimals": 0,
+    "suffix": "억 유로",
+    "label": "2027년 교육·고등교육 총 증액 · 의회 의결 전 (프랑스 정부 12/7)"
+   },
+   "icon": [
+    "Graduation cap",
+    "Euro banknote",
+    "Books"
+   ],
+   "motion": "bob",
+   "stat1": "20억 유로",
+   "stat1_label": "교육·고등교육 총 증액 추진",
+   "stat2": "의결 전",
+   "stat2_label": "2027년 예산안 · 정부 발표",
+   "source": "프랑스 정부 · 르몽드 (12/7)",
+   "hook": {
+    "q": "프랑스\n교육 예산 20억 유로 증액",
+    "hi": "의회 의결 전",
+    "count": false
+   },
+   "summary": "프랑스 정부가 내년 교육 예산을 총 이십억 유로 늘리는 방안을 발표했습니다. 대학 등 고등교육 정원을 늘리고 장학금 지급 대상도 확대한다는 계획입니다.",
+   "question": "교육 예산 증액, 어떻게 보세요?",
+   "keywords": [
+    "프랑스",
+    "교육예산"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "메타",
+  "short": "개인용 AI 비서 '뮤즈' 유럽연합(EU) 출시 (12/7 메타 발표) · 연결된 앱에서 작업 지원 · 이메일 전송·구매 전 사용자 확인 · 한국 일정은 발표에 없음",
+  "headline": "메타\nAI 비서 뮤즈\nEU 출시",
+  "point1": "메타가 개인용 AI 비서 뮤즈를 EU에 출시했습니다",
+  "point1_sub": "12/7 메타 공식 발표",
+  "point2": "이메일을 보내거나 물건을 사기 전엔 사용자 확인을 받습니다",
+  "point2_sub": "한국 일정은 발표에 없음",
+  "verdict": "지켜보기",
+  "source": "메타 공식 발표 (12/7)",
+  "icon": [
+   "Shopping cart",
+   "Bell"
+  ]
+ },
+ "market": {
+  "date_label": "현지 12/7(월) 정규장 종가",
+  "headline": "다우 −0.67%\nS&P −1.02%\n나스닥 −1.49%",
+  "dow": {
+   "value": 50420.61,
+   "pct": -0.67
+  },
+  "spx": {
+   "value": 7222.54,
+   "pct": -1.02
+  },
+  "ndx": {
+   "value": 23826.04,
+   "pct": -1.49
+  },
+  "note": "정규장 종가 · 전 거래일(12/4) 대비 · 연준 현지 8~9일 금리 회의"
+ },
+ "oneliner": "공장은 다시 돌고\n비서는 먼저 묻는다",
+ "scripts": [
+  "엘지에너지솔루션 공장 열다섯 곳 중 열 곳이 다시 돌아갑니다. 간밤 이슈, 핵심만 정리.",
+  "엘지에너지솔루션, 어젯밤 열 시 기준 공장 열다섯 곳 중 열 곳 재가동. 나머지는 점검 뒤 순차 재개.",
+  "겨울비에 영덕 회동저수지 제방 일부 유실. 어젯밤 대피령이 풀리며 주민 백열다섯 명이 귀가했습니다.",
+  "프랑스 정부, 내년 교육 예산 총 이십억 유로 증액 방안 발표. 고등교육 정원과 장학금 대상을 늘립니다.",
+  "메타, 개인용 AI 비서 뮤즈를 유럽연합에 출시. 이메일을 보내거나 물건을 사기 전엔 사용자 확인을 받습니다.",
+  "미국 증시 종가 기준 세 지수 모두 하락, 나스닥 종합은 1.49퍼센트 내렸습니다. 연준은 현지 8일부터 이틀간 회의.",
+  "오늘의 한 줄. 공장은 다시 돌고, 비서는 먼저 묻는다. 사이버 공격, 우리 회사는 안전할까요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-08_0600_am.md",
+  "drive_id": "1lkrRWauAagq18IbK-jMi8mf_R2-vSNwW",
+  "job_id": "cardnews-20261208-0600",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Artist palette",
+  "Automobile",
+  "Balance scale",
+  "Ballot box with ballot",
+  "Bar chart",
+  "Battery",
+  "Bookmark tabs",
+  "Brain",
+  "Busts in silhouette",
+  "Calendar",
+  "Card index dividers",
+  "Chart decreasing",
+  "Chart increasing",
+  "Cityscape",
+  "Classical building",
+  "Closed umbrella",
+  "Cloud with lightning and rain",
+  "Cloud with rain",
+  "Coin",
+  "Construction worker",
+  "Crescent moon",
+  "Crystal ball",
+  "Desktop computer",
+  "Dollar banknote",
+  "Dove",
+  "Down arrow",
+  "Ear",
+  "Elephant",
+  "Envelope",
+  "Eye",
+  "Factory",
+  "Factory worker",
+  "Film projector",
+  "Flag in hole",
+  "Gear",
+  "Gem stone",
+  "Globe with meridians",
+  "Guitar",
+  "Hammer",
+  "Hammer and wrench",
+  "Heavy dollar sign",
+  "Hourglass done",
+  "Joystick",
+  "Key",
+  "Keyboard",
+  "Laptop",
+  "Left speech bubble",
+  "Light bulb",
+  "Locked",
+  "Locked with pen",
+  "Magnifying glass tilted left",
+  "Mechanical arm",
+  "Megaphone",
+  "Memo",
+  "Military helmet",
+  "Mobile phone",
+  "Money bag",
+  "Musical note",
+  "Musical score",
+  "Newspaper",
+  "Night with stars",
+  "Office worker",
+  "Owl",
+  "Package",
+  "Page facing up",
+  "Pick",
+  "Police car light",
+  "Pushpin",
+  "Puzzle piece",
+  "Radio",
+  "Red triangle pointed down",
+  "Robot",
+  "Rock",
+  "Rocket",
+  "Satellite antenna",
+  "Scroll",
+  "Seedling",
+  "Snail",
+  "Sparkles",
+  "Speaker high volume",
+  "Speaking head",
+  "Speech balloon",
+  "Spiral calendar",
+  "Stop sign",
+  "Sunrise",
+  "Sunrise over mountains",
+  "Technologist",
+  "Telescope",
+  "Television",
+  "Thought balloon",
+  "Umbrella with rain drops",
+  "Video game",
+  "Wind face",
+  "World map",
+  "Wrench",
+  "Writing hand"
+ ]
+}
