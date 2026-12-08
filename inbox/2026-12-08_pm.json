@@ -1,0 +1,243 @@
+{
+ "edition": "pm",
+ "date_short": "12.08 TUE",
+ "title": "오늘의\n국내 이슈\n저녁 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "페이코\n고객정보 유출",
+  "hi": "개인회원 약 570만 명",
+  "count": false
+ },
+ "question": "페이코 쓰세요? 비밀번호 바꾸실 건가요?",
+ "keywords": [
+  "페이코",
+  "로먼망원경",
+  "탄핵안"
+ ],
+ "issues": [
+  {
+   "region": "페이코 정보 유출",
+   "short": "페이코, 개인회원 약 570만 명·가맹점 회원 약 36만 명 개인정보 유출 공지 · 현재까지 카드 정보와 로그인·결제 비밀번호 유출은 확인되지 않음(회사 발표) · 일부 계좌 정보는 유출 항목에 포함",
+   "headline": "페이코\n고객정보 유출\n약 570만 명",
+   "ill": {
+    "kind": "number",
+    "value": 570,
+    "decimals": 0,
+    "suffix": "만 명",
+    "label": "개인회원 약 570만 · 가맹점 회원 약 36만 (페이코 공지 12/8)"
+   },
+   "icon": [
+    "Identification card",
+    "Warning",
+    "Unlocked"
+   ],
+   "motion": "pulse",
+   "stat1": "약 570만",
+   "stat1_label": "개인회원 유출",
+   "stat2": "약 36만",
+   "stat2_label": "가맹점 회원 유출",
+   "source": "페이코 공지 · 연합뉴스 (12/8)",
+   "hook": {
+    "q": "페이코\n고객정보 유출",
+    "hi": "개인회원 약 570만 명",
+    "count": false
+   },
+   "summary": "페이코가 개인회원 약 570만 명과 가맹점 회원 약 36만 명의 개인정보가 유출됐다고 밝혔습니다. 회사는 현재까지 카드 정보와 로그인·결제 비밀번호의 유출은 확인되지 않았다고 밝혔습니다.",
+   "question": "페이코 쓰세요? 비밀번호 바꾸실 건가요?",
+   "keywords": [
+    "페이코",
+    "개인정보"
+   ]
+  },
+  {
+   "region": "로먼 우주망원경",
+   "short": "미 항공우주국(NASA), 낸시 그레이스 로먼 우주망원경 첫 이미지 7장 공개 (현지 12/7) · 가장 큰 이미지는 100억 화소 넘음",
+   "headline": "NASA\n로먼 망원경\n첫 이미지 7장",
+   "ill": {
+    "kind": "number",
+    "value": 7,
+    "decimals": 0,
+    "suffix": "장",
+    "label": "로먼 우주망원경 첫 이미지 · 가장 큰 것 100억 화소 넘음 (NASA 현지 12/7)"
+   },
+   "icon": [
+    "Ringed planet",
+    "Milky way",
+    "Framed picture"
+   ],
+   "motion": "bob",
+   "stat1": "7장",
+   "stat1_label": "첫 이미지 공개",
+   "stat2": "100억 화소+",
+   "stat2_label": "가장 큰 이미지",
+   "source": "NASA (현지 12/7)",
+   "hook": {
+    "q": "NASA 로먼 망원경\n첫 이미지 7장",
+    "hi": "100억 화소 넘어",
+    "count": false
+   },
+   "summary": "미 항공우주국이 로먼 우주망원경의 첫 이미지 7장을 공개했습니다. 가장 큰 이미지는 100억 화소를 넘습니다.",
+   "question": "우주 사진, 직접 찾아보실 건가요?",
+   "keywords": [
+    "NASA",
+    "로먼망원경"
+   ]
+  },
+  {
+   "region": "대법원장 탄핵안",
+   "short": "더불어민주당, 12/8 의원총회에 보고한 조희대 대법원장 탄핵소추안 12/9 오전 국회 발의 예정 · 8일 현재 발의 예고 단계, 발의·표결 전",
+   "headline": "민주당\n대법원장 탄핵안\n내일 오전 발의 예고",
+   "ill": {
+    "kind": "icon",
+    "label": "12/8 의총 보고 · 12/9 오전 발의 예정 · 표결 전 (연합뉴스·뉴스핌 12/8)"
+   },
+   "icon": [
+    "Page with curl",
+    "Round pushpin",
+    "Card file box"
+   ],
+   "motion": "sway",
+   "stat1": "12/9 오전",
+   "stat1_label": "발의 예정",
+   "stat2": "예고 단계",
+   "stat2_label": "발의·표결 전",
+   "source": "연합뉴스 · 뉴스핌 (12/8)",
+   "hook": {
+    "q": "대법원장 탄핵안\n내일 오전 발의 예고",
+    "hi": "발의·표결 전",
+    "count": false
+   },
+   "summary": "더불어민주당은 오늘 의원총회에 보고한 조희대 대법원장 탄핵소추안을 내일 오전 국회에 발의할 예정이라고 밝혔습니다.",
+   "question": "대법원장 탄핵 추진, 어떻게 보세요?",
+   "keywords": [
+    "탄핵안",
+    "대법원장"
+   ]
+  }
+ ],
+ "market": {
+  "date_label": "12/8(화) 정규장 마감",
+  "headline": "코스피 +2.00%\n코스닥 +3.15%",
+  "headline_short": "코스피 +2.00%, 코스닥 +3.15%",
+  "rows": [
+   {
+    "name": "코스피",
+    "value": 5328.41,
+    "pct": 2.0
+   },
+   {
+    "name": "코스닥",
+    "value": 729.53,
+    "pct": 3.15
+   }
+  ],
+  "note": "정규장 종가 · 원·달러 1,320.2원(+5.8원, 15:30 주간 종가)"
+ },
+ "oneliner": "정보는 새고\n증시는 반등",
+ "scripts": [
+  "페이코 개인회원 약 570만 명의 정보가 유출됐습니다. 오늘 이슈, 핵심만 정리.",
+  "페이코 개인회원 약 570만, 가맹점 회원 약 36만 명 정보 유출. 카드 정보와 비밀번호 유출은 아직 미확인.",
+  "미 항공우주국, 로먼 우주망원경 첫 이미지 7장 공개. 가장 큰 이미지는 100억 화소를 넘습니다.",
+  "민주당, 의총에 보고한 조희대 대법원장 탄핵소추안을 내일 오전 국회에 발의할 예정입니다.",
+  "코스피는 2퍼센트 오른 5천328.41, 코스닥은 3.15퍼센트 오른 729.53에 마감. 환율은 5.8원 올랐습니다.",
+  "오늘의 한 줄. 정보는 새고, 증시는 반등. 페이코 쓰세요? 비밀번호 바꾸실 건가요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-08_1700_pm.md",
+  "drive_id": "1QammPHifFeFZQ7DIS1wzi7S_CTdq9yzY",
+  "job_id": "cardnews-20261208-1700",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Automobile",
+  "Ballot box with ballot",
+  "Bell",
+  "Bookmark tabs",
+  "Books",
+  "Brain",
+  "Briefcase",
+  "Busts in silhouette",
+  "Calendar",
+  "Card index dividers",
+  "Chart decreasing",
+  "Chart increasing",
+  "Check mark button",
+  "Cityscape",
+  "Clapper board",
+  "Classical building",
+  "Closed umbrella",
+  "Cloud with lightning and rain",
+  "Cloud with rain",
+  "Coin",
+  "Construction",
+  "Credit card",
+  "Desktop computer",
+  "Electric plug",
+  "Elephant",
+  "Envelope",
+  "Euro banknote",
+  "Eye",
+  "Factory",
+  "Film frames",
+  "Film projector",
+  "Gear",
+  "Graduation cap",
+  "Guitar",
+  "Hammer",
+  "Hammer and wrench",
+  "Handshake",
+  "Heavy dollar sign",
+  "Hourglass done",
+  "House",
+  "Key",
+  "Keyboard",
+  "Laptop",
+  "Link",
+  "Linked paperclips",
+  "Locked",
+  "Locked with pen",
+  "Loudspeaker",
+  "Magnifying glass tilted left",
+  "Magnifying glass tilted right",
+  "Megaphone",
+  "Memo",
+  "Military helmet",
+  "Mobile phone",
+  "Money with wings",
+  "Movie camera",
+  "Musical note",
+  "Musical score",
+  "Necktie",
+  "Newspaper",
+  "Package",
+  "Page facing up",
+  "Pick",
+  "Police car light",
+  "Pushpin",
+  "Rock",
+  "Rocket",
+  "Satellite antenna",
+  "Scroll",
+  "Shield",
+  "Shopping cart",
+  "Snail",
+  "Sparkles",
+  "Speaking head",
+  "Speech balloon",
+  "Spiral calendar",
+  "Stop sign",
+  "Sunrise",
+  "Sunrise over mountains",
+  "Thought balloon",
+  "Umbrella with rain drops",
+  "Water wave",
+  "Wind face",
+  "World map",
+  "Wrench",
+  "Writing hand"
+ ]
+}
