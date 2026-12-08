@@ -1,0 +1,250 @@
+{
+ "edition": "am",
+ "date_short": "12.09 WED",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "철도노조\n내일 총파업 예고",
+  "hi": "오늘 밤 9시가 분수령",
+  "count": false
+ },
+ "question": "내일 출근길, 기차 타시나요?",
+ "keywords": [
+  "철도파업",
+  "대설경보",
+  "탄핵안"
+ ],
+ "issues": [
+  {
+   "region": "철도 총파업",
+   "short": "철도 노사 12/8 4차 본교섭 중단 · 철도노조 \"12/9 오후 9시까지 진전 없으면 12/10 오전 9시부터 총파업\" · 조건부 예고, 파업 확정 아님",
+   "headline": "철도노조\n내일 오전 9시\n총파업 예고",
+   "ill": {
+    "kind": "icon",
+    "label": "오늘 밤 9시까지 진전 없으면 10일 총파업 · 조건부 (연합뉴스·SBS 12/8)"
+   },
+   "icon": [
+    "Bullet train",
+    "Station",
+    "Alarm clock"
+   ],
+   "motion": "pulse",
+   "stat1": "오늘 21시",
+   "stat1_label": "노조가 정한 협상 시한",
+   "stat2": "10일 09시",
+   "stat2_label": "총파업 예고 · 조건부",
+   "source": "연합뉴스 · SBS (12/8)",
+   "hook": {
+    "q": "철도노조\n내일 총파업 예고",
+    "hi": "오늘 밤 9시가 분수령",
+    "count": false
+   },
+   "summary": "철도 노사가 어제 본교섭을 중단했습니다. 철도노조는 오늘 밤 아홉 시까지 협상에 진전이 없으면 내일 오전 아홉 시부터 총파업에 들어가겠다고 밝혔습니다.",
+   "question": "내일 출근길, 기차 타시나요?",
+   "keywords": [
+    "철도파업",
+    "코레일"
+   ]
+  },
+  {
+   "region": "강원 대설경보",
+   "short": "기상청 12/9 05:00 기준 강원 고성·홍천·인제 산지 대설경보 · 강원 산지 무거운 눈 더 이어질 수 있음 · 산지 기준, 예비특보 지역 아님",
+   "headline": "강원 산지\n대설경보\n무거운 눈",
+   "ill": {
+    "kind": "icon",
+    "label": "고성·홍천·인제 산지 대설경보 · 기상청 12/9 05:00"
+   },
+   "icon": [
+    "Snowflake",
+    "Cloud with snow",
+    "Snowman"
+   ],
+   "motion": "sway",
+   "stat1": "대설경보",
+   "stat1_label": "고성·홍천·인제 산지",
+   "stat2": "05:00",
+   "stat2_label": "기상청 12/9 발표 기준",
+   "source": "기상청 (12/9 05:00)",
+   "hook": {
+    "q": "강원 산지\n대설경보",
+    "hi": "이동 전 도로 확인",
+    "count": false
+   },
+   "summary": "기상청은 강원 고성과 홍천, 인제 산지에 대설경보가 내려져 있다고 밝혔습니다. 강원 산지에는 무거운 눈이 더 이어질 수 있어, 이동 전 도로 상황을 확인하셔야겠습니다.",
+   "question": "눈길 운전, 어떻게 대비하세요?",
+   "keywords": [
+    "대설경보",
+    "강원"
+   ]
+  },
+  {
+   "region": "대법원장 탄핵안",
+   "short": "더불어민주당, 조희대 대법원장 탄핵소추안 12/9 오전 발의 예정 · 제출되면 오후 본회의 보고 예정 · 발의 예고 단계, 표결 전",
+   "headline": "대법원장 탄핵안\n오늘 오전\n발의 예정",
+   "ill": {
+    "kind": "icon",
+    "label": "오전 발의 예정 · 오후 본회의 보고 예정 · 표결 전 (민주당·연합뉴스 12/8)"
+   },
+   "icon": [
+    "Classical building",
+    "Hourglass not done",
+    "Mountain"
+   ],
+   "motion": "bob",
+   "stat1": "오늘 오전",
+   "stat1_label": "발의 예정",
+   "stat2": "오후 보고",
+   "stat2_label": "본회의 보고 예정 · 표결 전",
+   "source": "더불어민주당 · 연합뉴스 (12/8)",
+   "hook": {
+    "q": "대법원장 탄핵안\n오늘 오전 발의 예정",
+    "hi": "표결 전",
+    "count": false
+   },
+   "summary": "더불어민주당은 조희대 대법원장에 대한 탄핵소추안을 오늘 오전 발의하겠다고 밝혔습니다. 제출되면 오후 본회의에 보고될 예정입니다.",
+   "question": "대법원장 탄핵 추진, 어떻게 보세요?",
+   "keywords": [
+    "탄핵안",
+    "대법원장"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "엔비디아 칩",
+  "short": "미국 법무부, 엔비디아 칩 탑재 서버의 중국 불법 반출에 관여한 혐의로 중국 전자업체 대표 추가 기소 공개 (12/8) · 검찰 주장, 유죄 판결 아님 · 엔비디아가 기소된 것 아님",
+  "headline": "엔비디아 칩 서버\n중국 반출 혐의\n추가 기소",
+  "point1": "미 법무부가 엔비디아 칩 서버 중국 반출 혐의로 중국 업체 대표를 추가 기소했습니다",
+  "point1_sub": "미국 법무부 기소장 · AP (12/8)",
+  "point2": "검찰 주장 단계로, 유죄가 확정된 것은 아닙니다",
+  "point2_sub": "엔비디아가 기소된 것 아님",
+  "verdict": "지켜보기",
+  "source": "미국 법무부 · AP (12/8)",
+  "icon": [
+   "Chains",
+   "Ship"
+  ]
+ },
+ "market": {
+  "date_label": "현지 12/8(화) 정규장 종가",
+  "headline": "다우 +0.63%\nS&P +0.48%\n나스닥 +0.84%",
+  "dow": {
+   "value": 50738.8,
+   "pct": 0.63
+  },
+  "spx": {
+   "value": 7257.08,
+   "pct": 0.48
+  },
+  "ndx": {
+   "value": 24026.11,
+   "pct": 0.84
+  },
+  "note": "정규장 종가 · 전 거래일(12/7) 대비 · 연준 금리 결정 한국시간 12/10 04:00 예정"
+ },
+ "oneliner": "철도는 시한\n산지는 눈",
+ "scripts": [
+  "철도노조가 내일 총파업을 예고했습니다. 오늘 밤 아홉 시가 분수령. 간밤 이슈, 핵심만 정리.",
+  "철도노조, 오늘 밤 아홉 시까지 협상 진전이 없으면 내일 오전 아홉 시부터 총파업에 들어간다고 밝혔습니다.",
+  "강원 고성과 홍천, 인제 산지에 대설경보. 무거운 눈이 더 이어질 수 있어, 이동 전 도로를 확인하세요.",
+  "민주당, 조희대 대법원장 탄핵소추안 오늘 오전 발의 예정. 제출되면 오후 본회의에 보고됩니다.",
+  "미 법무부, 엔비디아 칩 서버를 중국에 불법 반출한 혐의로 중국 업체 대표 추가 기소. 유죄 판결은 아닙니다.",
+  "미국 증시 종가 기준 세 지수 모두 상승, 나스닥 종합은 0.84퍼센트 올랐습니다. 연준은 한국시간 내일 새벽 네 시 금리 결정.",
+  "오늘의 한 줄. 철도는 시한, 산지는 눈. 내일 출근길, 기차 타시나요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-09_0600_am.md",
+  "drive_id": "1Pd6ybTHPNw1orq2pa6DWqr2WOl8SRsz_",
+  "job_id": "cardnews-20261209-0600",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Automobile",
+  "Ballot box with ballot",
+  "Bell",
+  "Bookmark tabs",
+  "Books",
+  "Brain",
+  "Briefcase",
+  "Busts in silhouette",
+  "Calendar",
+  "Card file box",
+  "Card index dividers",
+  "Chart decreasing",
+  "Chart increasing",
+  "Check mark button",
+  "Cityscape",
+  "Clapper board",
+  "Closed umbrella",
+  "Cloud with rain",
+  "Coin",
+  "Construction",
+  "Credit card",
+  "Desktop computer",
+  "Electric plug",
+  "Elephant",
+  "Envelope",
+  "Euro banknote",
+  "Factory",
+  "Film frames",
+  "Framed picture",
+  "Gear",
+  "Graduation cap",
+  "Guitar",
+  "Hammer",
+  "Hammer and wrench",
+  "Handshake",
+  "Hourglass done",
+  "House",
+  "Identification card",
+  "Key",
+  "Keyboard",
+  "Laptop",
+  "Link",
+  "Linked paperclips",
+  "Locked",
+  "Locked with pen",
+  "Loudspeaker",
+  "Magnifying glass tilted left",
+  "Magnifying glass tilted right",
+  "Megaphone",
+  "Military helmet",
+  "Milky way",
+  "Mobile phone",
+  "Money with wings",
+  "Movie camera",
+  "Musical note",
+  "Musical score",
+  "Necktie",
+  "Newspaper",
+  "Package",
+  "Page facing up",
+  "Page with curl",
+  "Police car light",
+  "Pushpin",
+  "Ringed planet",
+  "Rocket",
+  "Round pushpin",
+  "Satellite antenna",
+  "Scroll",
+  "Shield",
+  "Shopping cart",
+  "Snail",
+  "Sparkles",
+  "Speaking head",
+  "Speech balloon",
+  "Spiral calendar",
+  "Stop sign",
+  "Sunrise over mountains",
+  "Thought balloon",
+  "Unlocked",
+  "Warning",
+  "Water wave",
+  "Wrench",
+  "Writing hand"
+ ]
+}
