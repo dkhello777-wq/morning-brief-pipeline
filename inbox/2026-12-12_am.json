@@ -1,0 +1,255 @@
+{
+ "edition": "am",
+ "date_short": "12.12 SAT",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "AI가 거는\n상담전화 지침",
+  "hi": "이달 말까지 · 공공부문",
+  "count": false
+ },
+ "question": "AI가 대신 거는 전화, 받아 보셨나요?",
+ "keywords": [
+  "AI상담전화",
+  "임시예산",
+  "탄핵심판"
+ ],
+ "issues": [
+  {
+   "region": "AI 상담전화 지침",
+   "short": "청와대 관계부처 회의(12/10) · AI 에이전트가 대신 거는 전화 상담 대응 · 이달 말까지 공공부문 중심 관계부처 합동 임시 가이드라인 마련 계획, 이후 민간 확산 · AI 에이전트 여부 고지, 오·남용 방지, 상담 노동자 보호·제한·종료 권한 등 담을 예정 · 아직 시행 전 (청와대 보도자료 12/11)",
+   "headline": "AI가 거는\n상담전화\n정부 지침 마련",
+   "ill": {
+    "kind": "icon",
+    "label": "이달 말까지 공공부문 임시 가이드라인 · 시행 전 (청와대 보도자료)"
+   },
+   "icon": [
+    "Telephone receiver",
+    "Shield"
+   ],
+   "motion": "pulse",
+   "stat1": "이달 말",
+   "stat1_label": "공공부문 임시 지침 마련 계획",
+   "stat2": "AI 고지",
+   "stat2_label": "AI 에이전트 여부 알리기 등 검토",
+   "source": "청와대 보도자료 (12/11)",
+   "hook": {
+    "q": "AI가 거는\n상담전화 지침",
+    "hi": "이달 말까지 · 공공부문",
+    "count": false
+   },
+   "summary": "정부가 AI가 대신 거는 상담전화에 대응해, 이달 말까지 공공부문 임시 지침을 마련하기로 했습니다. AI 에이전트임을 알리는 방안과 상담 노동자 보호 등이 담길 예정입니다.",
+   "question": "AI가 대신 거는 전화, 받아 보셨나요?",
+   "keywords": [
+    "AI상담전화",
+    "AI에이전트"
+   ]
+  },
+  {
+   "region": "미 상원 임시예산",
+   "short": "미 상원, H.R.1520 임시예산안(하원 수정안 동의) 토론 종결(cloture) 표결 찬성 85·반대 14 가결 (12/11 현지, 상원 표결 303호) · 최종 의결·대통령 서명과 별개",
+   "headline": "미 상원\n임시예산\n절차 표결 통과",
+   "ill": {
+    "kind": "icon",
+    "label": "찬성 85 · 반대 14 · 토론 종결 표결 (미 상원 12/11)"
+   },
+   "icon": [
+    "Check mark button",
+    "Card index dividers"
+   ],
+   "motion": "bob",
+   "stat1": "85대 14",
+   "stat1_label": "토론 종결 표결 가결",
+   "stat2": "최종 전",
+   "stat2_label": "최종 의결과는 별개",
+   "source": "미 상원 표결 기록 (12/11 현지)",
+   "hook": {
+    "q": "미 임시예산\n절차 표결 통과",
+    "hi": "85대 14",
+    "count": false
+   },
+   "summary": "미국 상원이 연방정부 업무 중단을 막기 위한 임시예산안의 절차 표결을 찬성 85표, 반대 14표로 통과시켰습니다. 법안의 최종 의결과는 별개입니다.",
+   "question": "미국 셧다운, 이번엔 피할까요?",
+   "keywords": [
+    "임시예산",
+    "미상원"
+   ]
+  },
+  {
+   "region": "대법원장 탄핵심판",
+   "short": "헌재, 조희대 대법원장 탄핵심판 주심 무작위 전자배당 · 주심 비공개 · 14일 정식 재판관회의에서 전담연구팀 구성·절차 논의 예정 · 변론기일·선고일 아님 (연합뉴스 12/11, 헌재 공보관 브리핑)",
+   "headline": "탄핵심판\n주심 배당\n14일 재판관회의",
+   "ill": {
+    "kind": "icon",
+    "label": "주심 비공개 · 14일 재판관회의 (헌재 공보관, 12/11)"
+   },
+   "icon": [
+    "Spiral calendar",
+    "Left speech bubble"
+   ],
+   "motion": "sway",
+   "stat1": "14일",
+   "stat1_label": "정식 재판관회의",
+   "stat2": "비공개",
+   "stat2_label": "주심 (무작위 전자배당)",
+   "source": "연합뉴스 (12/11, 헌재 브리핑)",
+   "hook": {
+    "q": "탄핵심판\n주심 배당",
+    "hi": "14일 재판관회의",
+    "count": false
+   },
+   "summary": "헌법재판소가 조희대 대법원장 탄핵심판의 주심을 배당했습니다. 주심은 공개하지 않았고, 오는 14일 재판관회의에서 전담연구팀 구성 등을 논의할 예정입니다.",
+   "question": "대법원장 탄핵심판, 어떻게 보세요?",
+   "keywords": [
+    "탄핵심판",
+    "헌재"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "구글 딥마인드",
+  "short": "구글 딥마인드 '알파폴드 키놈' 공개 (12/10 공식 블로그) · 키나아제가 어떤 단백질을 켜고 끄는지 예측하는 연구용 모델 · 6개 종 1억 5천만 건 이상 예측을 EMBL-EBI와 알파폴드 DB에 공개 · 예측 도구이며 실험 검증은 별도",
+  "headline": "딥마인드\n알파폴드 키놈\n공개",
+  "point1": "세포 신호를 켜고 끄는 단백질의 표적을 예측",
+  "point1_sub": "구글 딥마인드 공식 블로그 (12/10)",
+  "point2": "6개 종, 1억 5천만 건 넘는 예측 공개",
+  "point2_sub": "EMBL-EBI와 알파폴드 DB · 연구용 예측 도구",
+  "verdict": "지켜보기",
+  "source": "구글 딥마인드 · EMBL (12/10)",
+  "icon": [
+   "Dna",
+   "Microscope"
+  ]
+ },
+ "market": {
+  "date_label": "현지 12/11(금) 정규장 종가",
+  "headline": "다우 −0.31%\nS&P +0.28%\n나스닥 +1.09%",
+  "dow": {
+   "value": 48993.88,
+   "pct": -0.31
+  },
+  "spx": {
+   "value": 7066.17,
+   "pct": 0.28
+  },
+  "ndx": {
+   "value": 23587.96,
+   "pct": 1.09
+  },
+  "note": "정규장 종가 · 전 거래일(12/10) 대비 · Yahoo Finance 기록 (At close 4:20 PM EST)",
+  "icon": [
+   "Up-down arrow"
+  ]
+ },
+ "oneliner": "AI 전화엔 규칙을\n예산엔 시간을",
+ "scripts": [
+  "AI가 대신 거는 상담전화, 정부가 지침을 만들기로 했습니다. 간밤 이슈, 핵심만 정리.",
+  "정부가 AI가 대신 거는 상담전화에 대응해, 이달 말까지 공공부문 임시 지침을 마련하기로 했습니다.",
+  "미국 상원, 임시예산안 절차 표결을 85대 14로 통과. 법안의 최종 의결과는 별개입니다.",
+  "헌재가 조희대 대법원장 탄핵심판 주심을 비공개로 배당했고, 14일 재판관회의에서 전담팀을 논의합니다.",
+  "구글 딥마인드, 세포 신호 단백질의 표적을 예측하는 연구용 AI 알파폴드 키놈 공개.",
+  "미국 증시 종가 기준 다우 0.31퍼센트 하락, 나스닥 종합 1.09퍼센트 상승. S&P 500은 0.28퍼센트 상승.",
+  "오늘의 한 줄. AI 전화엔 규칙을, 예산엔 시간을. AI가 대신 거는 전화, 받아 보셨나요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-12_0600_am.md",
+  "drive_id": "1QBfDnN6ALl9ycLLYUbGGB-obSQ9I4Vu-",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Abacus",
+  "Alarm clock",
+  "Artist palette",
+  "Balance scale",
+  "Ballot box with ballot",
+  "Banana",
+  "Bank",
+  "Bar chart",
+  "Battery",
+  "Building construction",
+  "Bullet train",
+  "Bust in silhouette",
+  "Calendar",
+  "Camera",
+  "Chains",
+  "Chart decreasing",
+  "Chart increasing",
+  "Check mark",
+  "Classical building",
+  "Clipboard",
+  "Cloud with snow",
+  "Coin",
+  "Computer disk",
+  "Construction",
+  "Copyright",
+  "Counterclockwise arrows button",
+  "Crayon",
+  "Dollar banknote",
+  "Down arrow",
+  "Droplet",
+  "Envelope",
+  "Envelope with arrow",
+  "Fountain pen",
+  "Fuel pump",
+  "Gear",
+  "Glasses",
+  "Glowing star",
+  "Headphone",
+  "Heavy dollar sign",
+  "High voltage",
+  "Hourglass done",
+  "Hourglass not done",
+  "Houses",
+  "Hundred points",
+  "Ice",
+  "Input numbers",
+  "Ledger",
+  "Light rail",
+  "Locomotive",
+  "Magic wand",
+  "Mantelpiece clock",
+  "Memo",
+  "Metro",
+  "Microphone",
+  "Money bag",
+  "Money with wings",
+  "Mountain",
+  "Mountain railway",
+  "Newspaper",
+  "No entry",
+  "Office building",
+  "Open file folder",
+  "Page facing up",
+  "Paintbrush",
+  "Pencil",
+  "Puzzle piece",
+  "Railway car",
+  "Railway track",
+  "Receipt",
+  "Red triangle pointed down",
+  "Robot",
+  "Rolled-up newspaper",
+  "Satellite",
+  "School",
+  "Scroll",
+  "Ship",
+  "Shopping bags",
+  "Snowflake",
+  "Snowman",
+  "Speech balloon",
+  "Spiral notepad",
+  "Station",
+  "Stopwatch",
+  "Studio microphone",
+  "Thermometer",
+  "Tram car",
+  "Trophy",
+  "Up arrow",
+  "Vertical traffic light"
+ ]
+}

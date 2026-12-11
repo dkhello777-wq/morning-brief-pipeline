@@ -1,0 +1,267 @@
+{
+ "edition": "pm",
+ "date_short": "12.09 WED",
+ "title": "오늘의\n국내 이슈\n저녁 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "철도노조\n내일 총파업 예고",
+  "hi": "오늘 밤 9시 시한",
+  "count": false
+ },
+ "question": "내일 기차 타세요? 파업 대비하셨나요?",
+ "keywords": [
+  "철도파업",
+  "모덱서스",
+  "탄핵안"
+ ],
+ "issues": [
+  {
+   "region": "철도노조 파업 예고",
+   "short": "철도노조, 9일 오후 9시까지 사측이 진전된 안을 내놓지 않으면 10일 오전 9시부터 총파업 예고 · 쟁점은 인력 충원·승진제도 개선·GTX-B 차량 정비 등 · 파업 돌입 전(연합뉴스 12/9)",
+   "headline": "철도노조\n내일 오전 9시\n총파업 예고",
+   "ill": {
+    "kind": "icon",
+    "label": "협상 시한 9일 21:00 · 결렬 시 10일 09:00 총파업 (연합뉴스 12/9)"
+   },
+   "icon": [
+    "Railway car",
+    "Railway track",
+    "Locomotive"
+   ],
+   "motion": "pulse",
+   "stat1": "오늘 21시",
+   "stat1_label": "사측 진전안 제시 시한",
+   "stat2": "내일 09시",
+   "stat2_label": "결렬 시 총파업 시작",
+   "source": "연합뉴스 · 뉴시스 (12/9)",
+   "hook": {
+    "q": "철도노조\n내일 총파업 예고",
+    "hi": "오늘 밤 9시 시한",
+    "count": false
+   },
+   "summary": "철도노조는 9일 오후 9시까지 사측이 진전된 안을 내놓지 않으면 10일 오전 9시부터 총파업에 들어가겠다고 밝혔습니다.",
+   "question": "내일 기차 타세요? 파업 대비하셨나요?",
+   "keywords": [
+    "철도파업",
+    "철도노조"
+   ]
+  },
+  {
+   "region": "삼성전자 모덱서스 인수",
+   "short": "삼성전자, 9일 임시 이사회에서 미국 데이터센터 냉각업체 모덱서스 지분 100%를 144억6천만 달러(약 19조200억 원)에 인수하는 계약 승인 · 삼성전자 역대 최대 M&A · 주주총회·기업결합 심사 거쳐 내년 3분기 중 마무리 예정",
+   "headline": "삼성전자\n美 냉각업체\n약 19조 원 인수",
+   "ill": {
+    "kind": "number",
+    "value": 19,
+    "decimals": 0,
+    "suffix": "조 원",
+    "label": "모덱서스 지분 100% · 144억6천만 달러 (삼성전자 발표, 연합뉴스 12/9)"
+   },
+   "icon": [
+    "Ice",
+    "Thermometer",
+    "Droplet"
+   ],
+   "motion": "bob",
+   "stat1": "약 19조 원",
+   "stat1_label": "역대 최대 M&A (계약 승인)",
+   "stat2": "내년 3분기",
+   "stat2_label": "인수 마무리 예정",
+   "source": "삼성전자 뉴스룸 · 연합뉴스 (12/9)",
+   "hook": {
+    "q": "삼성전자\n美 냉각업체 인수",
+    "hi": "약 19조 원",
+    "count": false
+   },
+   "summary": "삼성전자가 미국 데이터센터 냉각업체 모덱서스를 약 19조 원에 인수하는 계약을 승인했습니다. 인수 절차는 내년 3분기 중 마무리될 예정입니다.",
+   "question": "AI 데이터센터 냉각, 삼성의 새 먹거리가 될까요?",
+   "keywords": [
+    "삼성전자",
+    "모덱서스"
+   ]
+  },
+  {
+   "region": "대법원장 탄핵안",
+   "short": "조희대 대법원장 탄핵소추안, 9일 오후 3시 6분 국회 본회의 보고 · 범여권 의원 180명 제출 · 국회법 제130조: 보고 후 24시간 이후 72시간 이내 표결(법사위 회부 안 할 때) · 표결 전",
+   "headline": "대법원장 탄핵안\n본회의 보고\n표결 전",
+   "ill": {
+    "kind": "icon",
+    "label": "9일 15:06 본회의 보고 · 24시간 이후 72시간 이내 표결 (국회법 제130조)"
+   },
+   "icon": [
+    "Clipboard",
+    "Fountain pen"
+   ],
+   "motion": "sway",
+   "stat1": "180명",
+   "stat1_label": "탄핵소추안 제출 범여권 의원",
+   "stat2": "24~72시간",
+   "stat2_label": "보고 뒤 표결 기간",
+   "source": "연합뉴스 · 뉴스1 · 국회법 제130조 (12/9)",
+   "hook": {
+    "q": "대법원장 탄핵안\n본회의 보고",
+    "hi": "표결 전",
+    "count": false
+   },
+   "summary": "조희대 대법원장 탄핵소추안이 오늘 오후 국회 본회의에 보고됐습니다. 법사위에 회부하지 않으면 보고 후 24시간이 지난 시점부터 72시간 이내에 표결합니다.",
+   "question": "대법원장 탄핵 추진, 어떻게 보세요?",
+   "keywords": [
+    "탄핵안",
+    "대법원장"
+   ]
+  }
+ ],
+ "market": {
+  "date_label": "12/9(수) 정규장 마감",
+  "headline": "코스피 −1.27%\n코스닥 −0.67%",
+  "headline_short": "코스피 −1.27%, 코스닥 −0.67%",
+  "rows": [
+   {
+    "name": "코스피",
+    "value": 5260.88,
+    "pct": -1.27
+   },
+   {
+    "name": "코스닥",
+    "value": 724.63,
+    "pct": -0.67
+   }
+  ],
+  "note": "정규장 종가 · 원·달러 1,319.9원(−0.3원, 15:30 주간 종가) · 美 연준 금리 결정 12/10 04:00(KST)"
+ },
+ "oneliner": "파업 시한 앞두고\n증시는 숨 고르기",
+ "scripts": [
+  "철도노조, 내일 아침 아홉 시 총파업 예고. 오늘 이슈, 핵심만 정리.",
+  "철도노조, 오늘 밤 아홉 시까지 진전된 안이 없으면 내일 아침 아홉 시부터 총파업.",
+  "삼성전자, 미국 데이터센터 냉각업체 모덱서스를 약 19조 원에 인수하는 계약 승인.",
+  "조희대 대법원장 탄핵소추안 본회의 보고. 법사위 회부 없으면 24시간 뒤부터 72시간 안에 표결.",
+  "코스피는 1.27퍼센트 내린 5천260.88, 코스닥은 0.67퍼센트 내린 724.63에 마감. 연준 결정은 내일 새벽 네 시.",
+  "오늘의 한 줄. 파업 시한 앞두고, 증시는 숨 고르기. 내일 기차 타세요? 파업 대비하셨나요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-09_1700_pm.md",
+  "drive_id": "1AiMxz0LP6kCYUPumvJUJze4gprqiQhlb",
+  "job_id": "cardnews-20261209-1700",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Alarm clock",
+  "Artist palette",
+  "Automobile",
+  "Ballot box with ballot",
+  "Banana",
+  "Bell",
+  "Bookmark tabs",
+  "Books",
+  "Brain",
+  "Briefcase",
+  "Bullet train",
+  "Busts in silhouette",
+  "Calendar",
+  "Card file box",
+  "Card index dividers",
+  "Chains",
+  "Chart decreasing",
+  "Chart increasing",
+  "Check mark button",
+  "Cityscape",
+  "Clapper board",
+  "Classical building",
+  "Closed umbrella",
+  "Cloud with lightning and rain",
+  "Cloud with rain",
+  "Cloud with snow",
+  "Coin",
+  "Construction",
+  "Credit card",
+  "Desktop computer",
+  "Dollar banknote",
+  "Electric plug",
+  "Elephant",
+  "Envelope",
+  "Euro banknote",
+  "Eye",
+  "Factory",
+  "Film frames",
+  "Film projector",
+  "Framed picture",
+  "Gear",
+  "Graduation cap",
+  "Guitar",
+  "Hammer",
+  "Hammer and wrench",
+  "Handshake",
+  "Headphone",
+  "Heavy dollar sign",
+  "Hourglass done",
+  "Hourglass not done",
+  "House",
+  "Identification card",
+  "Key",
+  "Keyboard",
+  "Laptop",
+  "Link",
+  "Linked paperclips",
+  "Locked",
+  "Locked with pen",
+  "Loudspeaker",
+  "Magnifying glass tilted left",
+  "Magnifying glass tilted right",
+  "Megaphone",
+  "Memo",
+  "Military helmet",
+  "Milky way",
+  "Mobile phone",
+  "Money with wings",
+  "Mountain",
+  "Movie camera",
+  "Musical note",
+  "Musical score",
+  "Necktie",
+  "Newspaper",
+  "No entry",
+  "Package",
+  "Page facing up",
+  "Page with curl",
+  "Paintbrush",
+  "Pick",
+  "Police car light",
+  "Pushpin",
+  "Ringed planet",
+  "Rock",
+  "Rocket",
+  "Rolled-up newspaper",
+  "Round pushpin",
+  "Satellite antenna",
+  "Scroll",
+  "Shield",
+  "Ship",
+  "Shopping cart",
+  "Snail",
+  "Snowflake",
+  "Snowman",
+  "Sparkles",
+  "Speaking head",
+  "Speech balloon",
+  "Spiral calendar",
+  "Station",
+  "Stop sign",
+  "Stopwatch",
+  "Studio microphone",
+  "Sunrise",
+  "Sunrise over mountains",
+  "Thought balloon",
+  "Umbrella with rain drops",
+  "Unlocked",
+  "Warning",
+  "Water wave",
+  "Wind face",
+  "World map",
+  "Wrench",
+  "Writing hand"
+ ]
+}

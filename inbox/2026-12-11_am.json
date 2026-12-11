@@ -1,0 +1,252 @@
+{
+ "edition": "am",
+ "date_short": "12.11 FRI",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "미국 11월 물가\n1년 새 3.7%↑",
+  "hi": "한 달 새로는 −0.1%",
+  "count": false
+ },
+ "question": "요즘 장바구니 물가, 어떠세요?",
+ "keywords": [
+  "미국물가",
+  "탄핵심판",
+  "이스라엘"
+ ],
+ "issues": [
+  {
+   "region": "미국 11월 물가",
+   "short": "미 노동통계국 11월 소비자물가(CPI) · 전월 대비 −0.1%(계절조정) · 전년 동월 대비 +3.7% · 식품·에너지 뺀 근원 물가 전년 대비 +2.9% · 휘발유 전월 대비 −8.6% (미 동부 12/10 08:30 발표)",
+   "headline": "미국 11월 물가\n1년 새\n3.7% 상승",
+   "ill": {
+    "kind": "icon",
+    "label": "전월 −0.1% · 전년 +3.7% · 근원 +2.9% (미 노동통계국, 12/10)"
+   },
+   "icon": [
+    "Shopping bags",
+    "Fuel pump",
+    "Chart increasing"
+   ],
+   "motion": "pulse",
+   "stat1": "+3.7%",
+   "stat1_label": "1년 전보다 (전년 동월 대비)",
+   "stat2": "−0.1%",
+   "stat2_label": "한 달 전보다 (계절조정)",
+   "source": "미 노동통계국 CPI 발표 (12/10 현지)",
+   "hook": {
+    "q": "미국 11월 물가\n1년 새 3.7%↑",
+    "hi": "한 달 새로는 −0.1%",
+    "count": false
+   },
+   "summary": "미국의 11월 소비자물가는 한 달 전보다 0.1퍼센트 내렸지만, 1년 전보다는 3.7퍼센트 높았습니다. 식품과 에너지를 뺀 근원 물가는 1년 전보다 2.9퍼센트 올랐습니다.",
+   "question": "요즘 장바구니 물가, 어떠세요?",
+   "keywords": [
+    "미국물가",
+    "CPI"
+   ]
+  },
+  {
+   "region": "대법원장 탄핵심판",
+   "short": "국회, 조희대 대법원장 탄핵소추안 가결 → 직무 정지 · 헌재 10일 오후 7시 30분께 소추의결서 접수, 사건번호 2026헌나1 · 재판관 9명 중 6명 이상 찬성 시 파면 · 헌정사상 첫 대법원장 탄핵심판 (연합뉴스·뉴스1 12/10)",
+   "headline": "대법원장\n탄핵심판\n시작",
+   "ill": {
+    "kind": "icon",
+    "label": "헌재 사건번호 2026헌나1 · 10일 19:30께 접수 (연합뉴스 12/10)"
+   },
+   "icon": [
+    "Balance scale",
+    "Office building"
+   ],
+   "motion": "sway",
+   "stat1": "2026헌나1",
+   "stat1_label": "헌재 사건번호 · 10일 저녁 접수",
+   "stat2": "직무 정지",
+   "stat2_label": "파면 여부는 헌재가 결정",
+   "source": "연합뉴스 · 뉴스1 (12/10)",
+   "hook": {
+    "q": "대법원장\n탄핵심판 시작",
+    "hi": "헌재 2026헌나1",
+    "count": false
+   },
+   "summary": "헌법재판소가 어제 저녁 조희대 대법원장 탄핵 소추의결서를 접수했습니다. 조 대법원장의 직무는 정지됐고, 파면 여부는 헌재가 결정합니다.",
+   "question": "대법원장 탄핵심판, 어떻게 보세요?",
+   "keywords": [
+    "탄핵심판",
+    "대법원장"
+   ]
+  },
+  {
+   "region": "이스라엘 새 내각",
+   "short": "이스라엘 의회(크네세트), 가디 아이젠코트 내각 인준 · 찬성 58·반대 50·기권 11 (현지 12/10) · 아이젠코트 총리 선서, 네타냐후는 야당으로 (AP·로이터)",
+   "headline": "이스라엘\n아이젠코트\n새 총리",
+   "ill": {
+    "kind": "icon",
+    "label": "찬성 58 · 반대 50 · 기권 11 (현지 12/10, AP·BBC)"
+   },
+   "icon": [
+    "Bust in silhouette",
+    "Counterclockwise arrows button"
+   ],
+   "motion": "bob",
+   "stat1": "58대 50",
+   "stat1_label": "내각 인준 투표 (기권 11)",
+   "stat2": "총리 교체",
+   "stat2_label": "네타냐후 → 아이젠코트",
+   "source": "AP · 로이터 (12/10 현지)",
+   "hook": {
+    "q": "이스라엘\n총리 교체",
+    "hi": "58대 50 인준",
+    "count": false
+   },
+   "summary": "이스라엘 의회가 찬성 58표, 반대 50표로 새 내각을 인준했습니다. 가디 아이젠코트가 베냐민 네타냐후의 뒤를 이어 총리에 올랐습니다.",
+   "question": "이스라엘 새 정부, 달라질까요?",
+   "keywords": [
+    "이스라엘",
+    "아이젠코트"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "젠틀몬스터",
+  "short": "젠틀몬스터·구글·삼성 AI 안경(인텔리전트 아이웨어) 12/10 국내 출시 · 제미나이 음성 기능 · 국내 65만 원부터(기본 투명 렌즈 기준) · 미국·한국 판매 (구글 공식 블로그·젠틀몬스터 공식몰)",
+  "headline": "젠틀몬스터\n구글 AI 안경\n국내 출시",
+  "point1": "말로 부르는 제미나이, 길 안내·통역·음악 제어",
+  "point1_sub": "구글 공식 블로그 · 젠틀몬스터 공식몰",
+  "point2": "국내 65만 원부터",
+  "point2_sub": "기본 투명 렌즈 기준 · 12월 10일 출시",
+  "verdict": "지켜보기",
+  "source": "구글 공식 블로그 · 젠틀몬스터 공식몰",
+  "icon": [
+   "Glasses",
+   "Speech balloon"
+  ]
+ },
+ "market": {
+  "date_label": "현지 12/10(목) 정규장 종가",
+  "headline": "다우 −3.13%\nS&P −2.91%\n나스닥 −3.03%",
+  "dow": {
+   "value": 49148.59,
+   "pct": -3.13
+  },
+  "spx": {
+   "value": 7046.57,
+   "pct": -2.91
+  },
+  "ndx": {
+   "value": 23334.34,
+   "pct": -3.03
+  },
+  "note": "정규장 종가 · 전 거래일(12/9) 대비 · Yahoo Finance 기록 (At close 4:12 PM EST)",
+  "icon": [
+   "Red triangle pointed down"
+  ]
+ },
+ "oneliner": "물가는 3.7%\n심판은 헌재로",
+ "scripts": [
+  "미국 11월 물가, 1년 새 3.7퍼센트 상승. 대법원장 탄핵심판 시작. 간밤 이슈, 핵심만 정리.",
+  "미국 11월 소비자물가, 한 달 전보다 0.1퍼센트 내렸지만 1년 전보다는 3.7퍼센트 높았습니다.",
+  "헌재가 어제 저녁 조희대 대법원장 탄핵 소추의결서를 접수했습니다. 직무는 정지됐고, 파면 여부는 헌재가 정합니다.",
+  "이스라엘 의회가 58대 50으로 새 내각을 인준했습니다. 가디 아이젠코트가 네타냐후 뒤를 이어 총리에 올랐습니다.",
+  "젠틀몬스터가 구글·삼성과 만든 AI 안경을 국내 출시했습니다. 제미나이 음성 기능을 지원하고, 65만 원부터입니다.",
+  "미국 증시 종가 기준 다우 3.13퍼센트 하락, 나스닥 종합 3.03퍼센트 하락. S&P 500은 2.91퍼센트 하락.",
+  "오늘의 한 줄. 물가는 3.7퍼센트, 심판은 헌재로. 요즘 장바구니 물가, 어떠세요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-11_0600_am.md",
+  "drive_id": "1Yfs6_l3c4BS3keZBhHTGb7MCMQbGmQ3c",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Abacus",
+  "Alarm clock",
+  "Artist palette",
+  "Ballot box with ballot",
+  "Banana",
+  "Bank",
+  "Bar chart",
+  "Battery",
+  "Briefcase",
+  "Bullet train",
+  "Card file box",
+  "Chains",
+  "Chart decreasing",
+  "Check mark",
+  "Clapper board",
+  "Classical building",
+  "Clipboard",
+  "Cloud with snow",
+  "Coin",
+  "Computer disk",
+  "Crayon",
+  "Credit card",
+  "Dollar banknote",
+  "Droplet",
+  "Envelope with arrow",
+  "Film frames",
+  "Fountain pen",
+  "Framed picture",
+  "Gear",
+  "Handshake",
+  "Headphone",
+  "Heavy dollar sign",
+  "High voltage",
+  "Hourglass not done",
+  "Houses",
+  "Hundred points",
+  "Ice",
+  "Identification card",
+  "Input numbers",
+  "Ledger",
+  "Light rail",
+  "Link",
+  "Linked paperclips",
+  "Locomotive",
+  "Loudspeaker",
+  "Magic wand",
+  "Magnifying glass tilted right",
+  "Memo",
+  "Metro",
+  "Milky way",
+  "Money bag",
+  "Money with wings",
+  "Mountain",
+  "Mountain railway",
+  "Movie camera",
+  "Necktie",
+  "Newspaper",
+  "No entry",
+  "Open file folder",
+  "Page facing up",
+  "Page with curl",
+  "Paintbrush",
+  "Pencil",
+  "Puzzle piece",
+  "Railway car",
+  "Railway track",
+  "Receipt",
+  "Ringed planet",
+  "Robot",
+  "Rocket",
+  "Rolled-up newspaper",
+  "Round pushpin",
+  "School",
+  "Scroll",
+  "Ship",
+  "Snowflake",
+  "Snowman",
+  "Station",
+  "Stopwatch",
+  "Studio microphone",
+  "Thermometer",
+  "Tram car",
+  "Unlocked",
+  "Up arrow",
+  "Warning"
+ ]
+}

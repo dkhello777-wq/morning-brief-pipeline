@@ -1,0 +1,259 @@
+{
+ "edition": "pm",
+ "date_short": "12.06 SUN",
+ "title": "오늘의\n국내 이슈\n저녁 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "월요일도\n전국에 비",
+  "hi": "강풍·빗길 유의",
+  "count": false
+ },
+ "question": "월요일 출근길, 어떻게 가세요?",
+ "keywords": [
+  "월요일날씨",
+  "방위비",
+  "YTN"
+ ],
+ "issues": [
+  {
+   "region": "월요일 날씨",
+   "short": "기상청 12/6 11:00 단기예보 · 12/7(월) 전국 비 · 바람 강하게 부는 곳 있음 · 시설물 점검, 빗길·낮은 시야 운전 유의",
+   "headline": "월요일도\n전국에\n비",
+   "ill": {
+    "kind": "icon",
+    "label": "12/7(월) 전국 비 · 강풍·풍랑 유의 (기상청 12/6 11:00)"
+   },
+   "icon": [
+    "Cloud with rain",
+    "Closed umbrella",
+    "Automobile"
+   ],
+   "motion": "sway",
+   "stat1": "전국 비",
+   "stat1_label": "12/7(월) 예보",
+   "stat2": "강풍",
+   "stat2_label": "강풍·풍랑 유의 · 빗길 운전 조심",
+   "source": "기상청 (12/6 11:00)",
+   "hook": {
+    "q": "월요일도\n전국에 비",
+    "hi": "강풍·빗길 유의",
+    "count": false
+   },
+   "summary": "월요일인 내일도 전국에 비가 오겠습니다. 바람이 강하게 부는 곳이 있어 시설물을 점검하고, 운전할 때는 빗길과 낮은 시야에 유의하세요.",
+   "question": "월요일 출근길, 어떻게 가세요?",
+   "keywords": [
+    "월요일날씨",
+    "강풍"
+   ]
+  },
+  {
+   "region": "미 국방장관 발언",
+   "short": "헤그세스 미 국방장관, 현지 12/5 레이건 국방포럼에서 일본 방위비 증액 촉구 · 한국의 국내총생산(GDP) 3.5% 국방비 지출 기존 약속 언급 · 3.5%는 현행 지출률이나 새 합의 아님",
+   "headline": "미 국방장관\n일본에\n방위비 증액 촉구",
+   "ill": {
+    "kind": "number",
+    "value": 3.5,
+    "decimals": 1,
+    "suffix": "%",
+    "label": "한국의 GDP 대비 국방비 지출 기존 약속 · 새 합의 아님 (헤그세스 언급, 현지 12/5)"
+   },
+   "icon": [
+    "Military helmet",
+    "Chart increasing",
+    "Megaphone"
+   ],
+   "motion": "pulse",
+   "stat1": "3.5%",
+   "stat1_label": "한국 GDP 대비 국방비 · 기존 약속",
+   "stat2": "증액 촉구",
+   "stat2_label": "일본 방위비 · 레이건 국방포럼",
+   "source": "미 국방부 영상 · 연합뉴스 (12/5~6)",
+   "hook": {
+    "q": "미 국방장관\n일본 방위비 증액 촉구",
+    "hi": "한국 3.5% 약속 언급",
+    "count": false
+   },
+   "summary": "헤그세스 미국 국방장관이 현지 5일 레이건 국방포럼에서 일본의 방위비 증액을 촉구했습니다. 한국이 국내총생산의 3.5퍼센트를 국방비로 쓰겠다고 한 기존 약속도 언급했습니다.",
+   "question": "방위비 증액 요구, 어떻게 보세요?",
+   "keywords": [
+    "방위비",
+    "헤그세스"
+   ]
+  },
+  {
+   "region": "YTN 민영화 수사",
+   "short": "YTN 민영화 과정 정부 개입 의혹 합동 특별수사본부, 12/6 추경호 대구시장 피의자 신분 소환 조사 · 혐의 확정 아님 · 조사 결과·처분 미정",
+   "headline": "YTN 민영화\n의혹 수사\n추경호 소환",
+   "ill": {
+    "kind": "icon",
+    "label": "합동 특별수사본부 · 피의자 신분 조사 · 혐의 확정 아님 (연합뉴스·MBC 12/6)"
+   },
+   "icon": [
+    "Magnifying glass tilted left",
+    "Card index dividers",
+    "Satellite antenna"
+   ],
+   "motion": "bob",
+   "stat1": "소환 조사",
+   "stat1_label": "추경호 대구시장 · 피의자 신분 (12/6)",
+   "stat2": "확정 아님",
+   "stat2_label": "혐의·처분 미정",
+   "source": "연합뉴스 · MBC (12/6)",
+   "hook": {
+    "q": "YTN 민영화 의혹\n추경호 소환 조사",
+    "hi": "혐의 확정 아님",
+    "count": false
+   },
+   "summary": "YTN 민영화 과정의 정부 개입 의혹을 수사하는 합동 특별수사본부가 오늘 추경호 대구시장을 피의자 신분으로 불러 조사했습니다. 혐의가 확정된 것은 아닙니다.",
+   "question": "YTN 민영화 수사, 어떻게 보세요?",
+   "keywords": [
+    "YTN",
+    "추경호"
+   ]
+  }
+ ],
+ "market": {
+  "date_label": "12/4(금) 정규장 마감 · 12/6 일요일 휴장",
+  "headline": "코스피 −5.01%\n코스닥 −5.92%",
+  "headline_short": "코스피 −5.01%, 코스닥 −5.92%",
+  "rows": [
+   {
+    "name": "코스피",
+    "value": 5241.55,
+    "pct": -5.01
+   },
+   {
+    "name": "코스닥",
+    "value": 711.39,
+    "pct": -5.92
+   }
+  ],
+  "note": "일요일 휴장 · 12/4(금) 정규장 종가 · 전 거래일 대비"
+ },
+ "oneliner": "월요일엔 우산\n방위비 압박은 계속",
+ "scripts": [
+  "월요일인 내일도 전국에 비가 오겠습니다. 오늘 이슈, 핵심만 정리.",
+  "내일 전국에 비. 바람이 강한 곳이 있어 시설물을 점검하고, 빗길과 낮은 시야에 유의하세요.",
+  "헤그세스 미 국방장관, 일본에 방위비 증액 촉구. 한국의 국내총생산 3.5퍼센트 국방비 약속도 언급.",
+  "YTN 민영화 의혹 합동 특별수사본부, 추경호 대구시장을 피의자로 불러 조사. 혐의가 확정된 건 아닙니다.",
+  "오늘 국내 증시는 휴장입니다. 금요일 정규장 마감 기준 코스피는 5.01퍼센트, 코스닥은 5.92퍼센트 내렸습니다.",
+  "오늘의 한 줄. 월요일엔 우산, 방위비 압박은 계속. 월요일 출근길, 어떻게 가세요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-06_1700_pm.md",
+  "drive_id": "1f7pLeCmepFu0KWkf-phVc_BW7sFgv5tU",
+  "job_id": "cardnews-20261206-1700",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Airplane",
+  "Artist palette",
+  "Balance scale",
+  "Bank",
+  "Bar chart",
+  "Battery",
+  "Bellhop bell",
+  "Calendar",
+  "Chart decreasing",
+  "Cityscape",
+  "Classical building",
+  "Clipboard",
+  "Cloud with lightning and rain",
+  "Coin",
+  "Construction worker",
+  "Credit card",
+  "Crescent moon",
+  "Crystal ball",
+  "Desktop computer",
+  "Dollar banknote",
+  "Dove",
+  "Down arrow",
+  "Ear",
+  "Envelope with arrow",
+  "Eye",
+  "Factory",
+  "Factory worker",
+  "Family",
+  "Film projector",
+  "Flag in hole",
+  "Gem stone",
+  "Globe showing Asia-Australia",
+  "Globe with meridians",
+  "Guitar",
+  "Handshake",
+  "Headphone",
+  "Heavy dollar sign",
+  "Hourglass done",
+  "Hourglass not done",
+  "Joystick",
+  "Judge",
+  "Key",
+  "Keyboard",
+  "Ledger",
+  "Left speech bubble",
+  "Light bulb",
+  "Locked",
+  "Locked with key",
+  "Locked with pen",
+  "Locomotive",
+  "Magnifying glass tilted right",
+  "Mantelpiece clock",
+  "Martial arts uniform",
+  "Mechanical arm",
+  "Memo",
+  "Microphone",
+  "Money bag",
+  "Money with wings",
+  "Musical note",
+  "Musical score",
+  "Newspaper",
+  "Night with stars",
+  "Notebook",
+  "Office building",
+  "Office worker",
+  "Old key",
+  "Open file folder",
+  "Owl",
+  "Package",
+  "Page facing up",
+  "Passport control",
+  "Pick",
+  "Puzzle piece",
+  "Radio",
+  "Railway track",
+  "Receipt",
+  "Red triangle pointed down",
+  "Robot",
+  "Rock",
+  "Rocket",
+  "Scroll",
+  "Seedling",
+  "Shield",
+  "Speaker high volume",
+  "Speaking head",
+  "Speech balloon",
+  "Spiral calendar",
+  "Spiral notepad",
+  "Stopwatch",
+  "Studio microphone",
+  "Sunrise",
+  "Tear-off calendar",
+  "Technologist",
+  "Telescope",
+  "Television",
+  "Ten-thirty",
+  "Toolbox",
+  "Trophy",
+  "Umbrella with rain drops",
+  "Video game",
+  "Wallet",
+  "Waving hand",
+  "Wind face",
+  "World map",
+  "Writing hand"
+ ]
+}
