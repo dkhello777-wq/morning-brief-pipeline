@@ -1,0 +1,257 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.12 SAT",
+ "title": "간밤의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "챗GPT 새 모델\n뭐가 달라졌나?",
+  "hi": "사용량 3배↑",
+  "count": false
+ },
+ "question": "새 GPT, 여러분은 어디에 먼저 써 보시겠어요?",
+ "keywords": [
+  "AI뉴스",
+  "GPT6.3",
+  "엔비디아"
+ ],
+ "issues": [
+  {
+   "region": "오픈AI 새 모델",
+   "short": "GPT-6.3 아스트라",
+   "headline": "챗GPT 새 모델\n포함 사용량\n3배로",
+   "ill": {
+    "kind": "number",
+    "value": 3,
+    "suffix": "배",
+    "label": "플러스·프로·비즈니스 포함 사용량 (GPT-6.2 대비)"
+   },
+   "icon": [
+    "Laptop",
+    "Film projector"
+   ],
+   "motion": "bob",
+   "stat1": "3배",
+   "stat1_label": "플러스·프로·비즈니스 포함 사용량 (GPT-6.2 대비)",
+   "stat2": "24시간+",
+   "stat2_label": "코덱스·API '퍼시스턴트 모드', 때로 하루 넘게 작업",
+   "source": "OpenAI · VentureBeat",
+   "hook": {
+    "q": "챗GPT 새 모델\n뭐가 달라졌나?",
+    "hi": "사용량 3배↑",
+    "count": false
+   },
+   "summary": "오픈AI가 12월 11일(현지) 새 최상위 모델 GPT-6.3 아스트라를 내놨습니다. 챗GPT 플러스·프로·비즈니스·에듀·엔터프라이즈와 API부터 적용되고, 플러스·프로·비즈니스 구독자의 포함 사용량은 GPT-6.2 아스트라의 3배입니다. 음성과 영상을 텍스트처럼 토큰으로 직접 처리하고, 코덱스와 API에서는 한 작업을 몇 시간, 때로 하루 넘게 이어 가는 '퍼시스턴트 모드'가 들어갔습니다. API 가격은 100만 토큰당 입력 8달러·출력 40달러로 이전과 같습니다.",
+   "question": "새 GPT, 여러분은 어디에 먼저 써 보시겠어요?",
+   "keywords": [
+    "GPT6.3",
+    "챗GPT"
+   ]
+  },
+  {
+   "region": "엔비디아 판매 방식",
+   "short": "델 −8.85%",
+   "headline": "엔비디아 서버\n소유권 안 넘긴다\n델 −8.85%",
+   "ill": {
+    "kind": "alert",
+    "value": 8.85,
+    "suffix": "%",
+    "label": "델 하루 하락폭 (12/11)"
+   },
+   "icon": [
+    "Package",
+    "Locked with key"
+   ],
+   "motion": "spin",
+   "stat1": "−8.85%",
+   "stat1_label": "델 종가 300.80달러 (12/11)",
+   "stat2": "소유권\n유지",
+   "stat2_label": "베라 루빈, 지역 클라우드엔 즉시 이 방식 적용",
+   "source": "AP · TechTarget · Yahoo Finance",
+   "hook": {
+    "q": "엔비디아 서버\n소유권 유지",
+    "hi": "델 −8.85%",
+    "count": false
+   },
+   "summary": "엔비디아 젠슨 황 CEO가 12월 10일(현지) 미 하원 정보위원회 비공개 청문회에서 자사 칩이 중국으로 빼돌려진 데 대해 사과하고, 지역 클라우드 업체에는 완제품 시스템을 공급하되 엔비디아가 소유권을 유지하는 '엔드투엔드 준법 모델'을 발표했습니다. 최신 베라 루빈 시스템부터 지역 클라우드에 이 방식으로 즉시 제공하고, 정기 실사와 GPU 위치 확인도 넣습니다. 여야 의원들은 답변에 불만을 나타냈습니다. 이튿날 AI 서버 제조사 델 주가는 8.85% 내린 300.80달러에 마감했습니다.",
+   "question": "서버 소유권을 안 넘기는 엔비디아, 클라우드 가격은 어떻게 될까요?",
+   "keywords": [
+    "엔비디아",
+    "델"
+   ]
+  },
+  {
+   "region": "카카오 오픈소스",
+   "short": "카나나 온디바이스",
+   "headline": "카카오 AI\n폰 안에서\n보고 듣는다",
+   "ill": {
+    "kind": "number",
+    "value": 13,
+    "suffix": "억",
+    "label": "매개변수 (스마트폰용 경량 모델)"
+   },
+   "icon": [
+    "Mobile phone",
+    "Eye"
+   ],
+   "motion": "bob",
+   "stat1": "13억",
+   "stat1_label": "매개변수 · 사진·음성을 기기 안에서 처리",
+   "stat2": "74.1점",
+   "stat2_label": "한국어 이미지 평균, 네이버 모델보다 13.1점↑ (카카오 비교)",
+   "source": "카카오 · Hugging Face · 테크월드",
+   "hook": {
+    "q": "카카오 AI\n서버 없이도?",
+    "hi": "매개변수 13억",
+    "count": false
+   },
+   "summary": "카카오가 12월 11일 텍스트·이미지·음성을 함께 이해하는 온디바이스 모델 '카나나-2-o-1.3b'를 허깅페이스에 오픈소스로 공개했습니다. 매개변수 13억 개 경량 모델로 기기 안에서 추론해 사진과 음성을 외부 서버로 보내지 않고, 메모리를 약 3분의 1로 줄인 4비트 양자화 모델도 함께 냈습니다. 카카오 자체 비교에서 한국어 이미지 평균 74.1점으로 네이버 HyperCLOVAX-SEED-Omni-8B보다 13.1점, 한국어 오디오 65.6점으로 크래프톤 Raon-Speech-9B보다 0.3점 높았습니다. 카나나 오픈 라이선스로 조건에 따라 상업 이용이 가능합니다.",
+   "keywords": [
+    "카카오",
+    "온디바이스AI"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "구글",
+  "short": "제미나이 플러그인",
+  "headline": "제미나이에\n@로 부르는\n플러그인",
+  "point1": "생산성·여행·비즈니스 3종 묶음 호출",
+  "point1_sub": "개인 구글 계정(18세 이상)·워크스페이스 · 사용자가 직접 켜야 함",
+  "point2": "항공·호텔·일정표를 한 번에 짤 때 쓰면 됩니다.",
+  "point2_sub": "12/10 공지 · 한국어·지역별 제공 범위는 공지에 없음",
+  "verdict": "써먹기",
+  "source": "구글 워크스페이스 업데이트 블로그",
+  "icon": [
+   "Airplane",
+   "Toolbox",
+   "Magnet"
+  ]
+ },
+ "market": {
+  "date_label": "12/11 마감 (KST 06:00)",
+  "headline": "나스닥 반등\n+1.09%\n주간 −2.48%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 23587.96,
+    "pct": 1.09
+   },
+   {
+    "name": "브로드컴",
+    "value": 350.8,
+    "pct": 8.72
+   },
+   {
+    "name": "델",
+    "value": 300.8,
+    "pct": -8.85
+   }
+  ],
+  "note": "주간 나스닥 −2.48% (12/4 24,186.78 → 12/11 23,587.96) · 엔비디아 +1.56%",
+  "icon": [
+   "Desktop computer"
+  ]
+ },
+ "oneliner": "AI 경쟁의 다음은\n누가 쥐고\n어디서 돌리느냐",
+ "scripts": [
+  "챗GPT 새 모델, 뭐가 달라졌나? 포함 사용량 3배. 오늘 AI, 핵심만 정리.",
+  "오픈AI가 GPT 6.3 아스트라 출시. 플러스·프로 등 포함 사용량 3배, 에이피아이 가격은 그대로입니다.",
+  "엔비디아, 지역 클라우드엔 서버 소유권을 넘기지 않고 공급하기로. 다음 날 델 주가는 8.85퍼센트 하락.",
+  "카카오가 폰 안에서 사진과 음성을 이해하는 13억 매개변수 모델을 오픈소스로 풀었습니다.",
+  "구글 제미나이 앱에 골뱅이로 부르는 플러그인 세 묶음이 생겼습니다. 항공과 호텔, 일정표를 한 번에 짤 때 쓰면 됩니다.",
+  "나스닥 1.09퍼센트 반등, 주간 2.48퍼센트 하락. 브로드컴 8.72퍼센트 상승, 델 8.85 하락.",
+  "오늘의 한 줄. AI 경쟁의 다음은 누가 쥐고 어디서 돌리느냐입니다. 새 GPT, 여러분은 어디에 먼저 써 보시겠어요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [],
+ "recent_icons": [
+  "Abacus",
+  "Artist palette",
+  "Balance scale",
+  "Ballot box with ballot",
+  "Banana",
+  "Bank",
+  "Bar chart",
+  "Battery",
+  "Building construction",
+  "Bust in silhouette",
+  "Calendar",
+  "Camera",
+  "Card index dividers",
+  "Chart decreasing",
+  "Chart increasing",
+  "Check mark",
+  "Check mark button",
+  "Clipboard",
+  "Coin",
+  "Computer disk",
+  "Construction",
+  "Copyright",
+  "Counterclockwise arrows button",
+  "Crayon",
+  "Dna",
+  "Dollar banknote",
+  "Down arrow",
+  "Droplet",
+  "Envelope",
+  "Envelope with arrow",
+  "Fountain pen",
+  "Fuel pump",
+  "Gear",
+  "Glasses",
+  "Glowing star",
+  "Headphone",
+  "Heavy dollar sign",
+  "High voltage",
+  "Hourglass done",
+  "Houses",
+  "Hundred points",
+  "Ice",
+  "Input numbers",
+  "Ledger",
+  "Left speech bubble",
+  "Light rail",
+  "Locomotive",
+  "Magic wand",
+  "Mantelpiece clock",
+  "Memo",
+  "Metro",
+  "Microphone",
+  "Microscope",
+  "Money bag",
+  "Money with wings",
+  "Mountain railway",
+  "Newspaper",
+  "No entry",
+  "Office building",
+  "Open file folder",
+  "Page facing up",
+  "Paintbrush",
+  "Pencil",
+  "Puzzle piece",
+  "Railway car",
+  "Railway track",
+  "Receipt",
+  "Red triangle pointed down",
+  "Robot",
+  "Rolled-up newspaper",
+  "Satellite",
+  "School",
+  "Scroll",
+  "Shield",
+  "Shopping bags",
+  "Speech balloon",
+  "Spiral calendar",
+  "Spiral notepad",
+  "Stopwatch",
+  "Studio microphone",
+  "Telephone receiver",
+  "Thermometer",
+  "Tram car",
+  "Trophy",
+  "Up arrow",
+  "Up-down arrow",
+  "Vertical traffic light"
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true
+}
