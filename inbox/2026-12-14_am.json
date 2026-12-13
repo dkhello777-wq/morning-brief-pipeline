@@ -1,0 +1,238 @@
+{
+ "edition": "am",
+ "date_short": "12.14 MON",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "마이애미 G20\n오늘 개막",
+  "hi": "현지 14일 · 이 대통령 발언 예정",
+  "count": false
+ },
+ "question": "이번 G20, 가장 궁금한 건 뭔가요?",
+ "keywords": [
+  "G20",
+  "베트남",
+  "헌재"
+ ],
+ "issues": [
+  {
+   "region": "마이애미 G20 개막",
+   "short": "G20 정상회의 미국 마이애미서 현지 12/14~15 · 이재명 대통령 14일 1세션 '성장 및 규제 완화' 발언·논의 예정, 저녁 트럼프 대통령 주최 리셉션·만찬 · 15일 '에너지 풍요'·'혁신' 세션 · 양자회담은 조율되는 대로 공지 (청와대 브리핑 12/10)",
+   "headline": "마이애미\nG20\n오늘 개막",
+   "ill": {
+    "kind": "icon",
+    "label": "현지 12/14~15 · 1세션 '성장 및 규제 완화' (청와대)"
+   },
+   "icon": [
+    "World map",
+    "Handshake"
+   ],
+   "motion": "sway",
+   "stat1": "14~15일",
+   "stat1_label": "G20 정상회의 (현지)",
+   "stat2": "발언 예정",
+   "stat2_label": "이 대통령 · 성장 및 규제 완화 세션",
+   "source": "청와대 브리핑 (12/10)",
+   "hook": {
+    "q": "마이애미 G20\n오늘 개막",
+    "hi": "이 대통령 발언 예정",
+    "count": false
+   },
+   "summary": "마이애미에서 주요 20개국 정상회의가 현지시간 14일 열립니다. 이재명 대통령은 성장과 규제 완화 세션에서 발언할 예정입니다.",
+   "question": "이번 G20, 가장 궁금한 건 뭔가요?",
+   "keywords": [
+    "G20",
+    "마이애미"
+   ]
+  },
+  {
+   "region": "미·베트남 무역협정",
+   "short": "그리어 미 무역대표, 현지 12/13 폭스뉴스 인터뷰: 베트남이 미국산 공산품 관세를 모두 0으로, 농산물도 거의 전부 0으로 · G20 기간 서명 예정 협정 (로이터) · 백악관: 트럼프 대통령이 현지 월요일 G20 계기 또 럼 주석과 서명 예정 · 미국의 베트남산 수입 관세 0이 아님, 서명·발효 전",
+   "headline": "베트남\n미국산 공산품\n관세 0 예정",
+   "ill": {
+    "kind": "icon",
+    "label": "미 무역대표 발언 · G20서 서명 예정 (로이터)"
+   },
+   "icon": [
+    "Ship",
+    "Dollar banknote"
+   ],
+   "motion": "bob",
+   "stat1": "0%",
+   "stat1_label": "베트남의 미국산 공산품 관세 (예정)",
+   "stat2": "서명 예정",
+   "stat2_label": "G20 기간 (현지)",
+   "source": "로이터 · 미 무역대표 (12/13 현지)",
+   "hook": {
+    "q": "베트남, 미국산\n공산품 관세 0",
+    "hi": "G20서 서명 예정",
+    "count": false
+   },
+   "summary": "미 무역대표는 G20에서 서명할 협정에 베트남의 미국산 공산품 관세를 없애는 내용이 담겼다고 밝혔습니다. 아직 서명 전입니다.",
+   "question": "베트남 관세 철폐, 우리 수출엔 어떨까요?",
+   "keywords": [
+    "베트남",
+    "무역협정"
+   ]
+  },
+  {
+   "region": "헌재 재판관회의",
+   "short": "헌법재판소, 12/14 오후 재판관회의 열어 조희대 대법원장 탄핵심판(2026헌나1) 전담연구팀 구성과 향후 심리 절차 논의 예정 · 재판관 9명 전원 참석 예정 · 내부 회의로 공개변론·선고 아님 (연합뉴스 12/13)",
+   "headline": "헌재\n오늘 오후\n재판관회의",
+   "ill": {
+    "kind": "icon",
+    "label": "대법원장 탄핵심판 절차 논의 예정 (연합뉴스)"
+   },
+   "icon": [
+    "Balance scale",
+    "Briefcase"
+   ],
+   "motion": "pulse",
+   "stat1": "9명",
+   "stat1_label": "재판관 전원 참석 예정",
+   "stat2": "오늘 오후",
+   "stat2_label": "전담연구팀·심리 절차 논의",
+   "source": "연합뉴스 (12/13)",
+   "hook": {
+    "q": "헌재 오늘\n재판관회의",
+    "hi": "대법원장 탄핵심판 준비",
+    "count": false
+   },
+   "summary": "헌법재판소는 오늘 오후 재판관회의를 열어 조희대 대법원장 탄핵심판 전담연구팀과 심리 절차를 논의할 예정입니다.",
+   "question": "탄핵심판, 어떻게 진행될까요?",
+   "keywords": [
+    "헌재",
+    "탄핵심판"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "과기정통부",
+  "short": "전국민 무료 AI 서비스 '모두의 AI' 12/15(화) 출시 예정 · 국내 AI 모델로 개발한 3개 서비스: SKT '에이닷올', 카카오 '톡톡박사', KT '이음큐브' (과기정통부 12/2 보도자료) · 14일 오후 공개 행사 (연합뉴스)",
+  "headline": "'모두의 AI'\n내일\n3종 출시",
+  "point1": "SKT 에이닷올 · 카카오 톡톡박사 · KT 이음큐브",
+  "point1_sub": "과기정통부 보도자료 (12/2)",
+  "point2": "국내 AI 모델로 개발, 15일 출시 예정",
+  "point2_sub": "전국민 무료 서비스 · 3개 서비스(신규 모델 3개 아님)",
+  "verdict": "지켜보기",
+  "source": "과학기술정보통신부 (12/2)",
+  "icon": [
+   "Robot",
+   "Speaking head"
+  ]
+ },
+ "market": {
+  "date_label": "현지 12/11(금) 정규장 종가 · 주말 휴장",
+  "headline": "다우 −0.3%\nS&P +0.3%\n나스닥 +1.1%",
+  "dow": {
+   "value": 48993.88,
+   "pct": -0.3
+  },
+  "spx": {
+   "value": 7066.17,
+   "pct": 0.3
+  },
+  "ndx": {
+   "value": 23587.96,
+   "pct": 1.1
+  },
+  "note": "정규장 종가 · 전 거래일(12/10) 대비 · AP·Yahoo Finance · 주말 휴장",
+  "icon": [
+   "Night with stars"
+  ]
+ },
+ "oneliner": "정상들은 마이애미로\n협정은 서명 앞으로",
+ "scripts": [
+  "마이애미에서 주요 20개국 정상회의가 현지 14일 열립니다. 간밤 이슈, 핵심만 정리.",
+  "마이애미 G20 정상회의가 현지 14일 열리고, 이재명 대통령은 성장과 규제 완화 세션에서 발언할 예정입니다.",
+  "미 무역대표는 G20에서 서명할 협정에 베트남의 미국산 공산품 관세를 없애는 내용이 담겼다고 밝혔습니다.",
+  "헌법재판소는 오늘 오후 재판관회의를 열어 조희대 대법원장 탄핵심판 심리 절차를 논의할 예정입니다.",
+  "국내 AI 모델을 활용한 '모두의 AI' 서비스 세 종은 내일 출시될 예정입니다.",
+  "뉴욕 증시는 주말 휴장. 금요일 정규장에선 나스닥 1.1퍼센트, S&P 500 0.3퍼센트 올랐고 다우는 0.3퍼센트 내렸습니다.",
+  "오늘의 한 줄. 정상들은 마이애미로, 협정은 서명 앞으로. 이번 G20, 가장 궁금한 건 뭔가요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-14_0600_am.md",
+  "drive_id": "19Kis3JXIEf8KNPWLJdfrU3D-c0AWwPgG",
+  "version": "v01",
+  "claude_added": []
+ },
+ "recent_icons": [
+  "Airplane",
+  "Airplane departure",
+  "Black nib",
+  "Bookmark",
+  "Brick",
+  "Building construction",
+  "Calendar",
+  "Camera",
+  "Card index dividers",
+  "Chart decreasing",
+  "Check mark button",
+  "Classical building",
+  "Compass",
+  "Construction",
+  "Copyright",
+  "Crescent moon",
+  "Desktop computer",
+  "Dna",
+  "Down arrow",
+  "Downwards button",
+  "Electric plug",
+  "Envelope",
+  "Eye",
+  "Factory",
+  "Film projector",
+  "Framed picture",
+  "Gem stone",
+  "Globe with meridians",
+  "Glowing star",
+  "Hammer and wrench",
+  "Hourglass done",
+  "House with garden",
+  "Keyboard",
+  "Label",
+  "Laptop",
+  "Left speech bubble",
+  "Locked with key",
+  "Magnet",
+  "Magnifying glass tilted left",
+  "Mantelpiece clock",
+  "Mechanical arm",
+  "Microphone",
+  "Microscope",
+  "Mobile phone",
+  "Money with wings",
+  "Oil drum",
+  "Old key",
+  "Package",
+  "Party popper",
+  "Passport control",
+  "Placard",
+  "Popcorn",
+  "Pound banknote",
+  "Rocket",
+  "Satellite",
+  "Seat",
+  "Shield",
+  "Sleeping face",
+  "Small airplane",
+  "Spiral calendar",
+  "Spiral notepad",
+  "Telephone receiver",
+  "Television",
+  "Test tube",
+  "Ticket",
+  "Toolbox",
+  "Trophy",
+  "Up-down arrow",
+  "Vertical traffic light",
+  "Yen banknote",
+  "Zzz"
+ ]
+}
