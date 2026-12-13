@@ -1,0 +1,190 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.13 SUN",
+ "title": "오늘의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "말로 시켜\n사내 앱 3만 개?",
+  "hi": "비개발 부서 과반",
+  "count": false
+ },
+ "question": "여러분 회사에서 AI로 앱을 만든다면, 어떤 일부터 맡기겠어요?",
+ "keywords": [
+  "AI뉴스",
+  "우버",
+  "화웨이"
+ ],
+ "issues": [
+  {
+   "region": "우버 사내 AI",
+   "short": "사내 앱 3만 개",
+   "headline": "말로 시켜 만든\n사내 앱\n3만 개",
+   "ill": {
+    "kind": "number",
+    "value": 30000,
+    "suffix": "개",
+    "label": "AI 에이전트로 만든 사내 앱 (2026년 4월 이후)"
+   },
+   "icon": [
+    "Hammer and wrench",
+    "Keyboard",
+    "Bookmark"
+   ],
+   "motion": "bob",
+   "stat1": "3만+",
+   "stat1_label": "만든 사내 앱 · 매주 쓰이는 앱 7,500개 이상",
+   "stat2": "과반",
+   "stat2_label": "만든 사람 절반 넘게 엔지니어링 조직 밖",
+   "source": "Uber 엔지니어링 블로그",
+   "hook": {
+    "q": "말로 시켜\n사내 앱 3만 개?",
+    "hi": "비개발 부서 과반",
+    "count": false
+   },
+   "summary": "우버가 12월 10일 공식 엔지니어링 블로그에서 직원들이 AI 에이전트로 사내 앱을 만드는 플랫폼 '바이브'를 소개했습니다. 2026년 4월 이후 앱 3만 개 이상이 만들어졌고 7,500개 이상이 매주 쓰이며, 사용자는 2만 5천 명이 넘습니다. 앱을 만든 사람의 절반 이상이 엔지니어링 조직 밖 직원이고, 절약한 시간은 앱 소유자 설문 기준입니다.",
+   "question": "코딩 안 해도 앱을 만들 수 있다면, 어떤 일부터 맡기겠어요?",
+   "keywords": [
+    "우버",
+    "바이브코딩"
+   ]
+  },
+  {
+   "region": "화웨이 AI 칩",
+   "short": "어센드 100만 개",
+   "headline": "화웨이 AI 칩\n올해\n100만 개",
+   "ill": {
+    "kind": "number",
+    "value": 100,
+    "suffix": "만 개",
+    "label": "어센드 AI 칩 2026년 출하 (화웨이 발표)"
+   },
+   "icon": [
+    "Factory",
+    "Electric plug"
+   ],
+   "motion": "bob",
+   "stat1": "100만+",
+   "stat1_label": "어센드 AI 칩 2026년 출하량",
+   "stat2": "10배",
+   "stat2_label": "앞으로 5년간 출하 증가 전망 · 올해 매출 1조 위안 넘을 듯",
+   "source": "SCMP · China Daily · Bloomberg",
+   "hook": {
+    "q": "중국 AI 칩\n올해 100만 개?",
+    "hi": "5년 안에 10배",
+    "count": false
+   },
+   "summary": "화웨이 쉬즈쥔 순환회장이 올해 AI 칩 어센드 출하량이 100만 개를 넘었고, 앞으로 5년간 출하량이 10배로 늘 것으로 내다본다고 밝혔습니다(SCMP·차이나데일리·블룸버그 12월 12일 보도). 올해 매출은 사상 최고인 1조 위안(약 1,497억 달러)을 넘길 것으로 예상했습니다. SCMP는 미국의 수출 통제가 이어지는 가운데 나온 수치라고 전했습니다.",
+   "keywords": [
+    "화웨이",
+    "AI반도체"
+   ]
+  },
+  {
+   "region": "미국 사이버 정책",
+   "short": "AI 보안 점검 지시",
+   "headline": "미 백악관\nAI로 보안 점검\n30일 안에 목록",
+   "ill": {
+    "kind": "number",
+    "value": 30,
+    "suffix": "일",
+    "label": "인터넷 노출 시스템 목록 작성 기한"
+   },
+   "icon": [
+    "Old key",
+    "Classical building"
+   ],
+   "motion": "sway",
+   "stat1": "30일",
+   "stat1_label": "인터넷에 노출된 시스템 목록 작성",
+   "stat2": "90일",
+   "stat2_label": "시스템별 위험 평가 · 노후 시스템은 12개월 안에 교체",
+   "source": "백악관 NSPM-19 · Nextgov",
+   "hook": {
+    "q": "미 정부 보안 점검\nAI에 맡긴다?",
+    "hi": "30일 안에 목록",
+    "count": false
+   },
+   "summary": "트럼프 대통령이 12월 11일(현지) 국가안보 대통령 각서 NSPM-19 '초지능 시대의 미국 사이버보안 강화'에 서명했습니다. 연방 민간 기관은 30일 안에 인터넷에 노출된 시스템 목록을 만들고, 90일 안에 시스템별 위험 평가를 마치며, 노후 시스템은 12개월 안에 교체해야 합니다. 이 과정에 AI 모델과 도구를 '승인되고 적절하며 효과적인' 범위에서 쓰도록 했습니다.",
+   "keywords": [
+    "사이버보안",
+    "AI정책"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "구글",
+  "short": "AI 생성물 확인",
+  "headline": "이 영상\nAI가 만들었나\n확인",
+  "point1": "사진·영상·음성 올리면 워터마크·출처 정보 확인",
+  "point1_sub": "synthid.com · 로그인 필요 · 하루 횟수 제한",
+  "point2": "받은 영상이 AI로 만든 건지 볼 때 쓰면 됩니다.",
+  "point2_sub": "12/10 업데이트: C2PA 출처 정보도 함께 검사 · 구글·파트너(오픈AI·엔비디아·카카오·애플·헤이젠) 워터마크만 판별",
+  "verdict": "써먹기",
+  "source": "구글 공식 블로그 (12/10)",
+  "icon": [
+   "Magnifying glass tilted left",
+   "Framed picture",
+   "Ticket"
+  ]
+ },
+ "market": {
+  "date_label": "12/11 마감 (KST 06:00) · 주말 휴장",
+  "headline": "브로드컴 +8.72%\n나스닥 +1.09%\n주간 −2.48%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 23587.96,
+    "pct": 1.09
+   },
+   {
+    "name": "브로드컴",
+    "value": 350.8,
+    "pct": 8.72
+   },
+   {
+    "name": "메타",
+    "value": 687.34,
+    "pct": 5.85
+   }
+  ],
+  "note": "주간 나스닥 −2.48% (12/4 24,186.78 → 12/11 23,587.96) · 브로드컴 주간 +10.60% · 메타 주간 +9.85%",
+  "icon": [
+   "Rocket",
+   "Pound banknote"
+  ]
+ },
+ "oneliner": "코드를 아는 사람보다\n일을 아는 사람이\n앱을 만든다",
+ "scripts": [
+  "말로 시켜 사내 앱 3만 개? 과반이 비개발 부서. 오늘 AI, 핵심만 정리.",
+  "우버 직원들이 AI 에이전트로 사내 앱 3만 개를 만들었습니다. 만든 사람 과반이 엔지니어링 밖입니다.",
+  "화웨이가 올해 AI 칩 어센드 출하 100만 개를 넘겼다고 밝혔습니다. 5년 안에 10배 전망.",
+  "미 백악관, 연방기관에 AI로 보안 점검 지시. 30일 안에 노출 시스템 목록, 90일 안에 위험 평가입니다.",
+  "구글 신스아이디 디텍터가 사진과 영상의 출처 정보 씨투피에이까지 확인합니다. 받은 영상이 AI로 만든 건지 볼 때 쓰면 됩니다.",
+  "나스닥 금요일 1.09퍼센트 반등, 주간 2.48퍼센트 하락. 브로드컴 8.72, 메타 5.85퍼센트 올랐습니다.",
+  "오늘의 한 줄. 코드를 아는 사람보다 일을 아는 사람이 앱을 만듭니다. 여러분 회사에서 AI로 앱을 만든다면, 어떤 일부터 맡기겠어요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [],
+ "recent_icons": [
+  "Black nib",
+  "Oil drum",
+  "Globe with meridians",
+  "Television",
+  "Airplane departure",
+  "Party popper",
+  "Telephone receiver",
+  "Check mark button",
+  "Spiral calendar",
+  "Laptop",
+  "Package",
+  "Mobile phone",
+  "Vertical traffic light",
+  "Microphone",
+  "Mantelpiece clock",
+  "Shopping bags",
+  "Balance scale",
+  "Bust in silhouette"
+ ],
+ "note": "정오 AI 편 원고(Claude 작성, 2026-12-13 10:20 KST). 이해관계: 앤트로픽 관련 소식 없음. 써먹기 도구의 구글은 앤트로픽 투자사 → 캡션에 고지 권장. 시장은 12/11(금) 정규장 종가(주말 휴장), 전날 정오 편과 같은 거래일이라 종목을 브로드컴·메타로 구성. 화웨이 수치는 쉬즈쥔 순환회장 발언 보도(SCMP·China Daily·Bloomberg)이며 외부 검증 수치 아님.",
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true
+}
