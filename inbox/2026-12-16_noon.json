@@ -1,0 +1,232 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.16 WED",
+ "title": "오늘의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "AI 회사 한 곳과\n7년 86억 달러?",
+  "hi": "주가 10% 급등",
+  "count": false
+ },
+ "question": "내가 만든 글·사진·영상, AI 회사에 얼마면 팔겠어요?",
+ "keywords": [
+  "AI뉴스",
+  "뉴욕타임스",
+  "클라우드플레어"
+ ],
+ "shorts_to_build": [],
+ "recent_icons": [
+  "Abacus",
+  "Airplane departure",
+  "Balance scale",
+  "Bar chart",
+  "Bell",
+  "Bellhop bell",
+  "Brick",
+  "Briefcase",
+  "Building construction",
+  "Canned food",
+  "Card file box",
+  "Chart decreasing",
+  "Cityscape",
+  "Cloud",
+  "Coin",
+  "Computer mouse",
+  "Desktop computer",
+  "Dollar banknote",
+  "Down arrow",
+  "Downwards button",
+  "Envelope with arrow",
+  "Fork and knife with plate",
+  "Fuel pump",
+  "Gear",
+  "Glasses",
+  "Goggles",
+  "Handshake",
+  "Headphone",
+  "House with garden",
+  "Incoming envelope",
+  "Input numbers",
+  "Key",
+  "Laptop",
+  "Light bulb",
+  "Locked",
+  "Megaphone",
+  "Mobile phone",
+  "Mobile phone with arrow",
+  "Money bag",
+  "Money with wings",
+  "Night with stars",
+  "Nut and bolt",
+  "Office building",
+  "Parachute",
+  "People hugging",
+  "Pick",
+  "Placard",
+  "Receipt",
+  "Red triangle pointed down",
+  "Robot",
+  "Scroll",
+  "Seat",
+  "Seedling",
+  "Ship",
+  "Sleeping face",
+  "Small airplane",
+  "Sparkles",
+  "Speaker high volume",
+  "Speaking head",
+  "Speech balloon",
+  "Spouting whale",
+  "Stop sign",
+  "Studio microphone",
+  "Sun with face",
+  "Sunset",
+  "Telephone",
+  "Warning",
+  "World map"
+ ],
+ "issues": [
+  {
+   "region": "클라우드플레어 계약",
+   "short": "7년 86억 달러 계약",
+   "headline": "AI 회사 한 곳과\n7년 86억 달러\n주가 +10%",
+   "ill": {
+    "kind": "number",
+    "value": 86,
+    "suffix": "억 달러+",
+    "label": "7년 계약 총액 (CPU 79억 달러 포함)"
+   },
+   "icon": [
+    "Electric plug",
+    "Satellite antenna"
+   ],
+   "motion": "spin",
+   "stat1": "79억$",
+   "stat1_label": "CPU 컴퓨팅 인프라 계약",
+   "stat2": "+10.27%",
+   "stat2_label": "12/15 종가 343.54달러",
+   "source": "Cloudflare · CNBC",
+   "hook": {
+    "q": "AI 회사 한 곳과\n7년 86억 달러?",
+    "hi": "주가 10% 급등",
+    "count": false
+   },
+   "summary": "클라우드플레어가 12월 14일(현지) 이름을 밝히지 않은 미국 AI 회사와 7년간 86억 달러가 넘는 계약을 맺었다고 발표했습니다. CPU 컴퓨팅 인프라 79억 달러와 클라우드 서비스 7억 5천만 달러 이상으로 구성되며, 추가 설비 투자 약 23억 달러는 보유 현금·유가증권 51억 달러로 충당한다고 했습니다. 15일 클라우드플레어 주가는 10.27% 오른 343.54달러에 마감했습니다.",
+   "question": "AI 인프라 투자, 어디까지 갈까요?",
+   "keywords": [
+    "클라우드플레어"
+   ]
+  },
+  {
+   "region": "뉴욕타임스·구글",
+   "short": "NYT 기사, 구글 AI 제품에 제공",
+   "headline": "뉴욕타임스 기사\n구글 AI에\n제공",
+   "ill": {
+    "kind": "icon",
+    "label": "기존 상업 제휴 확대 · 금액·기간 비공개 (NYT Co.)"
+   },
+   "icon": [
+    "Newspaper",
+    "Link"
+   ],
+   "motion": "sway",
+   "stat1": "400곳+",
+   "stat1_label": "구글이 콘텐츠 값 내는 매체 수",
+   "stat2": "두 번째",
+   "stat2_label": "아마존 이어 두 번째 AI 계약 (Variety)",
+   "source": "NYT Co. · Reuters",
+   "hook": {
+    "q": "뉴욕타임스 기사\n구글 AI에 제공",
+    "hi": "금액·기간 비공개",
+    "count": false
+   },
+   "summary": "뉴욕타임스가 12월 15일 구글과의 기존 상업 제휴를 넓혀 구글의 AI 제품·서비스에 기사를 제공하는 계약을 발표했습니다. 금액과 기간은 공개하지 않았습니다. 구글은 400곳 넘는 매체가 참여하는 뉴스 AI 프로그램에서 콘텐츠 제공·라이선스 대가를 지급한다고 밝혔습니다. 타임스는 이달 초 스페이스X 자회사에는 기사 무단 사용 소송을 냈습니다(Reuters).",
+   "question": "내 콘텐츠, AI 회사에 팔겠어요?",
+   "keywords": [
+    "뉴욕타임스",
+    "AI저작권"
+   ]
+  },
+  {
+   "region": "미국 AI 규제",
+   "short": "올트먼 워싱턴 회동",
+   "headline": "AI 규제\n중국 하면\n미국도?",
+   "ill": {
+    "kind": "icon",
+    "label": "트럼프: 중국이 가드레일 하면 미국도 (CNBC)"
+   },
+   "icon": [
+    "Classical building",
+    "Shield"
+   ],
+   "motion": "sway",
+   "stat1": "의무\n안전기준",
+   "stat1_label": "오픈AI가 의회·행정부에 제안 (CNBC)",
+   "stat2": "새\n연방기관",
+   "stat2_label": "오픈AI가 거론한 AI 전담 기관",
+   "source": "CNBC · Reuters · AFP",
+   "hook": {
+    "q": "AI 규제\n중국 하면 미국도?",
+    "hi": "오픈AI, 전담기관 거론",
+    "count": false
+   },
+   "summary": "오픈AI의 샘 올트먼과 그레그 브록먼이 12월 15일(현지) 워싱턴에서 의원들과 트럼프 행정부를 만나 의무 안전기준과 AI 전담 연방기관 신설을 제안했다고 CNBC가 전했습니다. 트럼프 대통령은 G20에서 세계적 과잉규제 체제를 거부한다면서도, 중국이 가드레일을 하면 미국도 하겠다고 했습니다. 브라질 룰라 대통령은 규제 부재가 재앙의 레시피라고 했고(AFP), 워너 상원의원은 전담기관 신설이 이뤄질 것 같지 않다고 했습니다(CNBC).",
+   "question": "AI 규제, 어느 나라가 먼저 해야 할까요?",
+   "keywords": [
+    "AI규제"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "Google",
+  "short": "리리아 4 음악 생성",
+  "headline": "구글 리리아 4\n노래 구간만\n골라 고친다",
+  "point1": "설계도 먼저 짜고 최대 5분 곡 생성",
+  "point1_sub": "플로우 뮤직(무료 플랜·18세 이상·지원 지역) · 제미나이 API 요청당 0.1달러",
+  "point2": "영상 배경음악을 길게 뽑을 때 쓰면 됩니다.",
+  "point2_sub": "내 녹음 올려 편곡 · 구간·악기만 교체 · 제미나이 앱은 AI 울트라부터",
+  "verdict": "써먹기",
+  "source": "Google DeepMind 블로그",
+  "icon": [
+   "Musical notes",
+   "Control knobs"
+  ]
+ },
+ "market": {
+  "date_label": "12/15 마감 (KST 06:00)",
+  "headline": "클라우드플레어 +10%\n오라클 +9.9%\n나스닥 −0.87%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 23106.43,
+    "pct": -0.87
+   },
+   {
+    "name": "클라우드플레어",
+    "value": 343.54,
+    "pct": 10.27
+   },
+   {
+    "name": "오라클",
+    "value": 108.32,
+    "pct": 9.86
+   }
+  ],
+  "note": "엔비디아 −3.56% 119.22달러, 연중 최저 (Reuters: 10월 초 최고 종가 대비 50.2% 하락)",
+  "icon": [
+   "Chart increasing"
+  ]
+ },
+ "oneliner": "언론사 기사도\nAI에 값을\n받는다",
+ "scripts": [
+  "AI 회사 한 곳과 86억 달러? 클라우드플레어 급등. 오늘 AI, 핵심만 정리.",
+  "클라우드플레어가 미국 AI 회사와 7년 86억 달러 넘는 계약. 주가는 10.27퍼센트 올랐습니다.",
+  "뉴욕타임스가 구글 AI 제품에 기사를 제공하기로 했습니다. 구글이 값을 내는 매체는 400곳이 넘습니다.",
+  "올트먼이 워싱턴서 AI 전담기관 제안. 트럼프는 중국이 가드레일 하면 미국도 한다고 했습니다.",
+  "구글 리리아 4, 노래 설계도를 짜고 구간만 골라 고칩니다. 플로우 뮤직에 오늘부터. 영상 배경음악 뽑을 때 쓰면 됩니다.",
+  "나스닥 0.87퍼센트 하락. 클라우드플레어 10.27, 오라클 9.86퍼센트 상승. 엔비디아는 연중 최저.",
+  "오늘의 한 줄. 언론사 기사도 AI에 값을 받습니다. 내가 만든 글, 사진, 영상, AI 회사에 얼마면 팔겠어요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true
+}
