@@ -1,0 +1,216 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.17 THU",
+ "title": "오늘의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "AI 노출 큰 업종\n생산성 증가 빨라져",
+  "hi": "임금·실업 영향은 아직",
+  "count": false
+ },
+ "question": "내 업무 중 AI에 맡길 수 있는 건 몇 퍼센트쯤일까요?",
+ "keywords": [
+  "AI뉴스",
+  "AI생산성",
+  "빌추측"
+ ],
+ "issues": [
+  {
+   "region": "AI와 일자리",
+   "short": "AI 노출 큰 업종 생산성 증가 6%p 더 빨라 · AI만의 효과는 아님",
+   "headline": "AI 노출 큰 업종\n생산성 증가\n6%p 더 빨라",
+   "ill": {
+    "kind": "number",
+    "value": 6,
+    "suffix": "%p",
+    "label": "연간 생산성 증가율 격차 (2025년 이후) · AI만이 원인은 아닐 수 있음"
+   },
+   "icon": [
+    "Factory",
+    "Hammer and wrench"
+   ],
+   "motion": "bob",
+   "stat1": "6%p",
+   "stat1_label": "AI 노출 큰 업종 생산성 증가율 격차",
+   "stat2": "44%",
+   "stat2_label": "Claude 이용 노동자 응답: AI가 혼자 할 수 있는 업무 (4월 36%)",
+   "source": "Anthropic Economic Index",
+   "hook": {
+    "q": "AI 노출 큰 업종\n생산성 증가 빨라져",
+    "hi": "임금·실업 영향은 아직",
+    "count": false
+   },
+   "summary": "앤트로픽(이 원고를 쓴 Claude의 개발사)이 12월 15일(현지) 낸 경제 지수 보고서에 따르면, 미국에서 AI 노출이 가장 큰 상위 4분의 1 업종(컴퓨터 시스템·데이터 처리·은행·소프트웨어 등)의 연간 생산성 증가율이 2025년 이후 다른 업종보다 6퍼센트포인트 더 빨라졌습니다. 다만 보고서는 이 속도가 AI만으로 설명하기엔 너무 크다며 AI 효과는 연 0.3~1퍼센트포인트로 조심스럽게 추정했고, 실업률과 임금에는 아직 눈에 띄는 영향이 없다고 했습니다. 인터뷰한 Claude 이용 노동자들은 AI가 자기 업무의 44%를 혼자 할 수 있다고 답했습니다(4월 36%).",
+   "question": "내 업무 중 AI에 맡길 수 있는 건 몇 퍼센트쯤일까요?",
+   "keywords": [
+    "AI생산성",
+    "AI일자리"
+   ]
+  },
+  {
+   "region": "오픈AI 수학",
+   "short": "AI, 33년 난제 증명 주장",
+   "headline": "AI가 33년\n수학 난제\n풀었다?",
+   "ill": {
+    "kind": "number",
+    "value": 100,
+    "suffix": "만 달러",
+    "label": "빌 추측 상금 (미국수학회)"
+   },
+   "icon": [
+    "Triangular ruler",
+    "Straight ruler"
+   ],
+   "motion": "bob",
+   "stat1": "1993년",
+   "stat1_label": "빌 추측 제기 (33년 만의 증명 주장)",
+   "stat2": "17.6만 줄",
+   "stat2_label": "검사한 린(Lean) 코드 (의존 모듈 포함) · MIT 수학자 전부 통과",
+   "source": "AFP · MIT Andrew Sutherland",
+   "hook": {
+    "q": "AI가 33년 난제\n풀었다고?",
+    "hi": "상금 100만달러",
+    "count": false
+   },
+   "summary": "오픈AI가 12월 15일(현지) 자사 AI가 1993년 제기된 정수론 난제 '빌 추측'을 증명했다고 발표했습니다(AFP). 증명은 컴퓨터가 단계마다 검사하는 린(Lean) 언어로도 작성됐고, MIT 수학자 앤드루 서덜랜드는 의존 모듈을 포함한 17만 6천여 줄의 린 코드를 검사해 모두 통과했다고 공개했습니다. 다만 서덜랜드는 린 코드가 논문이 주장하는 내용과 같은지는 이 검사로 정해지지 않는 별개 문제라고 했고, AFP는 독립 연구자들의 검증은 아직이라고 전했습니다. 미국수학회(AMS)가 내건 빌 추측 상금은 100만 달러입니다.",
+   "keywords": [
+    "오픈AI",
+    "빌추측"
+   ]
+  },
+  {
+   "region": "미중 반도체",
+   "short": "미국, 중국에 칩 더 수출?",
+   "headline": "미국 칩\n중국에\n더 판다?",
+   "ill": {
+    "kind": "number",
+    "value": 3.4,
+    "suffix": "%",
+    "label": "엔비디아 12/16 종가 상승률"
+   },
+   "icon": [
+    "Package",
+    "Microscope"
+   ],
+   "motion": "sway",
+   "stat1": "+3.4%",
+   "stat1_label": "엔비디아 16일 종가 123.28달러",
+   "stat2": "12/17",
+   "stat2_label": "러트닉 상무장관 상원 증언 예정 (수출 규제)",
+   "source": "AP · Yahoo Finance",
+   "hook": {
+    "q": "미국 칩, 중국에\n더 판다?",
+    "hi": "엔비디아+3.4%",
+    "count": false
+   },
+   "summary": "중국 외교부는 12월 16일 트럼프 대통령이 15일 저녁 마이애미 G20 폐막 만찬에서 시진핑 주석에게 미국은 중국에 칩을 더 수출할 의향이 있다고 말했고, 양측이 칩 문제에서 협력하기로 했다고 발표했습니다. 백악관은 AP의 질의에 즉답하지 않았습니다. 미 의회는 행정부와 엔비디아의 대중 칩 거래에 국가안보를 이유로 회의적이며, 러트닉 상무장관은 17일 상원 은행위원회에서 수출 규제 운영을 증언할 예정입니다. 엔비디아 주가는 16일 3.4% 오른 123.28달러에 마감했습니다.",
+   "keywords": [
+    "엔비디아",
+    "칩수출"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "구글 제미나이",
+  "short": "맥 컴퓨터 조작 무료",
+  "headline": "맥에서 제미나이\n컴퓨터 조작\n한국도 무료",
+  "point1": "맥 작업을 대신 클릭·입력",
+  "point1_sub": "개인 구글 계정(18세 이상) 무료 · 미국·인도·일본·한국 · 영어로 지시",
+  "point2": "반복 입력이나 파일 정리를 맡길 때 쓰면 됩니다.",
+  "point2_sub": "별도 가상 화면에서 실행 · 앱 접근은 내가 고르고 민감한 동작은 확인",
+  "verdict": "써먹기",
+  "source": "제미나이 앱 릴리스 노트 (12/15)",
+  "icon": [
+   "Keyboard",
+   "Joystick"
+  ]
+ },
+ "market": {
+  "date_label": "12/16 마감 (KST 06:00)",
+  "headline": "반도체 반등\n나스닥\n+1.48%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 23448.5,
+    "pct": 1.48
+   },
+   {
+    "name": "AMD",
+    "value": 454.45,
+    "pct": 9.3
+   },
+   {
+    "name": "마이크론",
+    "value": 801.79,
+    "pct": 7.87
+   }
+  ],
+  "note": "엔비디아 +3.4% 123.28달러 · 마이크론은 애플과 85억 달러 미국산 메모리 계약을 발표한 날(Reuters)",
+  "icon": [
+   "Rocket"
+  ]
+ },
+ "oneliner": "생산성은 먼저 뛰고\n월급은 아직\n써먹는 사람이 먼저다",
+ "scripts": [
+  "AI 노출 큰 업종, 생산성 증가 6퍼센트포인트 더 빨라. 임금은 아직. 오늘 AI, 핵심만 정리.",
+  "AI 노출 큰 미국 업종, 생산성 증가 6퍼센트포인트 더 빨라. AI만이 원인은 아닐 수 있고, 임금 영향은 아직.",
+  "오픈AI, 33년 난제 빌 추측을 AI가 증명했다고 발표. 컴퓨터 검증은 통과, 수학자 심사는 아직입니다.",
+  "중국 외교부, 트럼프 대통령이 중국에 칩을 더 수출할 뜻을 밝혔다고 발표. 엔비디아 3.4퍼센트 반등.",
+  "제미나이 맥 앱 컴퓨터 조작이 한국에서도 무료. 영어로 시키면 클릭과 입력을 대신합니다. 반복 입력을 맡길 때 쓰면 됩니다.",
+  "나스닥 1.48퍼센트 상승. 에이엠디 9.3, 마이크론 7.9퍼센트 급등, 엔비디아도 3.4퍼센트 반등.",
+  "오늘의 한 줄. 생산성은 먼저 뛰고 월급은 아직, 써먹는 사람이 먼저입니다. 내 업무 중 AI에 맡길 수 있는 건 몇 퍼센트쯤일까요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [],
+ "recent_icons": [
+  "Airplane departure",
+  "Bellhop bell",
+  "Building construction",
+  "Canned food",
+  "Card file box",
+  "Chart decreasing",
+  "Chart increasing",
+  "Cityscape",
+  "Classical building",
+  "Clipboard",
+  "Control knobs",
+  "Desktop computer",
+  "Down arrow",
+  "Electric plug",
+  "Fork and knife with plate",
+  "Fuel pump",
+  "Goggles",
+  "Hammer",
+  "House",
+  "Incoming envelope",
+  "Key",
+  "Laptop",
+  "Light bulb",
+  "Link",
+  "Magnifying glass tilted left",
+  "Megaphone",
+  "Memo",
+  "Mobile phone with arrow",
+  "Musical notes",
+  "Newspaper",
+  "Office building",
+  "Parachute",
+  "People hugging",
+  "Pick",
+  "Receipt",
+  "Satellite antenna",
+  "Seedling",
+  "Shield",
+  "Shopping bags",
+  "Shopping cart",
+  "Snow-capped mountain",
+  "Sparkles",
+  "Speaker high volume",
+  "Stop sign",
+  "Sun with face",
+  "Sunset",
+  "Telephone",
+  "Up-right arrow"
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true
+}
