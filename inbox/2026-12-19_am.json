@@ -1,0 +1,256 @@
+{
+ "edition": "am",
+ "date_short": "12.19 SAT",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "한미 정상회담\n오늘 오전 마러라고",
+  "hi": "한국시간 6시 예정 · 결과 발표 전",
+  "count": false
+ },
+ "question": "이번 한미 정상회담, 가장 궁금한 건 뭔가요?",
+ "keywords": [
+  "물가지수",
+  "수입물가",
+  "한미정상회담"
+ ],
+ "issues": [
+  {
+   "region": "소비자물가지수 개편",
+   "short": "국가데이터처, 소비자물가지수 기준연도 2020년→2025년 개편(가중치 기준 2022→2025년) · 대표품목·가중치 조정 · 신지수 2026년 1~11월 누계 2.7% 상승, 구지수와 같음 · 12월·연간 동향은 12/31 공표 예정 (국가데이터처 12/18)",
+   "headline": "물가지수 기준\n2025년으로 개편\n1~11월 2.7%",
+   "ill": {
+    "kind": "icon",
+    "label": "신·구 지수 모두 2.7% (1~11월 누계)"
+   },
+   "icon": [
+    "Basket"
+   ],
+   "motion": "bob",
+   "stat1": "2.7%",
+   "stat1_label": "1~11월 누계 상승률 (신·구 지수 같음)",
+   "stat2": "2025년",
+   "stat2_label": "새 기준연도 (종전 2020년)",
+   "source": "국가데이터처 (12/18)",
+   "hook": {
+    "q": "물가지수 기준\n2025년으로 개편",
+    "hi": "1~11월 상승률 2.7% 그대로",
+    "count": false
+   },
+   "summary": "국가데이터처가 소비자물가지수 기준연도를 2020년에서 2025년으로 바꿨습니다. 대표품목과 가중치를 조정했지만, 올해 1~11월 누계 상승률은 종전 지수와 같은 2.7%였습니다.",
+   "question": "체감 물가, 지수와 비슷하신가요?",
+   "keywords": [
+    "물가지수",
+    "국가데이터처"
+   ]
+  },
+  {
+   "region": "미국 수입물가",
+   "short": "미 노동통계국, 11월 수입물가 전월 대비 0.8% 상승 · 1년 전보다 9.7% 올라 2022년 6월(10.7%) 이후 최대 상승폭 · 연료 수입물가는 1년 새 46.9% · 관세는 미포함 (미 노동통계국 현지 12/17)",
+   "headline": "미국 수입물가\n1년 새 9.7%\n2022년 이후 최대",
+   "ill": {
+    "kind": "icon",
+    "label": "연료 수입물가 1년 새 46.9% (미 노동통계국)"
+   },
+   "icon": [
+    "Articulated lorry"
+   ],
+   "motion": "pulse",
+   "stat1": "9.7%",
+   "stat1_label": "11월 수입물가 (1년 전 대비)",
+   "stat2": "46.9%",
+   "stat2_label": "연료 수입물가 (1년 전 대비)",
+   "source": "미 노동통계국 (현지 12/17)",
+   "hook": {
+    "q": "미국 수입물가\n1년 새 9.7%",
+    "hi": "2022년 6월 이후 최대",
+    "count": false
+   },
+   "summary": "미국 11월 수입물가가 1년 전보다 9.7% 올라 2022년 6월 이후 가장 큰 폭으로 뛰었습니다. 연료 수입물가는 1년 새 46.9% 올랐습니다.",
+   "question": "미국 물가, 우리 수출엔 어떤 영향일까요?",
+   "keywords": [
+    "수입물가",
+    "미국물가"
+   ]
+  },
+  {
+   "region": "한미 정상회담",
+   "short": "이재명 대통령·트럼프 대통령, 현지 18일 오후 4시(한국시간 19일 오전 6시) 플로리다 마러라고에서 정상회담 예정 · 취임 후 네 번째 · 안보·통상 현안 논의 전망 · 결과는 발표 전 (연합뉴스·청와대)",
+   "headline": "한미 정상회담\n한국시간 오늘 6시\n마러라고에서",
+   "ill": {
+    "kind": "icon",
+    "label": "결과 발표 전 (연합뉴스·청와대)"
+   },
+   "icon": [
+    "Globe showing americas"
+   ],
+   "motion": "sway",
+   "stat1": "오전 6시",
+   "stat1_label": "한국시간 회담 예정 시각",
+   "stat2": "네 번째",
+   "stat2_label": "이 대통령 취임 후 한미 정상회담",
+   "source": "연합뉴스·청와대 (12/18)",
+   "hook": {
+    "q": "한미 정상회담\n오늘 오전 마러라고",
+    "hi": "한국시간 6시 예정 · 결과 발표 전",
+    "count": false
+   },
+   "summary": "이재명 대통령과 트럼프 대통령이 한국시간 오늘 오전 6시 플로리다 마러라고에서 취임 후 네 번째 정상회담을 갖습니다. 안보와 통상 현안이 논의될 전망이며, 결과는 아직 발표되지 않았습니다.",
+   "question": "이번 한미 정상회담, 가장 궁금한 건 뭔가요?",
+   "keywords": [
+    "한미정상회담",
+    "마러라고"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "오픈AI",
+  "short": "오픈AI, 새 음성 모델 'GPT-Live-1.2' 공개 (12/18) · 듣고 말하고 보기를 동시에(전이중 영상) · iOS·안드로이드 챗GPT에서 카메라·화면 공유 · 플러스·프로·비즈니스·엔터프라이즈 기본 음성 모델, API도 제공 (오픈AI)",
+  "headline": "오픈AI\n보면서 말하는\n음성 모델 공개",
+  "point1": "카메라·화면 보며 실시간 대화",
+  "point1_sub": "iOS·안드로이드 챗GPT · 켤 때만 카메라 작동",
+  "point2": "유료 요금제 기본 음성 모델",
+  "point2_sub": "플러스·프로·비즈니스·엔터프라이즈 · API 제공",
+  "verdict": "써보기",
+  "source": "오픈AI (12/18)",
+  "icon": [
+   "Camera with flash",
+   "Video camera"
+  ]
+ },
+ "market": {
+  "date_label": "현지 12/18(금) 정규장 종가",
+  "headline": "다우 +1.23%\nS&P +1.46%\n나스닥 +1.92%",
+  "dow": {
+   "value": 49574.63,
+   "pct": 1.23
+  },
+  "spx": {
+   "value": 7301.33,
+   "pct": 1.46
+  },
+  "ndx": {
+   "value": 24888.18,
+   "pct": 1.92
+  },
+  "note": "정규장 종가 · 전 거래일(12/17) 대비 · Yahoo Finance 기록",
+  "icon": [
+   "Sparkler"
+  ]
+ },
+ "oneliner": "물가지수는 새 기준으로\n한미 정상은 마러라고에서",
+ "scripts": [
+  "한미 정상회담이 한국시간 오늘 오전 마러라고에서 열립니다. 간밤 이슈, 핵심만 정리.",
+  "물가지수 기준연도가 2025년으로 바뀌었습니다. 올해 1~11월 상승률은 신·구 지수 모두 2.7퍼센트입니다.",
+  "미국 11월 수입물가가 1년 전보다 9.7퍼센트 올랐습니다. 2022년 6월 이후 가장 큰 상승폭입니다.",
+  "이 대통령과 트럼프 대통령이 한국시간 오늘 오전 6시 마러라고에서 회담합니다. 결과는 아직 발표 전입니다.",
+  "오픈AI가 새 음성 모델 지피티 라이브 원 점 이를 공개했습니다. 카메라나 화면을 보며 실시간으로 대화합니다.",
+  "뉴욕 증시는 현지 18일 올랐습니다. 다우 1.23퍼센트, S&P 500 1.46퍼센트, 나스닥 1.92퍼센트 상승 마감.",
+  "오늘의 한 줄. 물가지수는 새 기준으로, 한미 정상은 마러라고에서. 이번 한미 정상회담, 가장 궁금한 건 뭔가요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-19_0600_am.md",
+  "drive_id": "1mkqL-COTluYMT9Ed0GYA3XyqftW0MsXp",
+  "version": "v01",
+  "claude_added": [
+   "이슈2 미국 수입물가(지피디 원고 이슈 2건뿐)",
+   "market 공식 종가(Yahoo history, 원고는 장중 15:00 ET 수치)",
+   "정상회담 오전 6시·네 번째(연합뉴스)"
+  ]
+ },
+ "recent_icons": [
+  "Airplane departure",
+  "Anchor",
+  "Bank",
+  "Bell",
+  "Brain",
+  "Building construction",
+  "Canned food",
+  "Card file box",
+  "Card index",
+  "Chart decreasing",
+  "Chart increasing",
+  "Chart increasing with yen",
+  "Cityscape",
+  "Cityscape at dusk",
+  "Clapper board",
+  "Classical building",
+  "Clipboard",
+  "Cloud",
+  "Computer disk",
+  "Computer mouse",
+  "Control knobs",
+  "Desktop computer",
+  "Down arrow",
+  "Electric plug",
+  "Envelope with arrow",
+  "Factory",
+  "Feather",
+  "Fire",
+  "Fuel pump",
+  "Hammer",
+  "Hammer and pick",
+  "Hammer and wrench",
+  "High voltage",
+  "Hotel",
+  "House",
+  "Incoming envelope",
+  "Joystick",
+  "Key",
+  "Keyboard",
+  "Laptop",
+  "Left-right arrow",
+  "Light bulb",
+  "Link",
+  "Locked with key",
+  "Luggage",
+  "Magnifying glass tilted left",
+  "Megaphone",
+  "Memo",
+  "Microscope",
+  "Mobile phone",
+  "Mobile phone with arrow",
+  "Money bag",
+  "Money with wings",
+  "Movie camera",
+  "Musical notes",
+  "Newspaper",
+  "Office building",
+  "Oncoming automobile",
+  "Open mailbox with raised flag",
+  "Optical disk",
+  "Outbox tray",
+  "Package",
+  "Palm tree",
+  "Parachute",
+  "Pick",
+  "Puzzle piece",
+  "Receipt",
+  "Red triangle pointed down",
+  "Rocket",
+  "Satellite antenna",
+  "Seedling",
+  "Shield",
+  "Shopping bags",
+  "Shopping cart",
+  "Snow-capped mountain",
+  "Sparkles",
+  "Speaker medium volume",
+  "Spouting whale",
+  "Stop sign",
+  "Straight ruler",
+  "Studio microphone",
+  "Sunset",
+  "Tear-off calendar",
+  "Telephone",
+  "Triangular ruler",
+  "Up arrow",
+  "Up-right arrow",
+  "Upwards button"
+ ]
+}
