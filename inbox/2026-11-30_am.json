@@ -1,0 +1,291 @@
+{
+ "edition": "am",
+ "date_short": "11.30 MON",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "스페인 총선\n우파 과반 넘어",
+  "hi": "개표 50% · 185석",
+  "count": false
+ },
+ "question": "스페인 총선 결과, 어떻게 보세요?",
+ "keywords": [
+  "스페인총선",
+  "오펙플러스",
+  "산업활동동향"
+ ],
+ "issues": [
+  {
+   "region": "오늘 국내 일정",
+   "short": "11/30 오전 8시 10월 산업활동동향 발표 · 오후 2시 대통령 주재 마약범죄 대응 범정부 전략회의",
+   "headline": "오늘 아침\n산업활동동향\n오후엔 마약 회의",
+   "ill": {
+    "kind": "icon",
+    "label": "수치·회의 결과는 발표 전 · 국가데이터처 보도계획 · 청와대 공지"
+   },
+   "icon": [
+    "Mantelpiece clock",
+    "Factory worker",
+    "Police car light"
+   ],
+   "motion": "bob",
+   "stat1": "08:00",
+   "stat1_label": "10월 산업활동동향 발표",
+   "stat2": "14:00",
+   "stat2_label": "마약범죄 대응 범정부 회의",
+   "source": "국가데이터처 · 청와대",
+   "hook": {
+    "q": "오늘 8시\n산업활동 발표",
+    "hi": "14:00 마약 회의",
+    "count": false
+   },
+   "summary": "국가데이터처가 오늘 오전 8시 10월 산업활동동향을 발표합니다. 오후 2시에는 이재명 대통령이 청와대에서 마약 범죄 대응을 위한 범정부 전략회의를 주재합니다.",
+   "question": "요즘 경기, 체감은 어떠세요?",
+   "keywords": [
+    "산업활동동향",
+    "마약범죄"
+   ]
+  },
+  {
+   "region": "스페인 총선",
+   "short": "스페인 조기 총선 잠정 개표 약 50% 시점 · 국민당 1위 · 국민당(UPN 포함)·복스 185석 · 과반 176석",
+   "headline": "스페인 총선\n우파 블록\n과반 넘어",
+   "ill": {
+    "kind": "number",
+    "value": 185,
+    "suffix": "석",
+    "label": "국민당(나바라 UPN 포함)·복스 합계 · 개표 약 50% 잠정 · 과반 176석"
+   },
+   "icon": [
+    "Envelope with arrow",
+    "Raising hands",
+    "Pushpin"
+   ],
+   "motion": "sway",
+   "stat1": "185석",
+   "stat1_label": "국민당·복스 잠정 합계",
+   "stat2": "176석",
+   "stat2_label": "하원 과반 기준 (350석)",
+   "source": "스페인 내무부 잠정 개표 · 가디언 · 엘파이스",
+   "hook": {
+    "q": "스페인 우파\n과반 넘었다",
+    "hi": "185석 (개표 50%)",
+    "count": false
+   },
+   "summary": "스페인 조기 총선에서 개표가 절반 가까이 진행된 시점에 보수 국민당이 앞섰습니다. 국민당과 복스의 의석을 합치면 185석으로 하원 과반인 176석을 넘습니다. 잠정 집계라 의석은 바뀔 수 있고, 실제 연정 여부도 지켜봐야 합니다.",
+   "question": "스페인 총선 결과, 어떻게 보세요?",
+   "keywords": [
+    "스페인총선",
+    "복스"
+   ]
+  },
+  {
+   "region": "OPEC+",
+   "short": "OPEC+ 42차 장관회의 · 차기 생산 수준 결정은 2027년 6월 6일 회의 또는 그 이전 · 새 생산량 발표 없음",
+   "headline": "오펙 플러스\n생산 결정\n내년 6월로",
+   "ill": {
+    "kind": "icon",
+    "label": "새 생산량 수치 발표 없음 · 시장 상황 따라 앞당길 수 있음 (OPEC 발표)"
+   },
+   "icon": [
+    "Pause button",
+    "Ship",
+    "Calendar"
+   ],
+   "motion": "drive",
+   "stat1": "6/6",
+   "stat1_label": "2027년 43차 장관회의",
+   "stat2": "없음",
+   "stat2_label": "이번 회의 새 생산량 수치",
+   "source": "OPEC 발표 · AP (11/29)",
+   "hook": {
+    "q": "산유국\n결정 미뤘다",
+    "hi": "2027년 6월 6일",
+    "count": false
+   },
+   "summary": "오펙 플러스는 새 생산 수준을 내년 6월 6일 장관회의에서 결정하기로 했습니다. 시장 상황에 따라 그보다 앞서 결정할 수도 있다고 밝혔고, 이번 회의에서 새 생산량 수치는 발표하지 않았습니다.",
+   "question": "기름값, 앞으로 어떻게 될까요?",
+   "keywords": [
+    "오펙플러스",
+    "유가"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "삼성전자",
+  "short": "삼성전자, CES 2027서 자체 개발 휴머노이드 첫 공개 예정 · 11/26 이사회 시연 · 사양·이름 미공개",
+  "headline": "삼성\n첫 휴머노이드\nCES서 공개",
+  "point1": "내년 1월 CES 2027에서 자체 개발 휴머노이드를 처음 공개합니다",
+  "point1_sub": "11/26 이사회 시연 뒤 결정 · 업계 전언 (연합뉴스)",
+  "point2": "폴더블폰 힌지 기술을 로봇 손에 적용했습니다",
+  "point2_sub": "사양·성능·이름은 아직 공개 안 됨",
+  "verdict": "공개 예정",
+  "source": "연합뉴스 · 뉴시스 (11/29)",
+  "icon": [
+   "Raised hand",
+   "Nut and bolt",
+   "Light bulb"
+  ]
+ },
+ "market": {
+  "date_label": "현지 11/27(금) 단축장 정규 종가 · 주말 휴장",
+  "headline": "다우 +1.18%\nS&P +1.60%\n나스닥 +2.31%",
+  "dow": {
+   "value": 50774.94,
+   "pct": 1.18
+  },
+  "spx": {
+   "value": 7297.49,
+   "pct": 1.6
+  },
+  "ndx": {
+   "value": 24129.5,
+   "pct": 2.31
+  },
+  "note": "주말이라 새 종가 없음 · 추수감사절 다음 날 단축장(한국 28일 03:00 마감) · 전 거래일(11/25) 대비"
+ },
+ "oneliner": "스페인은 우파 과반\n산유국은 결정 연기",
+ "scripts": [
+  "스페인 총선 개표, 오펙 플러스 결정 연기. 오늘 세계 이슈, 핵심만 정리.",
+  "오늘 오전 8시 10월 산업활동동향 발표. 오후 2시엔 대통령 주재 마약범죄 대응 회의.",
+  "스페인 총선 개표 절반 시점, 국민당 1위. 복스와 합쳐 185석으로 과반 176석 넘어.",
+  "오펙 플러스, 새 생산 수준은 내년 6월 6일 회의나 그 전에 결정. 새 수치는 발표 안 해.",
+  "삼성전자, 내년 1월 CES에서 자체 개발 휴머노이드 첫 공개. 폴더블폰 힌지 기술을 로봇 손에 적용.",
+  "미국 증시는 주말 휴장. 금요일 단축장 다우 1.18, 에스앤피 1.6, 나스닥 2.31퍼센트 상승.",
+  "오늘의 한 줄. 스페인은 우파 과반, 산유국은 결정 연기. 스페인 총선 결과, 어떻게 보세요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-11-30_0600_am.md",
+  "drive_id": "1yqWuOAkrfyThPJRw5cErAhQsrFtNYkg5",
+  "job_id": "cardnews-20261130-0600",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Abacus",
+  "Airplane",
+  "Alarm clock",
+  "Balance scale",
+  "Ballot box with ballot",
+  "Bank",
+  "Bar chart",
+  "Battery",
+  "Bed",
+  "Bell",
+  "Bookmark",
+  "Bookmark tabs",
+  "Brain",
+  "Briefcase",
+  "Building construction",
+  "Chains",
+  "Chart decreasing",
+  "Chart increasing",
+  "Cityscape",
+  "Classical building",
+  "Clipboard",
+  "Cloud",
+  "Coin",
+  "Computer disk",
+  "Construction",
+  "Crab",
+  "Credit card",
+  "Crossed swords",
+  "Crown",
+  "Desktop computer",
+  "Dollar banknote",
+  "Droplet",
+  "Ear",
+  "Electric plug",
+  "Envelope",
+  "Evergreen tree",
+  "Eye",
+  "Factory",
+  "Fire",
+  "Fire engine",
+  "Flag in hole",
+  "Floppy disk",
+  "Fountain pen",
+  "Fuel pump",
+  "Gear",
+  "Gem stone",
+  "Globe showing Americas",
+  "Globe showing Asia-Australia",
+  "Globe showing Europe-Africa",
+  "Globe with meridians",
+  "Graduation cap",
+  "Handshake",
+  "Headphone",
+  "Helicopter",
+  "High voltage",
+  "Hospital",
+  "Hourglass done",
+  "Hourglass not done",
+  "Hourglass with flowing sand",
+  "Japanese castle",
+  "Laptop",
+  "Locked with key",
+  "Loudspeaker",
+  "Luggage",
+  "Magnifying glass tilted left",
+  "Magnifying glass tilted right",
+  "Maple leaf",
+  "Mechanical arm",
+  "Megaphone",
+  "Memo",
+  "Microscope",
+  "Milky way",
+  "Mobile phone",
+  "Money bag",
+  "Money with wings",
+  "Night with stars",
+  "Office building",
+  "Oil drum",
+  "Open book",
+  "Package",
+  "Page facing up",
+  "Page with curl",
+  "Party popper",
+  "Pie chart",
+  "Pill",
+  "Prohibited",
+  "Puzzle piece",
+  "Receipt",
+  "Repeat button",
+  "Robot",
+  "Rocket",
+  "Satellite",
+  "Satellite antenna",
+  "School",
+  "Scroll",
+  "Seedling",
+  "Shield",
+  "Shopping basket",
+  "Shopping cart",
+  "Snowflake",
+  "Sparkles",
+  "Speaking head",
+  "Speech balloon",
+  "Spiral calendar",
+  "Spiral notepad",
+  "Statue of Liberty",
+  "Stethoscope",
+  "Stop button",
+  "Stopwatch",
+  "Sun",
+  "Teacher",
+  "Tear-off calendar",
+  "Test tube",
+  "Thermometer",
+  "Trophy",
+  "Turkey",
+  "Up arrow",
+  "Up-right arrow",
+  "Video camera",
+  "World map",
+  "Writing hand"
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.19 SAT",
+ "title": "오늘의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "앤트로픽\n시총 2조 달러?",
+  "hi": "하루 +12.78%",
+  "count": false
+ },
+ "question": "말로 PC를 시키는 기능, 여러분 업무엔 어디에 써먹겠어요?",
+ "keywords": [
+  "AI뉴스",
+  "앤트로픽",
+  "제미나이"
+ ],
+ "issues": [
+  {
+   "region": "앤트로픽 주가",
+   "short": "앤트로픽 시총 2조 달러",
+   "headline": "앤트로픽\n하루 +12.78%\n시총 2조 달러",
+   "ill": {
+    "kind": "number",
+    "value": 12.78,
+    "suffix": "%",
+    "label": "앤트로픽 하루 상승률 (12/18 마감)"
+   },
+   "icon": [
+    "Coin"
+   ],
+   "motion": "spin",
+   "stat1": "155.07달러",
+   "stat1_label": "앤트로픽 종가 (12/18, 전날 137.50달러)",
+   "stat2": "2조 달러+",
+   "stat2_label": "시가총액 (11월 상장 당시 1.8조 달러)",
+   "source": "CNBC · Yahoo Finance · Nasdaq",
+   "hook": {
+    "q": "앤트로픽\n시총 2조 달러?",
+    "hi": "하루 +12.78%",
+    "count": false
+   },
+   "summary": "앤트로픽(이 원고를 쓴 Claude의 개발사) 주가가 12월 18일(현지) 하루 12.78% 올라 155.07달러에 마감했고, 시가총액이 처음으로 2조 달러를 넘었습니다. CNBC에 따르면 6거래일 연속 상승이며, 11월 19일 상장 당시 시가총액은 1.8조 달러였습니다. 나스닥은 앤트로픽을 12월 21일(월) 개장 전 나스닥 100 지수에 편입한다고 밝혔습니다.",
+   "question": "AI 회사 시총 2조 달러, 여러분은 어떻게 보세요?",
+   "keywords": [
+    "앤트로픽",
+    "AI주"
+   ]
+  },
+  {
+   "region": "구글 새 모델",
+   "short": "제미나이 헬륨 출시",
+   "headline": "구글 새 모델\n코딩 비용\n20~30% 절감",
+   "ill": {
+    "kind": "number",
+    "value": 55,
+    "suffix": "점",
+    "label": "Artificial Analysis 지수 v5.1 (이전 하이드로젠 50점)"
+   },
+   "icon": [
+    "Gear",
+    "Stopwatch"
+   ],
+   "motion": "bob",
+   "stat1": "20~30%",
+   "stat1_label": "코딩 비용 절감 (구글 내부 테스트, 하이드로젠 대비)",
+   "stat2": "1.5/7.5달러",
+   "stat2_label": "100만 토큰당 입력/출력 가격",
+   "source": "Google 블로그 · CNBC",
+   "hook": {
+    "q": "구글 새 모델\n코딩 값 내렸다?",
+    "hi": "최대 30% 절감",
+    "count": false
+   },
+   "summary": "구글 딥마인드가 12월 18일(현지) 속도와 비용 효율에 맞춘 새 모델 제미나이 헬륨을 내놨습니다. 구글은 내부 코딩 테스트에서 이전 모델 하이드로젠보다 추정 비용을 20~30% 줄이고 코딩 작업을 최대 2배 빠르게 마쳤다고 밝혔습니다. 가격은 100만 토큰당 입력 1.5달러·출력 7.5달러이며, 개발자용 API와 제미나이 앱에 바로 적용되고 무료 사용자도 자동 모델 선택으로 쓸 수 있습니다. CNBC는 비슷한 급의 오픈AI·앤트로픽(Claude 개발사) 모델보다 25% 싸다고 전했습니다.",
+   "keywords": [
+    "제미나이",
+    "구글"
+   ]
+  },
+  {
+   "region": "엔비디아 수출통제",
+   "short": "고객의 고객까지 검증",
+   "headline": "엔비디아\n고객의 고객도\n검증하라",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Spiral notepad"
+   ],
+   "motion": "sway",
+   "stat1": "11/19",
+   "stat1_label": "미국 새 수출통제 시행 (중국의 원격 접속 차단)",
+   "stat2": "3차례",
+   "stat2_label": "젠슨 황, 최근 몇 주 의회 청문회 출석",
+   "source": "CNBC (12/18)",
+   "hook": {
+    "q": "엔비디아 칩\n고객의 고객도?",
+    "hi": "3차례 청문회",
+    "count": false
+   },
+   "summary": "CNBC가 입수한 문서에 따르면 엔비디아가 AI 클라우드 업체(네오클라우드)에 미국 수출통제 위반이 확인되거나 의심되면 엔비디아에 직접 보고하고, 직접 고객 너머에서 컴퓨팅을 쓰는 회사까지 검증해 기록을 제출하라고 요구했습니다. 11월 19일 시행된 미국의 새 규정이 중국의 AI 칩 원격 접속을 막은 뒤 나온 조치이며, 젠슨 황 CEO는 최근 몇 주 의회 청문회에 세 차례 섰습니다. 관계자 2명은 추가 검증 때문에 일부 칩 출하가 늦어질 것으로 본다고 CNBC에 말했고, 엔비디아는 논평을 거부했습니다.",
+   "keywords": [
+    "엔비디아",
+    "수출통제"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "오픈AI",
+  "short": "말로 PC 조작, 윈도에서도",
+  "headline": "챗GPT\n스카이다이브\n윈도에서도",
+  "point1": "말이나 글로 PC 작업 시키기",
+  "point1_sub": "윈도·맥 챗GPT 앱 · 플러스(월 20달러)도 1월 2일까지 주 1시간 무료 · 유럽(EEA)·영국·스위스 제외",
+  "point2": "반복되는 클릭 작업을 손 안 대고 넘길 때 쓰면 됩니다.",
+  "point2_sub": "화면·마이크 권한 필요 · 정식은 프로(월 100달러~)·비즈니스 프리미엄 · 순차 적용",
+  "verdict": "써먹기",
+  "source": "오픈AI 도움말 · The Verge (12/18)",
+  "icon": [
+   "Studio microphone",
+   "Desktop computer"
+  ]
+ },
+ "market": {
+  "date_label": "12/18 마감 (KST 06:00)",
+  "headline": "앤트로픽 +12.78%\n나스닥 주간\n+5.5%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 24888.18,
+    "pct": 1.92
+   },
+   {
+    "name": "앤트로픽",
+    "value": 155.07,
+    "pct": 12.78
+   },
+   {
+    "name": "마이크론",
+    "value": 806.37,
+    "pct": -6.22
+   }
+  ],
+  "note": "엔비디아 +2.50% · 나스닥 3일 연속 상승, 주간 +5.5% (12/11 23,587.96 → 24,888.18)",
+  "icon": [
+   "Bar chart"
+  ]
+ },
+ "oneliner": "모델은 싸지고\n몸값은 뛰고\n검증은 깐깐해진다",
+ "scripts": [
+  "앤트로픽 시총 2조 달러? 하루 12.78퍼센트 급등. 오늘 AI, 핵심만 정리.",
+  "앤트로픽 12.78퍼센트 올라 155.07달러, 시총 2조 달러 돌파. 월요일 나스닥 100 편입.",
+  "구글이 빠르고 싼 새 모델 제미나이 헬륨 출시. 내부 테스트서 코딩 비용 20에서 30퍼센트 절감.",
+  "엔비디아가 AI 클라우드 업체에 고객의 고객까지 검증하고 위반 의심 보고를 요구. 출하 지연 전망.",
+  "오픈AI 스카이다이브가 윈도 챗GPT 앱에도 왔고, 플러스도 1월 2일까지 주 1시간 무료. 반복 클릭 맡길 때 쓰면 됩니다.",
+  "나스닥 1.92퍼센트, 주간 5.5퍼센트 상승. 앤트로픽 12.78퍼센트 급등, 마이크론 6.22퍼센트 하락.",
+  "오늘의 한 줄. 모델은 싸지고 몸값은 뛰고 검증은 깐깐해집니다. 말로 PC를 시키는 기능, 여러분 업무엔 어디에 써먹겠어요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [],
+ "recent_icons": [
+  "Dollar banknote",
+  "Computer disk",
+  "Balance scale",
+  "Clapper board",
+  "Briefcase",
+  "Abacus",
+  "Handshake",
+  "Computer mouse",
+  "Money bag",
+  "Receipt",
+  "Fuel pump",
+  "Building construction",
+  "Airplane departure",
+  "Pick",
+  "Laptop",
+  "Parachute",
+  "Down arrow",
+  "Cloud",
+  "Newspaper",
+  "Classical building",
+  "Musical notes",
+  "Money with wings"
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true,
+ "gpt_script": {
+  "writer": "claude-noon-1020",
+  "drive_id": "1JQqGLjG0-qhwf4oFz4e1mI-tZAoE5uW9"
+ }
+}

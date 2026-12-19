@@ -1,0 +1,243 @@
+{
+ "edition": "am",
+ "date_short": "12.10 THU",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "미 연준\n기준금리 인상",
+  "hi": "0.25%p · 만장일치",
+  "count": false
+ },
+ "question": "금리 인상, 대출 이자 걱정되세요?",
+ "keywords": [
+  "금리인상",
+  "철도파업",
+  "탄핵안"
+ ],
+ "issues": [
+  {
+   "region": "미 연준 금리",
+   "short": "미 연준 FOMC, 기준금리 0.25%p 인상 · 연 3.75~4.00% → 연 4.00~4.25% · 12대 0 만장일치 (미 동부 12/9 14:00, 한국 12/10 04:00 성명) · 추가 인상 확정 아님",
+   "headline": "미 연준\n기준금리\n0.25%p 인상",
+   "ill": {
+    "kind": "icon",
+    "label": "연 4.00~4.25% · 12대 0 만장일치 (연준 성명, 미 동부 12/9 14:00)"
+   },
+   "icon": [
+    "Bank",
+    "Up arrow",
+    "Money bag"
+   ],
+   "motion": "pulse",
+   "stat1": "4.00~4.25%",
+   "stat1_label": "새 기준금리 범위 (기존 3.75~4.00%)",
+   "stat2": "12대 0",
+   "stat2_label": "위원 만장일치",
+   "source": "미 연준 성명 · 연합뉴스 (12/9 현지)",
+   "hook": {
+    "q": "미 연준\n기준금리 인상",
+    "hi": "0.25%p · 만장일치",
+    "count": false
+   },
+   "summary": "미국 연방준비제도가 기준금리를 0.25퍼센트포인트 올렸습니다. 위원 열두 명이 모두 찬성해, 금리는 연 4퍼센트에서 4.25퍼센트 범위로 높아졌습니다.",
+   "question": "금리 인상, 대출 이자 걱정되세요?",
+   "keywords": [
+    "금리인상",
+    "연준"
+   ]
+  },
+  {
+   "region": "철도 총파업 유보",
+   "short": "철도 노사, 9일 오후 11시 55분께 안전 인력 충원·승진제도 개선 등 핵심 쟁점 잠정 합의 · 10일 오전 9시 예고 총파업 유보(취소 아님) · 모든 열차 정상 운행 (연합뉴스 12/10 00:09)",
+   "headline": "철도 총파업\n유보\n열차 정상 운행",
+   "ill": {
+    "kind": "icon",
+    "label": "9일 23:55께 잠정 합의 · 10일 총파업 유보 (연합뉴스 12/10)"
+   },
+   "icon": [
+    "Light rail",
+    "Metro",
+    "Check mark"
+   ],
+   "motion": "bob",
+   "stat1": "잠정 합의",
+   "stat1_label": "안전 인력 충원 · 승진제도 개선 등",
+   "stat2": "정상 운행",
+   "stat2_label": "모든 열차 · 파업 유보",
+   "source": "연합뉴스 · 한국철도일보 (12/10)",
+   "hook": {
+    "q": "철도 총파업\n유보",
+    "hi": "노사 잠정 합의",
+    "count": false
+   },
+   "summary": "오늘 오전 아홉 시로 예고됐던 철도 총파업은 유보됐습니다. 노사가 안전 인력 충원과 승진제도 개선 등 핵심 쟁점에 잠정 합의했습니다.",
+   "question": "오늘 출근길, 기차 타시나요?",
+   "keywords": [
+    "철도파업",
+    "코레일"
+   ]
+  },
+  {
+   "region": "대법원장 탄핵안",
+   "short": "조희대 대법원장 탄핵소추안 9일 국회 본회의 보고 · 민주당 10일 본회의 표결 추진 · 12일 오후 3시 6분까지 표결 안 되면 자동 폐기 · 표결 전",
+   "headline": "대법원장 탄핵안\n오늘\n표결 추진",
+   "ill": {
+    "kind": "icon",
+    "label": "9일 본회의 보고 · 민주당 10일 표결 추진 · 표결 전 (연합뉴스 12/10)"
+   },
+   "icon": [
+    "Ballot box with ballot",
+    "Open file folder"
+   ],
+   "motion": "sway",
+   "stat1": "어제 보고",
+   "stat1_label": "국회 본회의",
+   "stat2": "오늘 표결 추진",
+   "stat2_label": "민주당 · 표결 전",
+   "source": "연합뉴스 (12/10)",
+   "hook": {
+    "q": "대법원장 탄핵안\n오늘 표결 추진",
+    "hi": "표결 전",
+    "count": false
+   },
+   "summary": "조희대 대법원장 탄핵소추안이 어제 국회 본회의에 보고됐습니다. 민주당은 오늘 표결을 추진하고 있습니다.",
+   "question": "대법원장 탄핵 추진, 어떻게 보세요?",
+   "keywords": [
+    "탄핵안",
+    "대법원장"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "구글",
+  "short": "구글, 워크스페이스 앱에 제미나이 에이전트 도입 (12/9 공식 블로그) · 지메일에서 드라이브 최신 자료를 찾아 답장 초안 준비 · 신규 셀프서비스 비즈니스 스탠더드·플러스 고객부터 순차 제공, 기존 고객은 몇 주에 걸쳐 · 모든 개인·한국 계정 즉시 제공 아님",
+  "headline": "구글 워크스페이스\n제미나이\n에이전트",
+  "point1": "지메일에서 드라이브 자료를 찾아 답장 초안까지 만듭니다",
+  "point1_sub": "구글 워크스페이스 공식 블로그 (12/9)",
+  "point2": "신규 비즈니스 스탠더드·플러스 고객부터 순차 제공",
+  "point2_sub": "기존 고객은 앞으로 몇 주에 걸쳐 · 개인 계정 즉시 제공 아님",
+  "verdict": "지켜보기",
+  "source": "구글 워크스페이스 공식 블로그 (12/9)",
+  "icon": [
+   "Robot",
+   "Envelope with arrow"
+  ]
+ },
+ "market": {
+  "date_label": "현지 12/9(수) 정규장 종가",
+  "headline": "다우 −0.01%\nS&P +0.01%\n나스닥 +0.16%",
+  "dow": {
+   "value": 50735.17,
+   "pct": -0.01
+  },
+  "spx": {
+   "value": 7258.07,
+   "pct": 0.01
+  },
+  "ndx": {
+   "value": 24063.38,
+   "pct": 0.16
+  },
+  "note": "정규장 종가 · 전 거래일(12/8) 대비 · Yahoo Finance 기록 (At close 4:12 PM EST)",
+  "icon": [
+   "Bar chart"
+  ]
+ },
+ "oneliner": "금리는 올랐고\n열차는 달린다",
+ "scripts": [
+  "미 연준이 기준금리를 올렸습니다. 철도 총파업은 유보. 간밤 이슈, 핵심만 정리.",
+  "미 연준, 기준금리 0.25퍼센트포인트 인상. 위원 열두 명 만장일치로, 연 4에서 4.25퍼센트 범위가 됐습니다.",
+  "오늘 오전 아홉 시 예고됐던 철도 총파업은 유보. 노사가 안전 인력 충원 등 핵심 쟁점에 잠정 합의했습니다.",
+  "조희대 대법원장 탄핵소추안이 어제 본회의에 보고됐고, 민주당은 오늘 표결을 추진합니다.",
+  "구글, 지메일에서 드라이브 자료를 찾아 답장 초안까지 만드는 제미나이 에이전트 공개. 일부 기업 요금제부터 순차 제공.",
+  "미국 증시 종가 기준 다우 0.01퍼센트 하락, 나스닥 종합 0.16퍼센트 상승. 금리 인상 발표 뒤 장 마감.",
+  "오늘의 한 줄. 금리는 올랐고, 열차는 달린다. 금리 인상, 대출 이자 걱정되세요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-10_0600_am.md",
+  "drive_id": "1v-g4KgGcCOwMH_NR2wgVPWTSIjoqIv4G",
+  "job_id": "cardnews-20261210-0600",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Alarm clock",
+  "Artist palette",
+  "Banana",
+  "Bell",
+  "Books",
+  "Briefcase",
+  "Bullet train",
+  "Busts in silhouette",
+  "Card file box",
+  "Chains",
+  "Chart decreasing",
+  "Check mark button",
+  "Clapper board",
+  "Classical building",
+  "Clipboard",
+  "Cloud with snow",
+  "Construction",
+  "Credit card",
+  "Dollar banknote",
+  "Droplet",
+  "Electric plug",
+  "Elephant",
+  "Euro banknote",
+  "Film frames",
+  "Fountain pen",
+  "Framed picture",
+  "Graduation cap",
+  "Hammer",
+  "Handshake",
+  "Headphone",
+  "Heavy dollar sign",
+  "Hourglass not done",
+  "House",
+  "Ice",
+  "Identification card",
+  "Link",
+  "Linked paperclips",
+  "Locomotive",
+  "Loudspeaker",
+  "Magnifying glass tilted right",
+  "Memo",
+  "Milky way",
+  "Mobile phone",
+  "Money with wings",
+  "Mountain",
+  "Movie camera",
+  "Necktie",
+  "Newspaper",
+  "No entry",
+  "Page with curl",
+  "Paintbrush",
+  "Pushpin",
+  "Railway car",
+  "Railway track",
+  "Ringed planet",
+  "Rocket",
+  "Rolled-up newspaper",
+  "Round pushpin",
+  "Shield",
+  "Ship",
+  "Shopping cart",
+  "Snowflake",
+  "Snowman",
+  "Sparkles",
+  "Speaking head",
+  "Spiral calendar",
+  "Station",
+  "Stopwatch",
+  "Studio microphone",
+  "Thermometer",
+  "Thought balloon",
+  "Unlocked",
+  "Warning",
+  "Water wave"
+ ]
+}

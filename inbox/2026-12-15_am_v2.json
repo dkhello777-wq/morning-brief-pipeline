@@ -1,0 +1,232 @@
+{
+ "edition": "am",
+ "date_short": "12.15 TUE",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "전화·카톡으로 AI\n오늘 오전 10시",
+  "hi": "'모두의 AI' 시작",
+  "count": false
+ },
+ "question": "'모두의 AI', 어떤 걸로 먼저 써 보실 건가요?",
+ "keywords": [
+  "모두의AI",
+  "안심상속",
+  "G20"
+ ],
+ "issues": [
+  {
+   "region": "'모두의 AI' 시작",
+   "short": "전국민 AI 서비스 '모두의 AI' 12/15 오전 10시부터 이용 · SKT 에이닷올(앱·웹·전화·문자 1532-1000), 카카오 톡톡박사(카카오톡), KT 이음큐브(앱·전화 100번·TV) · KTX 예매·증명서 발급 등 지원 · 15~30일 국민체험단 (과기정통부 12/14)",
+   "headline": "전화·카톡으로\n'모두의 AI'\n오늘 10시 시작",
+   "ill": {
+    "kind": "icon",
+    "label": "에이닷올 · 톡톡박사 · 이음큐브 (과기정통부 12/14)"
+   },
+   "icon": [
+    "Telephone",
+    "Sparkles"
+   ],
+   "motion": "pulse",
+   "stat1": "오전 10시",
+   "stat1_label": "12/15 서비스 시작",
+   "stat2": "3종",
+   "stat2_label": "에이닷올·톡톡박사·이음큐브",
+   "source": "과학기술정보통신부 (12/14)",
+   "hook": {
+    "q": "전화·카톡으로 AI\n오늘 오전 10시",
+    "hi": "'모두의 AI' 시작",
+    "count": false
+   },
+   "summary": "과기정통부와 세 기업이 선보이는 '모두의 AI'가 오늘 오전 10시 시작합니다. 에이닷올은 전화와 문자로, 톡톡박사는 카카오톡에서, KT의 이음큐브는 전화와 TV 등에서 이용할 수 있습니다.",
+   "question": "'모두의 AI', 어떤 걸로 먼저 써 보실 건가요?",
+   "keywords": [
+    "모두의AI",
+    "에이닷올"
+   ]
+  },
+  {
+   "region": "안심상속 기한 연장",
+   "short": "행정안전부, 12/30부터 '안심상속 원스톱서비스'(사망자 재산 20종 한 번에 조회) 신청 기한을 사망일이 속한 달 말일부터 1년→2년으로 · 선순위 없어 실제 상속인이 된 4순위 상속인(4촌 이내 방계혈족)도 신청 가능 · 상속포기·세금 신고 기한은 아님 (행안부 12/14)",
+   "headline": "안심상속\n재산조회 기한\n1년→2년",
+   "ill": {
+    "kind": "icon",
+    "label": "12/30부터 · 사망자 재산 20종 한 번에 조회 (행안부)"
+   },
+   "icon": [
+    "Card file box",
+    "Key"
+   ],
+   "motion": "bob",
+   "stat1": "2년",
+   "stat1_label": "재산조회 신청 기한 (기존 1년)",
+   "stat2": "12/30",
+   "stat2_label": "개정 기준 시행",
+   "source": "행정안전부 (12/14)",
+   "hook": {
+    "q": "사망자 재산조회\n기한 1년→2년",
+    "hi": "12월 30일부터",
+    "count": false
+   },
+   "summary": "이달 30일부터 사망자 재산을 한 번에 조회하는 안심상속 서비스의 신청 기한이 1년에서 2년으로 늘어납니다. 실제 상속인이 된 4순위 상속인도 신청할 수 있습니다.",
+   "question": "상속 재산 조회, 알고 계셨나요?",
+   "keywords": [
+    "안심상속",
+    "재산조회"
+   ]
+  },
+  {
+   "region": "마이애미 G20 개막",
+   "short": "G20 정상회의 미국 마이애미(트럼프 내셔널 도럴)서 현지 12/14 개막, 15일까지 · 이재명 대통령 첫 세션(성장·규제 완화) 참석 · 둘째 날 에너지·혁신 세션 (연합뉴스 12/14 현지, 청와대 브리핑)",
+   "headline": "마이애미\nG20 개막\n이 대통령 참석",
+   "ill": {
+    "kind": "icon",
+    "label": "현지 12/14~15 · 첫날 성장·규제 완화 (연합뉴스)"
+   },
+   "icon": [
+    "Cityscape",
+    "Megaphone"
+   ],
+   "motion": "sway",
+   "stat1": "14~15일",
+   "stat1_label": "G20 정상회의 (현지)",
+   "stat2": "첫 세션",
+   "stat2_label": "이 대통령 참석 · 성장·규제 완화",
+   "source": "연합뉴스 (12/14 현지) · 청와대",
+   "hook": {
+    "q": "마이애미 G20\n개막",
+    "hi": "이 대통령 첫 회의 참석",
+    "count": false
+   },
+   "summary": "미국 마이애미에서 주요 20개국 정상회의가 현지시간 14일 개막했고, 이재명 대통령도 첫 회의에 참석했습니다. 첫날 의제는 성장과 규제 완화, 둘째 날은 에너지와 혁신입니다.",
+   "question": "이번 G20, 가장 궁금한 건 뭔가요?",
+   "keywords": [
+    "G20",
+    "마이애미"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "구글",
+  "short": "구글, 새 '제미나이 에이전트' 공개 (12/14 공식 블로그) · 한 대화 창에서 질문·계획·심부름을 이어서 처리 · 미국·캐나다·호주·한국부터 무료, 며칠에 걸쳐 순차 제공 · 메시지 전송·결제 같은 중요한 행동은 사용자가 확인",
+  "headline": "구글\n제미나이 에이전트\n한국 등 4개국 출시",
+  "point1": "한 대화 창에서 질문·계획·심부름까지 이어서 처리",
+  "point1_sub": "구글 공식 블로그 (12/14) · 'Agent' 탭",
+  "point2": "미국·캐나다·호주·한국부터 무료로 순차 제공",
+  "point2_sub": "메시지 전송·결제는 사용자가 확인 · 며칠에 걸쳐 확대",
+  "verdict": "지켜보기",
+  "source": "구글 공식 블로그 (12/14)",
+  "icon": [
+   "Light bulb",
+   "Mobile phone with arrow"
+  ]
+ },
+ "market": {
+  "date_label": "현지 12/14(월) 정규장 종가",
+  "headline": "다우 −1.01%\nS&P −1.15%\n나스닥 −1.18%",
+  "dow": {
+   "value": 48499.55,
+   "pct": -1.01
+  },
+  "spx": {
+   "value": 6984.58,
+   "pct": -1.15
+  },
+  "ndx": {
+   "value": 23308.75,
+   "pct": -1.18
+  },
+  "note": "정규장 종가 · 전 거래일(12/11) 대비 · Yahoo Finance 기록 (At close 4:10 PM 이후 재확인)",
+  "icon": [
+   "Chart decreasing"
+  ]
+ },
+ "oneliner": "AI는 전화로 오고\n상속 조회는 2년으로",
+ "scripts": [
+  "오늘 오전 10시부터 전화나 카카오톡으로도 AI를 쓸 수 있습니다. 간밤 이슈, 핵심만 정리.",
+  "'모두의 AI'가 오늘 10시 시작. 에이닷올은 전화·문자, 톡톡박사는 카카오톡, 이음큐브는 전화와 TV 등에서 씁니다.",
+  "이달 30일부터 안심상속 재산조회 신청 기한이 1년에서 2년으로 늘고, 실제 상속인이 된 4순위 상속인도 신청할 수 있습니다.",
+  "마이애미에서 G20 정상회의가 현지 14일 개막했고, 이재명 대통령도 첫 회의에 참석했습니다.",
+  "구글이 질문부터 심부름까지 한 대화에서 처리하는 제미나이 에이전트를 한국 등 4개국부터 무료로 내놓습니다.",
+  "뉴욕 증시는 현지 14일 일제히 내렸습니다. 다우 1.01퍼센트, S&P 500 1.15퍼센트, 나스닥 1.18퍼센트 하락 마감.",
+  "오늘의 한 줄. AI는 전화로 오고, 상속 조회는 2년으로. '모두의 AI', 어떤 걸로 먼저 써 보실 건가요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-15_0600_am.md",
+  "drive_id": "1EueyFz9Bsacy8j_u5Y_yWgXongAApe3i",
+  "version": "v01",
+  "claude_added": [
+   "ai 구글 제미나이 에이전트",
+   "market 공식 종가(지피디 원고는 장중 수치)"
+  ]
+ },
+ "recent_icons": [
+  "Abacus",
+  "Airplane departure",
+  "Balance scale",
+  "Bar chart",
+  "Bellhop bell",
+  "Black nib",
+  "Bookmark",
+  "Brick",
+  "Briefcase",
+  "Classical building",
+  "Coin",
+  "Compass",
+  "Crescent moon",
+  "Dollar banknote",
+  "Downwards button",
+  "Electric plug",
+  "Factory",
+  "Fork and knife with plate",
+  "Framed picture",
+  "Gear",
+  "Gem stone",
+  "Glasses",
+  "Globe with meridians",
+  "Goggles",
+  "Hammer and wrench",
+  "Handshake",
+  "Headphone",
+  "House with garden",
+  "Input numbers",
+  "Keyboard",
+  "Label",
+  "Locked",
+  "Magnifying glass tilted left",
+  "Mechanical arm",
+  "Night with stars",
+  "Nut and bolt",
+  "Oil drum",
+  "Old key",
+  "Party popper",
+  "Passport control",
+  "People hugging",
+  "Placard",
+  "Popcorn",
+  "Pound banknote",
+  "Robot",
+  "Rocket",
+  "Scroll",
+  "Seat",
+  "Ship",
+  "Sleeping face",
+  "Small airplane",
+  "Speaker high volume",
+  "Speaking head",
+  "Speech balloon",
+  "Sun with face",
+  "Television",
+  "Test tube",
+  "Ticket",
+  "Warning",
+  "World map",
+  "Yen banknote",
+  "Zzz"
+ ]
+}

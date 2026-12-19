@@ -1,0 +1,270 @@
+{
+ "edition": "am",
+ "date_short": "12.07 MON",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "오늘 오전 11시\n미국 주식 야간 거래",
+  "hi": "하루 23시간 예정",
+  "count": false
+ },
+ "question": "밤에도 미국 주식, 사고팔 건가요?",
+ "keywords": [
+  "미국주식",
+  "판사회의",
+  "이스라엘"
+ ],
+ "issues": [
+  {
+   "region": "미국 주식 거래시간",
+   "short": "나스닥·NYSE 아르카, 미 동부 12/6 오후 9시 = 한국 12/7(월) 오전 11시부터 주 5일·하루 23시간 거래 예정 · 정규장 시간 유지 · NYSE 본거래소 아님 · 이용 시간은 증권사마다 다를 수 있음",
+   "headline": "미국 주식\n오늘 11시부터\n23시간 거래",
+   "ill": {
+    "kind": "number",
+    "value": 23,
+    "suffix": "시간",
+    "label": "나스닥·NYSE 아르카 하루 거래 시간 · 주 5일 · 한국 12/7 오전 11시 시작 예정"
+   },
+   "icon": [
+    "Laptop",
+    "Sunrise over mountains"
+   ],
+   "motion": "bob",
+   "stat1": "오전 11시",
+   "stat1_label": "한국시간 12/7(월) 시작 예정",
+   "stat2": "주 5일",
+   "stat2_label": "정규장 시간은 그대로",
+   "source": "나스닥 · NYSE 아르카 공지",
+   "hook": {
+    "q": "오늘 오전 11시\n미국 주식 야간 거래",
+    "hi": "하루 23시간 예정",
+    "count": false
+   },
+   "summary": "한국시간 오늘 오전 열한 시부터 나스닥과 뉴욕증권거래소 계열 아르카가 야간 거래를 신설할 예정입니다. 정규장은 그대로고, 이용 가능 시간은 증권사마다 다를 수 있습니다.",
+   "question": "밤에도 미국 주식, 사고팔 건가요?",
+   "keywords": [
+    "미국주식",
+    "23시간거래"
+   ]
+  },
+  {
+   "region": "판사회의",
+   "short": "서울중앙지법 단독판사·부장판사 12/7 각각 회의 예정 · 조희대 대법원장 탄핵 추진 관련 대응 방안 논의 · 회의 결과 미정",
+   "headline": "서울중앙지법\n판사들 오늘\n각각 회의",
+   "ill": {
+    "kind": "icon",
+    "label": "단독판사·부장판사 회의 12/7 예정 · 대법원장 탄핵 추진 대응 논의 (연합뉴스 12/6)"
+   },
+   "icon": [
+    "Envelope",
+    "Bookmark tabs"
+   ],
+   "motion": "pulse",
+   "stat1": "오늘",
+   "stat1_label": "부장·단독판사 각각 회의 예정",
+   "stat2": "대응 논의",
+   "stat2_label": "대법원장 탄핵 추진 관련 · 결과 미정",
+   "source": "연합뉴스 (12/6)",
+   "hook": {
+    "q": "판사들 오늘\n각각 회의",
+    "hi": "대법원장 탄핵 추진 대응",
+    "count": false
+   },
+   "summary": "서울중앙지법 부장판사와 단독판사들이 오늘 각각 회의를 열 예정입니다. 조희대 대법원장 탄핵 추진과 관련해 대응 방안을 논의합니다.",
+   "question": "판사회의, 어떻게 보세요?",
+   "keywords": [
+    "판사회의",
+    "대법원장"
+   ]
+  },
+  {
+   "region": "이스라엘 정부",
+   "short": "이스라엘 야권 지도자 가디 아이젠코트, 대통령에게 새 정부 구성 통보 (현지 12/6) · 의회(크네세트) 신임 표결 남아 · 총리 교체는 아직 확정 아님",
+   "headline": "이스라엘\n아이젠코트\n새 정부 구성 통보",
+   "ill": {
+    "kind": "icon",
+    "label": "대통령에게 정부 구성 통보 · 의회 신임 표결 남음 (연합뉴스·이스라엘 하욤 12/7)"
+   },
+   "icon": [
+    "Ballot box with ballot"
+   ],
+   "motion": "sway",
+   "stat1": "통보",
+   "stat1_label": "새 정부 구성 · 대통령에게",
+   "stat2": "표결 남음",
+   "stat2_label": "의회 신임 표결 · 총리 교체 미확정",
+   "source": "연합뉴스 · 이스라엘 하욤 (12/7)",
+   "hook": {
+    "q": "이스라엘\n새 정부 구성 통보",
+    "hi": "의회 표결 남아",
+    "count": false
+   },
+   "summary": "이스라엘 야권 지도자 가디 아이젠코트가 대통령에게 새 정부를 구성했다고 통보했습니다. 의회 신임 표결이 남아 있어 총리 교체는 아직 확정되지 않았습니다.",
+   "question": "이스라엘 정권 교체, 이뤄질까요?",
+   "keywords": [
+    "이스라엘",
+    "아이젠코트"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "아마존",
+  "short": "아마존 '에르고 1.0' 출시 (12/1, AWS) · 코딩·텍스트 작업용 AI 모델 · 클라우드(아마존 베드록)에서 이용 · 자체 장비 실행용 모델 가중치 공개 · 가중치 공개가 무료 이용·일반 PC 구동을 뜻하지는 않음",
+  "headline": "아마존\n코딩 AI 에르고\n가중치 공개",
+  "point1": "아마존이 코딩 작업용 인공지능 에르고를 내놨습니다",
+  "point1_sub": "AWS 12/1 출시 · 텍스트 모델",
+  "point2": "클라우드에서 쓰고, 자체 장비용 모델 가중치도 공개했습니다",
+  "point2_sub": "가중치 공개 ≠ 무료·일반 PC 구동",
+  "verdict": "지켜보기",
+  "source": "AWS 공식 발표 (12/1)",
+  "icon": [
+   "Hammer and wrench",
+   "Wrench"
+  ]
+ },
+ "market": {
+  "date_label": "현지 12/4(금) 정규장 종가 · 주말 휴장",
+  "headline": "다우 −0.77%\nS&P −1.47%\n나스닥 −2.37%",
+  "dow": {
+   "value": 50760.79,
+   "pct": -0.77
+  },
+  "spx": {
+   "value": 7297.07,
+   "pct": -1.47
+  },
+  "ndx": {
+   "value": 24186.78,
+   "pct": -2.37
+  },
+  "note": "주말 정규장 없음 · 가장 최근 금요일 종가 · 전 거래일(12/3) 대비"
+ },
+ "oneliner": "미국장은 밤에도\n출근길엔 우산",
+ "scripts": [
+  "오늘 오전 11시부터 미국 주식 야간 거래가 열립니다. 출근길엔 우산 챙기세요. 핵심만 정리.",
+  "나스닥과 뉴욕증권거래소 계열 아르카, 오늘 오전 11시부터 야간 거래 신설 예정. 정규장은 그대로.",
+  "서울중앙지법 부장판사와 단독판사들이 오늘 각각 회의. 대법원장 탄핵 추진 대응을 논의합니다.",
+  "이스라엘 야권 지도자 아이젠코트, 새 정부 구성 통보. 의회 신임 표결이 남아 총리 교체는 미확정.",
+  "아마존, 코딩 작업용 AI 에르고 출시. 클라우드에서 쓰고, 자체 장비용 모델 가중치도 공개했습니다.",
+  "미국 증시 금요일 종가 기준 다우와 에스앤피 오백이 내렸고, 나스닥 종합은 2.37퍼센트 하락했습니다.",
+  "오늘의 한 줄. 미국장은 밤에도, 출근길엔 우산. 밤에도 미국 주식, 사고팔 건가요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-07_0600_am.md",
+  "drive_id": "1WWmzWlFcp8zkoQsAvLF8WioU98fUbzLi",
+  "job_id": "cardnews-20261207-0600",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Airplane",
+  "Artist palette",
+  "Automobile",
+  "Balance scale",
+  "Bank",
+  "Bar chart",
+  "Battery",
+  "Bellhop bell",
+  "Calendar",
+  "Card index dividers",
+  "Chart decreasing",
+  "Chart increasing",
+  "Cityscape",
+  "Classical building",
+  "Clipboard",
+  "Closed umbrella",
+  "Cloud with lightning and rain",
+  "Cloud with rain",
+  "Construction worker",
+  "Credit card",
+  "Crescent moon",
+  "Crystal ball",
+  "Desktop computer",
+  "Dollar banknote",
+  "Dove",
+  "Down arrow",
+  "Ear",
+  "Envelope with arrow",
+  "Eye",
+  "Factory",
+  "Factory worker",
+  "Film projector",
+  "Flag in hole",
+  "Gem stone",
+  "Globe with meridians",
+  "Guitar",
+  "Handshake",
+  "Heavy dollar sign",
+  "Hourglass done",
+  "Hourglass not done",
+  "Joystick",
+  "Judge",
+  "Key",
+  "Keyboard",
+  "Ledger",
+  "Left speech bubble",
+  "Light bulb",
+  "Locked",
+  "Locked with key",
+  "Locked with pen",
+  "Magnifying glass tilted left",
+  "Magnifying glass tilted right",
+  "Mantelpiece clock",
+  "Martial arts uniform",
+  "Mechanical arm",
+  "Megaphone",
+  "Memo",
+  "Microphone",
+  "Military helmet",
+  "Money bag",
+  "Money with wings",
+  "Musical note",
+  "Musical score",
+  "Newspaper",
+  "Night with stars",
+  "Notebook",
+  "Office building",
+  "Office worker",
+  "Old key",
+  "Open file folder",
+  "Owl",
+  "Package",
+  "Page facing up",
+  "Passport control",
+  "Pick",
+  "Puzzle piece",
+  "Radio",
+  "Receipt",
+  "Red triangle pointed down",
+  "Robot",
+  "Rock",
+  "Rocket",
+  "Satellite antenna",
+  "Scroll",
+  "Seedling",
+  "Shield",
+  "Speaker high volume",
+  "Speech balloon",
+  "Spiral calendar",
+  "Spiral notepad",
+  "Stopwatch",
+  "Studio microphone",
+  "Sunrise",
+  "Tear-off calendar",
+  "Technologist",
+  "Telescope",
+  "Television",
+  "Ten-thirty",
+  "Toolbox",
+  "Trophy",
+  "Umbrella with rain drops",
+  "Video game",
+  "Wind face",
+  "World map",
+  "Writing hand"
+ ]
+}

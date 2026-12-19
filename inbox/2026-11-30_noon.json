@@ -1,0 +1,242 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "11.30 MON",
+ "title": "간밤의\nAI 소식\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "AI 손님이\n68% 더 산다?",
+  "hi": "블프 131억달러",
+  "count": false
+ },
+ "question": "쇼핑할 때 AI에게 먼저 물어보시나요?",
+ "keywords": [
+  "AI뉴스",
+  "AI쇼핑",
+  "믿음K"
+ ],
+ "issues": [
+  {
+   "region": "AI 쇼핑",
+   "short": "블랙프라이데이 미국 온라인 131억달러 · AI 경유 방문 2배 · 구매 전환 68% 높아 · 오늘 사이버먼데이 151억달러 예상",
+   "headline": "AI 타고 온\n손님이\n68% 더 산다",
+   "ill": {
+    "kind": "number",
+    "value": 68,
+    "suffix": "%",
+    "label": "AI 경유 방문의 구매 전환율 우위 · 비AI 경로 대비 · 지난해 38% (어도비 애널리틱스)"
+   },
+   "icon": [
+    "Shopping cart",
+    "Shopping bags",
+    "Receipt"
+   ],
+   "motion": "spin",
+   "image_prompt": "a glowing shopping cart drawn in light trails rolling out of a chat window toward a storefront, dark background, no people, no text, no logos",
+   "stat1": "131억$",
+   "stat1_label": "11/27 블랙프라이데이 미국 온라인 매출 · 전년 +11.1% · 역대 최대",
+   "stat2": "2배",
+   "stat2_label": "AI 챗·브라우저 링크 경유 소매 사이트 방문 · 전년 대비 +100%",
+   "source": "Adobe Analytics (11/28) · CMSWire · Reuters",
+   "hook": {
+    "q": "AI 손님이\n68% 더 산다?",
+    "hi": "블프 131억달러",
+    "count": false
+   },
+   "summary": "어도비 애널리틱스가 28일 발표한 집계에서 11월 27일 블랙프라이데이 미국 온라인 소비는 131억 달러로 전년보다 11.1% 늘어 역대 최대였습니다. 챗봇·AI 브라우저 링크를 타고 소매 사이트에 온 방문은 1년 전의 2배였고, 구매로 이어지는 비율이 소셜·검색광고 등 다른 경로보다 68% 높았습니다(지난해 38%). 어도비는 오늘 사이버먼데이 온라인 소비를 151억 달러로 예상했습니다.",
+   "question": "쇼핑할 때 AI에게 먼저 물어보시나요?",
+   "keywords": [
+    "AI쇼핑",
+    "블랙프라이데이"
+   ]
+  },
+  {
+   "region": "KT 새 모델",
+   "short": "KT 믿:음 K 3.0 프로 공개 · 매개변수 1,200억 중 120억 활성 · B200 GPU 1장 구동 · 토큰팩토리·오픈라우터 프리뷰",
+   "headline": "KT 새 AI\nGPU 한 장으로\n돌린다",
+   "ill": {
+    "kind": "number",
+    "value": 80,
+    "suffix": "%",
+    "label": "경쟁 모델 대비 최대 이만큼 적은 연산 자원으로 운영 가능 (KT 설명)"
+   },
+   "icon": [
+    "Electric plug",
+    "Robot",
+    "Abacus"
+   ],
+   "motion": "bob",
+   "stat1": "1장",
+   "stat1_label": "엔비디아 B200 GPU로 구동 · 매개변수 1,200억 중 추론 때 약 120억 활성",
+   "stat2": "연내",
+   "stat2_label": "기술 보고서·정식 버전 공개 예정 · 지금은 토큰팩토리·오픈라우터 프리뷰",
+   "source": "KT · 연합뉴스 · 머니투데이 (11/30)",
+   "hook": {
+    "q": "국산 AI\nGPU 한 장으로?",
+    "hi": "최대 80% 절감",
+    "count": false
+   },
+   "summary": "KT가 30일 기업용 AI 모델 '믿:음 K 3.0 프로'를 공개했습니다. 전체 매개변수는 1,200억 개지만 추론 때 약 120억 개만 활성화해 엔비디아 B200 GPU 한 장으로 구동되고, KT는 경쟁 모델보다 최대 80% 적은 연산 자원으로 운영할 수 있다고 밝혔습니다. 아티피셜 애널리시스 지수의 고난도 추론·코딩·업무 자동화 3개 영역에서 엔비디아 동급 모델을 앞섰다는 설명이며, 프리뷰 버전은 토큰팩토리와 오픈라우터에 올라 있고 정식 버전과 기술 보고서는 연내 예정입니다.",
+   "question": "국산 AI 모델, 회사 업무에 써 볼 만할까요?",
+   "keywords": [
+    "KT",
+    "믿음K"
+   ]
+  },
+  {
+   "region": "구글 데이터센터",
+   "short": "구글, 벨기에 파르시엔 AI 데이터센터 공사 중단 · 왈롱 당국 '허가 없는 건축' · 작업자 300명 중지 명령 · 1/7 국무원 심리",
+   "headline": "구글 데이터센터\n벨기에서\n공사 중단",
+   "ill": {
+    "kind": "number",
+    "value": 300,
+    "suffix": "명",
+    "label": "왈롱 당국이 작업 중지를 명령한 현장 작업자 수 (RTBF·가디언·폴리티코)"
+   },
+   "icon": [
+    "Building construction",
+    "Office building",
+    "Water wave"
+   ],
+   "motion": "sway",
+   "stat1": "3ha",
+   "stat1_label": "허가 없이 거의 완공됐다는 건물 면적 · 당국 '중대 위반'",
+   "stat2": "1/7",
+   "stat2_label": "내년 1월 7일 국무원 심리 · 강물 수냉식 전환 허가는 8월 취소",
+   "source": "Politico Europe · BBC · AFP (11/28~29)",
+   "hook": {
+    "q": "구글 데이터센터\n공사 멈췄다",
+    "hi": "300명 멈췄다",
+    "count": false
+   },
+   "summary": "구글이 벨기에 왈롱 지역 파르시엔에 짓던 AI 데이터센터 공사를 멈췄습니다. 당국은 인근 강물을 끌어 쓰는 수냉식으로 바꾸는 변경 허가가 8월 취소됐는데도 3헥타르 건물이 거의 완공됐다며 작업자 300명에게 중지를 명령했고, 구글은 당국 지침에 따라 공사를 중단했으며 추가 안내를 기다린다고 밝혔습니다. 구글은 원래 허가는 유효하다는 입장이며, 국무원 심리는 내년 1월 7일입니다.",
+   "question": "우리 동네에 AI 데이터센터가 들어온다면 찬성하세요?",
+   "keywords": [
+    "구글",
+    "데이터센터"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "KT",
+  "short": "소상공인 앱 '사장이지'에 AI 마케팅 '소마AI' 출시 · 대화로 홍보 문구·이미지 만들어 인스타그램 동시 발행",
+  "headline": "가게 홍보 글\nAI가 써서\n인스타 올린다",
+  "point1": "매장·날씨 데이터로 마케팅 제안 · 대화만으로 홍보 문구·이미지 생성",
+  "point1_sub": "11/29 출시 · 사장이지 앱 쓰는 소상공인 · 커넥트브릭 공동 개발 · 요금은 앱 안내 확인",
+  "point2": "가게 홍보 글이 급할 때 쓰면 됩니다.",
+  "point2_sub": "인스타그램·하이오더 동시 발행 · 캠페인 뒤 매출 변화 확인 · 매출리포트는 매출 연동 없이도 상권 정보",
+  "verdict": "써먹기",
+  "source": "KT · 연합뉴스 (11/29)",
+  "icon": [
+   "Convenience store",
+   "Megaphone",
+   "Artist palette"
+  ]
+ },
+ "market": {
+  "date_label": "11/27(금) 단축장 마감 · 주말 휴장",
+  "headline": "주말 휴장\n금요일 나스닥\n+2.31%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 24129.5,
+    "pct": 2.31
+   },
+   {
+    "name": "샌디스크",
+    "value": 85.36,
+    "pct": 15.96
+   },
+   {
+    "name": "마이크론",
+    "value": 646.95,
+    "pct": 7.6
+   }
+  ],
+  "note": "추수감사절 다음 날 13:00 ET 조기 마감 · 나스닥 주간 +6.7% (AP) · 월요일 정규장은 한국 시간 내일 06:00 마감",
+  "photo": "Nasdaq MarketSite Times Square",
+  "icon": [
+   "Coin",
+   "Money with wings"
+  ]
+ },
+ "oneliner": "손님은 AI로 오고\n홍보도 AI가 하고\n모델은 가벼워진다",
+ "scripts": [
+  "AI 손님이 68퍼센트 더 산다? 블프 131억 달러. 오늘 AI, 핵심만 정리.",
+  "블프 온라인 131억 달러, 역대 최대. AI 타고 온 방문은 구매 전환 68퍼센트 높았습니다.",
+  "KT 믿음 케이 3.0 프로, 지피유 한 장에 구동. 연산 최대 80퍼센트 덜 쓴다고 밝혔습니다.",
+  "구글, 벨기에 데이터센터 공사 중단. 허가 없이 지었다는 당국 지적에 작업자 300명 멈췄습니다.",
+  "KT 사장이지 앱에 소마AI 출시. 대화로 홍보 글과 이미지 만들어 인스타그램에 올립니다. 가게 홍보가 급할 때 쓰면 됩니다.",
+  "금요일 나스닥 2.31, 주간 6.7퍼센트 상승. 샌디스크 15.96, 마이크론 7.6퍼센트 상승.",
+  "오늘의 한 줄. 손님은 AI로 오고, 홍보도 AI가 하고, 모델은 가벼워집니다. 쇼핑할 때 AI에게 먼저 물어보시나요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [],
+ "recent_icons": [
+  "Mantelpiece clock",
+  "Factory worker",
+  "Police car light",
+  "Envelope with arrow",
+  "Raising hands",
+  "Pushpin",
+  "Pause button",
+  "Ship",
+  "Calendar",
+  "Raised hand",
+  "Nut and bolt",
+  "Light bulb",
+  "Evergreen tree",
+  "Helicopter",
+  "Fire engine",
+  "Writing hand",
+  "Envelope",
+  "Sun",
+  "Fountain pen",
+  "Page with curl",
+  "Bookmark",
+  "Gem stone",
+  "Money bag",
+  "Chart increasing",
+  "Crossed swords",
+  "Balance scale",
+  "Mobile phone",
+  "Stop button",
+  "Clipboard",
+  "Shield",
+  "Ear",
+  "Headphone",
+  "Speech balloon",
+  "Dollar banknote",
+  "Bookmark tabs",
+  "Up-right arrow",
+  "Sparkles",
+  "Ballot box with ballot",
+  "Pie chart",
+  "Loudspeaker",
+  "Cityscape",
+  "Crown",
+  "Repeat button",
+  "Construction",
+  "Battery",
+  "Snowflake",
+  "Shopping basket",
+  "Bar chart",
+  "Spiral notepad",
+  "Speaking head",
+  "Open book",
+  "Memo",
+  "Droplet",
+  "Fuel pump",
+  "Hourglass with flowing sand",
+  "Hourglass not done",
+  "Credit card",
+  "Computer disk",
+  "Floppy disk",
+  "Brain",
+  "Maple leaf",
+  "Desktop computer",
+  "Cloud",
+  "Magnifying glass tilted right",
+  "Globe with meridians"
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37"
+}

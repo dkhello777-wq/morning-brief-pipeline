@@ -1,0 +1,267 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.07 MON",
+ "title": "간밤의\nAI 소식\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "엔비디아\n분기보고서 연기?",
+  "hi": "12/9까지 제출",
+  "count": false
+ },
+ "question": "AI 에이전트에 결제나 기록 변경 권한, 어디까지 맡기시겠어요?",
+ "keywords": [
+  "AI뉴스",
+  "엔비디아",
+  "FBI"
+ ],
+ "issues": [
+  {
+   "region": "엔비디아 보고서 연기",
+   "short": "엔비디아, 3분기(10/25 마감) 분기보고서(10-Q) 제출 연기 통지(NT 10-Q)를 12/4 장 마감 뒤 SEC에 제출 · 재무보고 내부통제에 '중대한 약점', 통지문에 '경영진이 적절한 기조(tone at the top)를 세우지 못했다' · 11/8 시작된 이사회 독립 조사(CEO와 메가스피드 전 임원 관계, 수출통제 준수 등) · 규정상 5일 연장 기한인 12/9 안에 제출 예정 · 과거 재무제표에 오류는 없었다고 밝혀 · 12/4 주가 −7.81% 138.81달러 · 블랜치 법무장관 12/6(일) ABC '범죄 증거 전혀 없다', 조사는 '누구인지와 거래 상대 때문'(로이터)",
+   "headline": "엔비디아\n분기보고서\n12/9까지 연기",
+   "ill": {
+    "kind": "icon",
+    "label": "재무보고 내부통제 '중대한 약점' · 12/4 SEC 제출 연기 통지 (엔비디아 NT 10-Q)"
+   },
+   "icon": [
+    "Page facing up",
+    "Hourglass done"
+   ],
+   "motion": "sway",
+   "stat1": "12/9",
+   "stat1_label": "분기보고서 제출 기한 · 규정상 5일 연장 · 기한 안에 제출 예정",
+   "stat2": "−7.81%",
+   "stat2_label": "엔비디아 12/4 종가 138.81달러 (Motley Fool)",
+   "source": "엔비디아 NT 10-Q(SEC) · Reuters · ABC This Week (12/4~6)",
+   "hook": {
+    "q": "엔비디아\n분기보고서 연기?",
+    "hi": "12/9까지 제출",
+    "count": false
+   },
+   "summary": "엔비디아가 4일 장 마감 뒤 3분기 분기보고서 제출을 미룬다는 통지를 미국 증권거래위원회에 냈습니다. 재무보고 내부통제에 중대한 약점이 있다며 '경영진이 적절한 기조를 세우지 못했다'고 적었고, 젠슨 황 CEO와 메가스피드 전 임원의 관계와 수출통제 준수를 보는 이사회 조사가 11월 8일부터 진행 중입니다. 규정상 5일 연장 기한인 12월 9일 안에 내겠다고 했고, 과거에 낸 재무제표에 오류는 없었다고 밝혔습니다. 주가는 4일 7.81% 내린 138.81달러로 마감했습니다. 토드 블랜치 법무장관은 6일 ABC 인터뷰에서 엔비디아나 황 CEO의 범죄 증거가 있느냐는 질문에 '전혀 없다'고 답했고, 로이터에 따르면 조사는 범죄 때문이 아니라 '그들이 누구이고 어떤 회사들과 거래하는지' 때문이라고 말했습니다.",
+   "question": "엔비디아의 내부통제 약점, 투자 판단에 얼마나 반영하세요?",
+   "keywords": [
+    "엔비디아",
+    "분기보고서"
+   ]
+  },
+  {
+   "region": "FBI AI 해킹 경고",
+   "short": "미 FBI 공개 경고(I-120526-PSA, 12/5) · 최소 2026년 10월부터 공격자들이 '초지능(SI)'이라 부르는 AI 에이전트 프레임워크(주로 ARTEX)로 정찰부터 정보 유출까지 공격 단계를 자동화 · 전 세계 정부·법집행 등 여러 핵심 기반시설 부문 대상 · 관련 IP 주소 102개 공개, 차단 전 확인 권고 · 권고: 탈취 계정 차단·시스템 격리 자동화(사람은 사후 검토), 영구 기계 자격증명 대신 단기 토큰, 사내 AI 도구의 결제·기록 변경·설정 변경은 사람 승인 뒤에",
+   "headline": "FBI\nAI 해킹 자동화\n경고",
+   "ill": {
+    "kind": "number",
+    "value": 102,
+    "suffix": "개",
+    "label": "FBI가 공개한 공격 관련 IP 주소 · 차단 전 확인 권고 (12/5 공개 경고)"
+   },
+   "icon": [
+    "Police car light",
+    "Stop sign"
+   ],
+   "motion": "pulse",
+   "stat1": "10월~",
+   "stat1_label": "최소 10월부터 AI 에이전트로 공격 자동화 (FBI)",
+   "stat2": "사람 승인",
+   "stat2_label": "사내 AI 도구의 결제·기록 변경은 사람 승인 뒤에 (FBI 권고)",
+   "source": "FBI IC3 공개 경고 I-120526-PSA (12/5) · TNW (12/6)",
+   "hook": {
+    "q": "AI 해킹 자동화\nFBI 경고?",
+    "hi": "IP 102개",
+    "count": false
+   },
+   "summary": "미국 FBI가 5일 공개 경고를 내고, 공격자들이 최소 10월부터 AI 에이전트 프레임워크(주로 ARTEX)로 정찰부터 정보 유출까지 공격 단계를 자동화하고 있다고 밝혔습니다. 대상은 전 세계 정부·법집행 등 여러 핵심 기반시설 부문이며, FBI는 관련 IP 주소 102개를 공개하면서 클라우드 주소는 재배정될 수 있으니 차단 전에 확인하라고 했습니다. 권고 사항으로 탈취된 계정 차단과 시스템 격리의 자동화, 영구 기계 자격증명 대신 단기 토큰 사용, 그리고 사내 AI 도구가 결제나 기록·설정 변경을 할 때는 사람 승인을 거치도록 하라고 했습니다.",
+   "question": "우리 회사 AI 도구, 결제나 기록 변경은 사람이 승인하고 있나요?",
+   "keywords": [
+    "FBI",
+    "AI보안"
+   ]
+  },
+  {
+   "region": "영국 AI 규제",
+   "short": "영국 조너선 레이놀즈 기업통상장관, BBC 인터뷰(12/6)에서 AI 개발 속도를 늦추는 법 제정 요구 거부 · '최신 모델 접근을 잃으면 역효과' · '시험대는 속도가 아니라 제대로 통제·규제되는지' · '법 하나 통과시키면 위험이 사라진다는 건 그렇게 쉽지 않다' · 전날(12/5) MI6 수장 블레이즈 메트르웰리는 고급 AI 모델 출시 전 독립 안전 검증 요구",
+   "headline": "영국 장관\nAI 늦추는 법\n거부",
+   "ill": {
+    "kind": "icon",
+    "label": "AI 개발 속도 늦추는 새 법 제정 요구 거부 · 레이놀즈 장관 BBC 인터뷰 (12/6)"
+   },
+   "icon": [
+    "Scroll",
+    "Snail"
+   ],
+   "motion": "sway",
+   "stat1": "거부",
+   "stat1_label": "AI 속도 늦추는 새 법 · '최신 모델 접근 잃으면 역효과'",
+   "stat2": "12/5",
+   "stat2_label": "전날 MI6 수장은 출시 전 독립 검증 요구",
+   "source": "BBC 인터뷰 · Anadolu · Unite.AI (12/6)",
+   "hook": {
+    "q": "영국, AI 속도\n늦추는 법 거부",
+    "hi": "12/6 BBC",
+    "count": false
+   },
+   "summary": "영국의 조너선 레이놀즈 기업통상장관이 6일 BBC 인터뷰에서 AI 개발 속도를 늦추는 법을 만들자는 요구를 거부했습니다. 규제 때문에 최신 모델 접근을 잃으면 미·중 경쟁 속에서 역효과라며, 시험대는 속도가 아니라 제대로 통제되고 규제되느냐라고 했고, 법 하나 통과시키면 위험이 사라진다는 생각은 그렇게 쉽지 않다고 말했습니다. 전날 MI6 수장 블레이즈 메트르웰리는 고급 AI 모델을 출시하기 전에 독립 안전 검증을 받도록 요구했습니다.",
+   "question": "AI 개발, 속도 제한보다 사후 통제가 맞을까요?",
+   "keywords": [
+    "영국",
+    "AI규제"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "아마존",
+  "short": "아마존 사이언스, 시계열 예측 모델 '크로노스 3' 공개 (12/4) · 타이니~라지 5종 · 아파치 2.0 오픈웨이트, 허깅페이스·깃허브 · 매출·수요 같은 숫자 흐름을 예측하면서 '휴일', '신규 개점' 같은 상황을 글로 넣어 예측에 반영 · 아마존 fev-text 벤치마크에서 글 설명을 넣으면 예측 오차 평균 약 30% 감소 · 라지 모델은 fev-bench·GIFT-Eval·TIME 1위(아마존 발표)",
+  "headline": "매출 예측에\n'휴일' 한 줄\n크로노스 3",
+  "point1": "매출·수요 같은 숫자 흐름을 예측하고, 휴일·개점 같은 상황을 글로 넣어 반영합니다",
+  "point1_sub": "아마존 사이언스 12/4 · 아파치 2.0 오픈웨이트 · 허깅페이스·깃허브 · 타이니~라지 5종 · 개발 지식 필요",
+  "point2": "판매량이나 방문자 수를 미리 잡아 볼 때 쓰면 됩니다.",
+  "point2_sub": "글 설명을 넣으면 예측 오차 평균 약 30% 감소 (아마존 fev-text 벤치마크, 아마존 발표)",
+  "verdict": "써먹기",
+  "source": "아마존 사이언스 블로그 (12/4)",
+  "icon": [
+   "Calendar",
+   "Gear",
+   "Brain"
+  ]
+ },
+ "market": {
+  "date_label": "12/4(금) 마감 (KST 06:00) · 주말 휴장",
+  "headline": "금요일 마감\n나스닥 −2.37%\n주간은 +0.24%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 24186.78,
+    "pct": -2.37
+   },
+   {
+    "name": "오라클",
+    "value": 97.52,
+    "pct": -9.44
+   },
+   {
+    "name": "엔비디아",
+    "value": 138.81,
+    "pct": -7.81
+   }
+  ],
+  "note": "주간 나스닥 +0.24% · 필라델피아 반도체지수 금요일 −6.40%, 주간 +1.91% (CEO Economy)",
+  "icon": [
+   "Coin"
+  ]
+ },
+ "oneliner": "보고서는 늦고\n해커는 빠르고\n영국은 안 늦춘다",
+ "scripts": [
+  "엔비디아 분기보고서 연기? 12월 9일까지 낸답니다. 오늘 AI, 핵심만 정리.",
+  "엔비디아, 내부통제 약점 등으로 분기보고서 연기. 9일까지 낸다고. 법무장관은 범죄 증거 없다고.",
+  "미 에프비아이, AI 에이전트로 정찰부터 정보 유출까지 자동화한 해킹 경고. 아이피 102개 공개.",
+  "영국 레이놀즈 장관, AI 속도 늦추는 법 거부. 최신 모델 접근을 잃으면 역효과라고 했습니다.",
+  "아마존이 매출과 수요 예측 모델 크로노스 3을 공개. 휴일 같은 상황을 글로 넣어 반영. 판매량을 미리 볼 때 쓰면 됩니다.",
+  "금요일 나스닥 2.37, 오라클 9.44, 엔비디아 7.81퍼센트 하락. 주간 나스닥은 0.24퍼센트 상승.",
+  "오늘의 한 줄. 보고서는 늦고, 해커는 빠르고, 영국은 안 늦춘다. AI 에이전트에 결제나 기록 변경 권한, 어디까지 맡기시겠어요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "recent_icons": [
+  "Artist palette",
+  "Automobile",
+  "Balance scale",
+  "Ballot box with ballot",
+  "Bank",
+  "Bar chart",
+  "Battery",
+  "Bellhop bell",
+  "Bookmark tabs",
+  "Card index dividers",
+  "Chart decreasing",
+  "Chart increasing",
+  "Cityscape",
+  "Classical building",
+  "Closed umbrella",
+  "Cloud with lightning and rain",
+  "Cloud with rain",
+  "Construction worker",
+  "Credit card",
+  "Crescent moon",
+  "Crystal ball",
+  "Desktop computer",
+  "Dollar banknote",
+  "Dove",
+  "Down arrow",
+  "Ear",
+  "Envelope",
+  "Envelope with arrow",
+  "Eye",
+  "Factory",
+  "Factory worker",
+  "Film projector",
+  "Flag in hole",
+  "Gem stone",
+  "Globe with meridians",
+  "Guitar",
+  "Hammer and wrench",
+  "Handshake",
+  "Heavy dollar sign",
+  "Hourglass not done",
+  "Joystick",
+  "Judge",
+  "Key",
+  "Keyboard",
+  "Laptop",
+  "Ledger",
+  "Left speech bubble",
+  "Light bulb",
+  "Locked",
+  "Locked with key",
+  "Locked with pen",
+  "Magnifying glass tilted left",
+  "Mantelpiece clock",
+  "Mechanical arm",
+  "Megaphone",
+  "Memo",
+  "Microphone",
+  "Military helmet",
+  "Money bag",
+  "Money with wings",
+  "Musical note",
+  "Musical score",
+  "Newspaper",
+  "Night with stars",
+  "Notebook",
+  "Office building",
+  "Office worker",
+  "Old key",
+  "Open file folder",
+  "Owl",
+  "Package",
+  "Pick",
+  "Puzzle piece",
+  "Radio",
+  "Receipt",
+  "Red triangle pointed down",
+  "Robot",
+  "Rock",
+  "Rocket",
+  "Satellite antenna",
+  "Seedling",
+  "Shield",
+  "Speaker high volume",
+  "Speech balloon",
+  "Spiral calendar",
+  "Stopwatch",
+  "Studio microphone",
+  "Sunrise",
+  "Sunrise over mountains",
+  "Tear-off calendar",
+  "Technologist",
+  "Telescope",
+  "Television",
+  "Ten-thirty",
+  "Umbrella with rain drops",
+  "Video game",
+  "Wind face",
+  "World map",
+  "Wrench",
+  "Writing hand"
+ ]
+}
