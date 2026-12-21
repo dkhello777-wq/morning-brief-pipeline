@@ -1,0 +1,182 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.21 MON",
+ "title": "정오\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "AI와 나눈 대화\n광고에 쓰인다?",
+  "hi": "광고 개인화는 3/31 이후",
+  "count": false
+ },
+ "question": "AI와 나눈 대화, 광고에 쓰여도 괜찮으신가요?",
+ "keywords": [
+  "AI뉴스",
+  "메타AI",
+  "AI칩수출"
+ ],
+ "shorts_to_build": [],
+ "recent_icons": [
+  "Graduation cap",
+  "Desktop computer",
+  "Locked with key",
+  "Bank",
+  "High voltage",
+  "Magnifying glass tilted left",
+  "Dollar banknote",
+  "Computer disk",
+  "Balance scale",
+  "Briefcase",
+  "Abacus",
+  "Handshake",
+  "Cloud",
+  "Newspaper",
+  "Classical building",
+  "Office building"
+ ],
+ "issues": [
+  {
+   "region": "메타 AI 광고",
+   "short": "AI 대화 관심사, 광고에",
+   "headline": "뮤즈와 나눈\n대화 관심사\n광고에 쓴다",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Mobile phone",
+    "Speech balloon",
+    "Shopping bags"
+   ],
+   "motion": "bob",
+   "stat1": "기본 켜짐",
+   "stat1_label": "새 이용자 · 설정에서 끌 수 있음",
+   "stat2": "3/31",
+   "stat2_label": "이 날 전에는 광고에 안 씀",
+   "source": "Muse 블로그(12/18) · The Decoder(12/20)",
+   "hook": {
+    "q": "AI와 나눈 대화\n광고에 쓰인다?",
+    "hi": "광고 개인화는 3/31 이후",
+    "count": false
+   },
+   "summary": "메타의 AI 뮤즈에 '관심사(Interests)' 연결 기능이 며칠 안에 순차 적용됩니다. 뮤즈와 나눈 대화에서 뽑은 관심사·쇼핑 취향 요약을 같은 메타 계정의 인스타그램·페이스북 프로필에 넘겨 콘텐츠와 광고 개인화에 쓰며, 대화 전체나 매우 사적인 정보는 넘기지 않는다고 메타는 설명합니다. 새 이용자는 기본으로 켜지고 설정에서 요약을 보거나 끌 수 있으며, 광고 개인화에는 3월 31일 전까지 쓰지 않습니다.",
+   "question": "AI와 나눈 대화, 광고에 쓰여도 괜찮으신가요?",
+   "keywords": [
+    "메타AI",
+    "맞춤광고"
+   ]
+  },
+  {
+   "region": "앤트로픽 연구 제한",
+   "short": "AI 연구 차단에 엔비디아 반발",
+   "headline": "클로드 사전학습\n연구 지원 막자\n엔비디아 반발",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Robot",
+    "Microscope",
+    "Test tube"
+   ],
+   "motion": "sway",
+   "stat1": "다음 오퍼스",
+   "stat1_label": "사전학습 연구 차단 시작 (예고)",
+   "stat2": "130만",
+   "stat2_label": "엔비디아 글 8시간 조회 (Axios)",
+   "source": "Anthropic 블로그(12/18) · Axios · Forbes(12/20)",
+   "hook": {
+    "q": "사전학습 연구 막자\n엔비디아 반발",
+    "hi": "조회 130만↑ · 앤트로픽 이름은 안 밝힘",
+    "count": false
+   },
+   "summary": "앤트로픽이 다음 오퍼스 모델부터 외부 이용자의 거대언어모델 사전학습 연구(데이터·토크나이저·구조·최적화·스케일링)를 클로드가 돕지 못하게 막겠다고 18일 밝혔습니다. 공동창업자 샘 매캔들리시는 \"I don't take this decision lightly, and I know it won't be popular.\"라며 일부 정당한 연구도 막힐 수 있다고 인정했고, 앱에서는 막힌 작업이 이전 모델로 자동 전환됩니다. 엔비디아는 19일 밤(미국 시간) X에 \"Trying to restrict research confuses us.\"라고 적어 약 8시간 만에 조회 130만 회를 넘겼고, 일론 머스크는 \"Good point\"라고 답했습니다. 앤트로픽은 위험한 모델 확산을 막기 위한 안전 조치라는 입장이고, 비판 측은 경쟁 제한이라고 봅니다(Axios). 이 원고를 쓴 클로드는 앤트로픽이 만든 AI입니다.",
+   "keywords": [
+    "앤트로픽",
+    "엔비디아"
+   ]
+  },
+  {
+   "region": "미국 칩 수출통제",
+   "short": "상원, AI 칩 수출법 3개 통과",
+   "headline": "AI 칩 수출\n법안 3개\n상원 통과",
+   "ill": {
+    "kind": "number",
+    "value": 3,
+    "suffix": "개",
+    "label": "묶음 통과한 수출통제 법안"
+   },
+   "icon": [
+    "Scroll",
+    "Classical building"
+   ],
+   "motion": "sway",
+   "stat1": "만장일치",
+   "stat1_label": "12/20 새벽 상원 통과",
+   "stat2": "2/3",
+   "stat2_label": "하원 신속 처리에 필요한 찬성 (현지 21일 예정)",
+   "source": "Quartz · SiliconANGLE · The Next Web(12/20)",
+   "hook": {
+    "q": "AI 칩 수출\n법안 3개 상원 통과",
+    "hi": "하원 21일(현지) 예정",
+    "count": false
+   },
+   "summary": "미국 상원이 20일 새벽 AI 칩 수출통제 법안 묶음(S.6088)을 만장일치로 통과시켰습니다. AI OVERWATCH법은 최첨단 AI 칩의 중국 등 수출을 제한하고 의회 권한을 키우며, 칩 보안법(Chip Security Act)은 수출 칩에 위치 확인 같은 보안 장치를 요구하고, MATCH법은 중국에 장비를 계속 파는 외국 반도체 장비 업체에도 미국 규제를 적용합니다. 엔비디아 칩의 중국 밀수 청문회 뒤 추진됐으며, 하원은 21일 3분의 2 찬성이 필요한 신속 절차로 다룰 전망입니다. 네덜란드 총리는 MATCH법이 ASML 판매를 제한한다며 반대합니다.",
+   "keywords": [
+    "AI칩수출",
+    "엔비디아"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "앤트로픽",
+  "short": "아무 앱에서나 말로 받아쓰기",
+  "headline": "클로드 퀵 라이트\n어느 앱에서든\n말로 받아쓰기",
+  "point1": "키 누르고 말하면 커서 자리에 글이 입력",
+  "point1_sub": "맥·윈도·리눅스 데스크톱 앱 베타 · 무료 플랜 포함",
+  "point2": "말로 입력하는 받아쓰기 베타",
+  "point2_sub": "받아쓰기 60개 언어(비영어 베타) · 터미널·비밀번호 칸은 안 됨",
+  "verdict": "지켜보기",
+  "source": "Claude 블로그·체인지로그(12/17)",
+  "icon": [
+   "Microphone",
+   "Keyboard",
+   "Laptop"
+  ]
+ },
+ "market": {
+  "date_label": "12/18(금) 마감 · 주말 휴장",
+  "headline": "나스닥 주간\n+5.51%\n앤트로픽 시총 2조 달러",
+  "icon": [
+   "Chart increasing",
+   "Money bag"
+  ],
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 24888.18,
+    "pct": 1.92
+   },
+   {
+    "name": "앤트로픽",
+    "value": 155.07,
+    "pct": 12.78
+   },
+   {
+    "name": "마이크론",
+    "value": 806.37,
+    "pct": -6.22
+   }
+  ],
+  "note": "앤트로픽 시총 2조 달러 넘겨 21일 장 전 나스닥100 편입 (The Next Web · CNBC)"
+ },
+ "oneliner": "AI에게 한 말은\n어디까지 가는지\n설정부터 확인하자",
+ "scripts": [
+  "AI 대화가 광고에 쓰인다? 메타, 3월 31일 이후. 오늘 AI, 핵심만 정리.",
+  "메타 AI 뮤즈가 대화 속 관심사를 인스타 광고에 쓸 예정. 새 이용자는 기본 켜짐, 끌 수 있습니다.",
+  "앤트로픽이 다음 오퍼스부터 사전학습 연구 지원을 막기로 하자, 엔비디아가 연구 제한을 비판했습니다.",
+  "미 상원이 AI 칩 수출통제 법안 3개를 만장일치 통과. 칩 위치 확인 의무 포함, 하원은 현지 21일 예정.",
+  "클로드 앱에서 키를 누르고 말하면 다른 앱에도 글이 입력되는 퀵 라이트 베타가 나왔습니다. 무료 플랜도 됩니다.",
+  "나스닥 주간 5.51퍼센트 상승. 앤트로픽 12.78퍼센트, 시총 2조 달러. 마이크론 6.22퍼센트 하락.",
+  "오늘의 한 줄. AI에게 한 말은 어디까지 가는지 설정부터 확인합시다. AI와 나눈 대화, 광고에 쓰여도 괜찮으신가요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true
+}
