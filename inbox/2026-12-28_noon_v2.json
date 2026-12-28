@@ -1,0 +1,196 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.28 MON",
+ "title": "오늘의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "AI 해커에\n결제사 50곳이?",
+  "hi": "수백만 위안 손실",
+  "count": false
+ },
+ "question": "내 회사 결제 시스템, 점검해 본 적 있나요?",
+ "keywords": [
+  "AI뉴스",
+  "AI해킹",
+  "HBM4E"
+ ],
+ "shorts_to_build": [],
+ "issues": [
+  {
+   "region": "중국 결제사 해킹",
+   "short": "AI 해커, 결제사 50곳 침투",
+   "headline": "AI 해커가\n중국 결제사\n50곳 뚫었다",
+   "ill": {
+    "kind": "number",
+    "value": 50,
+    "suffix": "곳+",
+    "label": "공격받은 제3자 결제기관 (차이신 보도)"
+   },
+   "icon": [
+    "Credit card",
+    "Receipt"
+   ],
+   "motion": "pulse",
+   "stat1": "12/24 밤",
+   "stat1_label": "최근 공격 발생 시점 (Bloomberg)",
+   "stat2": "수백만 위안",
+   "stat2_label": "한 회사의 손실액 (Reuters · Bloomberg, 차이신 인용)",
+   "source": "Reuters · Bloomberg (12/27, 차이신 인용)",
+   "hook": {
+    "q": "AI 해커에\n결제사 50곳이?",
+    "hi": "수백만 위안 손실",
+    "count": false
+   },
+   "summary": "중국 경제매체 차이신을 인용한 Reuters와 Bloomberg 보도에 따르면, AI 도구를 쓴 해커가 12월 24일 밤 중국 제3자 결제기관 50곳 이상의 정산 계좌를 공격했고 한 회사는 수백만 위안을 잃었습니다. 해커는 기업 내부 관리 시스템의 취약점을 파고들어 코드를 바꾸고 은행에 이체 지시를 보냈습니다. 소프트웨어 업체 킹디와 용유는 25일 고객사에 긴급 경고를 냈고, 금융 당국도 방어 강화를 당부했습니다. 차이신은 9월 말 세계적으로 AI 보조 금융 공격이 늘어난 뒤 중국 본토에서 보고된 첫 사례라고 전했습니다.",
+   "question": "회사 결제 시스템, 누가 지키고 있나요?",
+   "keywords": [
+    "AI해킹",
+    "결제보안"
+   ]
+  },
+  {
+   "region": "SK하이닉스 양산",
+   "short": "HBM4E 8단, 업계 첫 양산",
+   "headline": "SK하이닉스\nHBM4E 8단\n업계 첫 양산",
+   "ill": {
+    "kind": "number",
+    "value": 32,
+    "suffix": "GB",
+    "label": "HBM4E 8단 용량 (32Gb D램 8개 적층)"
+   },
+   "icon": [
+    "Computer disk",
+    "Factory"
+   ],
+   "motion": "bob",
+   "stat1": "16Gbps+",
+   "stat1_label": "핀당 데이터 처리 속도",
+   "stat2": "20%+",
+   "stat2_label": "HBM4 대비 전력 효율 개선",
+   "source": "SK하이닉스 뉴스룸 (12/27) · 전자신문 · Korea Herald",
+   "hook": {
+    "q": "HBM4E 양산\n하이닉스 먼저?",
+    "hi": "32GB 첫 양산",
+    "count": false
+   },
+   "summary": "SK하이닉스가 12월 27일 7세대 고대역폭메모리 HBM4E 8단(32GB) 제품 양산을 시작했다고 밝혔습니다. 32기가비트 D램 8개를 쌓은 제품으로 핀당 16Gbps 이상 속도와 HBM4 대비 20% 이상 나은 전력 효율을 구현했으며, 시장 수요 변화에 맞춰 당초 계획보다 양산 시점을 앞당겼다고 설명했습니다. 전자신문은 업계 처음이라고 전했고, 삼성전자는 새해 상반기, 마이크론은 새해 하반기 양산을 목표로 하고 있습니다.",
+   "question": "HBM4E 경쟁, 삼성은 따라잡을까요?",
+   "keywords": [
+    "SK하이닉스",
+    "HBM4E"
+   ]
+  },
+  {
+   "region": "구글 딥마인드 안전장치",
+   "short": "제미나이, 암호 해독 돕기 차단",
+   "headline": "제미나이\n암호 깨는 요청\n막는다",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Key",
+    "Locked",
+    "Shield"
+   ],
+   "motion": "sway",
+   "stat1": "카본·네온",
+   "stat1_label": "안전장치 적용 모델 (최신 제미나이)",
+   "stat2": "12/2",
+   "stat2_label": "미 NSA·CISA 양자내성 암호 전환 권고 (딥마인드 인용)",
+   "source": "Google DeepMind 블로그 (12/27) · TestingCatalog",
+   "hook": {
+    "q": "AI로 암호\n푸는 건 금지?",
+    "hi": "카본·네온 적용",
+    "count": false
+   },
+   "summary": "구글 딥마인드가 12월 27일 최신 제미나이 모델(카본·네온)에 널리 쓰이는 암호를 깨는 데 쓰이지 못하게 막는 전용 안전장치를 적용한다고 밝혔습니다. AI가 암호 해독 연구를 빠르게 앞당겨 널리 쓰이는 암호가 깨질 위험이 커지고 있다는 이유이며, 생성형 AI 금지 사용 정책도 이를 더 분명히 하도록 고칩니다. 교과서 수준의 암호학 학습, 양자내성 암호로 코드 옮기기, 보안 점검 같은 방어 용도는 계속 쓸 수 있고, 영향받는 요청은 매우 구체적인 소수라고 설명했습니다.",
+   "keywords": [
+    "제미나이",
+    "암호보안"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "Google",
+  "short": "제미나이 스킬, 어느 대화서나",
+  "headline": "제미나이 '젬'\n이제 '스킬'로\n어느 대화서나",
+  "point1": "자주 쓰는 지시문을 저장해 어떤 대화에서든 /이름으로 호출",
+  "point1_sub": "18세 이상 개인 구글 계정 · 무료 플랜 포함(Wired) · 웹 맞춤설정 → 스킬 → 만들기",
+  "point2": "같은 지시를 매번 다시 쓸 때 쓰면 됩니다.",
+  "point2_sub": "젬은 12월 17일 제거·자동 변환 · 동시 활성 100개 · 공유 기능은 추후 (구글 지원 문서)",
+  "verdict": "써먹기",
+  "source": "구글 제미나이 지원 문서 · Wired (12/26)",
+  "icon": [
+   "Toolbox",
+   "Gear",
+   "Hammer and wrench"
+  ]
+ },
+ "market": {
+  "date_label": "12/24 마감 · 주간 정리 (25일 휴장)",
+  "headline": "12/24 마감\n나스닥 +0.63%\n앤트로픽 +2.71%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 25187.15,
+    "pct": 0.63
+   },
+   {
+    "name": "앤트로픽",
+    "value": 157.05,
+    "pct": 2.71
+   },
+   {
+    "name": "마벨",
+    "value": 160.61,
+    "pct": -2.41
+   }
+  ],
+  "note": "주간(12/18→12/24) 나스닥 +1.2% · 앤트로픽 종가 신고가 (Motley Fool) · 28일(월) 개장",
+  "icon": [
+   "Coin",
+   "Bar chart"
+  ]
+ },
+ "oneliner": "AI가 뚫는 속도만큼\n막는 속도도\n빨라져야 한다",
+ "scripts": [
+  "AI 해커에 결제사 50곳이? 한 곳은 수백만 위안 손실. 오늘 AI, 핵심만 정리.",
+  "AI 도구를 쓴 해커가 24일 밤 중국 결제사 50곳 넘게 침투. 한 곳은 수백만 위안 손실.",
+  "SK하이닉스가 HBM4E 8단 32기가바이트를 업계 처음 양산. 삼성은 새해 상반기 목표입니다.",
+  "구글 딥마인드, 제미나이에 암호 해독 요청을 막는 안전장치 적용. 방어 용도는 그대로 씁니다.",
+  "제미나이 젬이 스킬로 바뀌어 어떤 대화에서도 무료로 씁니다. 같은 지시를 매번 다시 쓸 때 쓰면 됩니다.",
+  "나스닥 0.63, 앤트로픽 2.71퍼센트 상승, 마벨 2.41 하락. 주간 1.2퍼센트 상승, 28일 개장.",
+  "오늘의 한 줄. AI가 뚫는 속도만큼 막는 속도도 빨라져야 합니다. 내 회사 결제 시스템, 점검해 본 적 있나요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "recent_icons": [
+  "Memo",
+  "Books",
+  "Card file box",
+  "Musical notes",
+  "Dollar banknote",
+  "Luggage",
+  "Pill",
+  "Fountain pen",
+  "Laptop",
+  "Bank",
+  "Briefcase",
+  "Glasses",
+  "Electric plug",
+  "Speaker high volume",
+  "Hospital",
+  "Money bag",
+  "Ballot box with ballot",
+  "Calendar",
+  "Chart increasing",
+  "Brain",
+  "Mechanical arm",
+  "Pound banknote",
+  "Film frames",
+  "Money with wings",
+  "Wedding",
+  "Satellite antenna",
+  "Speech balloon"
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true
+}
