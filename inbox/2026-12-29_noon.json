@@ -1,0 +1,184 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.29 TUE",
+ "title": "오늘의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "9.11과 9.9\n뭐가 더 클까?",
+  "hi": "3사 추가 학습",
+  "count": false
+ },
+ "question": "여러분은 AI 답을 어디까지 믿고 쓰시나요?",
+ "keywords": [
+  "AI뉴스",
+  "모두의AI",
+  "클로드"
+ ],
+ "shorts_to_build": [],
+ "recent_icons": [
+  "Thermometer",
+  "Ice",
+  "Package",
+  "Ship",
+  "Classical building",
+  "Robot",
+  "Chart decreasing",
+  "Credit card",
+  "Computer disk",
+  "Key",
+  "Memo",
+  "Books",
+  "Card file box",
+  "Luggage",
+  "Pill",
+  "Fountain pen",
+  "Briefcase",
+  "Glasses",
+  "Electric plug",
+  "Hospital",
+  "Money bag",
+  "Ballot box with ballot"
+ ],
+ "issues": [
+  {
+   "region": "국산 AI",
+   "short": "모두의 AI, 오답 수정 총력",
+   "headline": "9.11이 더 크다?\n모두의 AI\n오답 수정 총력",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Mobile phone",
+    "Input numbers"
+   ],
+   "motion": "bob",
+   "stat1": "9.11>9.9",
+   "stat1_label": "오답 사례 (과기정통부)",
+   "stat2": "102개",
+   "stat2_label": "추가 학습한 유사 문답 (세차장 오답)",
+   "source": "과기정통부 · 연합뉴스 · Reuters",
+   "hook": {
+    "q": "9.11과 9.9\n뭐가 더 클까?",
+    "hi": "3사 추가 학습",
+    "count": false
+   },
+   "summary": "정부가 12월 15일 무료로 출시한 국산 AI 서비스 '모두의 AI'가 9.11과 9.9 중 9.11이 더 크다고 답하는 등 오답 사례가 지적됐습니다. SK텔레콤·KT·카카오 3개 컨소시엄은 유사 문답 102개를 추가로 학습시키는 등 개선에 나섰고, 이해민 청와대 AI미래기획수석은 28일 간담회에서 성능 개선 로드맵이 세워져 있다고 밝혔습니다.",
+   "question": "무료 국산 AI, 여러분은 어디에 써 보셨나요?",
+   "keywords": [
+    "모두의AI"
+   ]
+  },
+  {
+   "region": "앤트로픽",
+   "short": "클로드 앱 숨은 기기 검사 제거",
+   "headline": "클로드 앱\n숨은 기기 검사\n뺐다",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Laptop",
+    "Magnifying glass tilted left",
+    "Shield"
+   ],
+   "motion": "pulse",
+   "stat1": "136개",
+   "stat1_label": "검사 가능 항목 (외부 개발자 분석)",
+   "stat2": "20.3155.2",
+   "stat2_label": "모듈이 빠진 새 버전",
+   "source": "BleepingComputer · The Next Web",
+   "hook": {
+    "q": "클로드 앱\n숨은 검사?",
+    "hi": "136개 항목",
+    "count": false
+   },
+   "summary": "앤트로픽이 클로드 데스크톱 앱에서 '엄버 핀치'라는 숨은 기기 검사 모듈을 뺐습니다. 외부 개발자 분석에서 이 모듈은 PC 정보 136개 항목을 조사할 수 있었고, 앤트로픽의 애디 오스마니는 계정 재판매 적발을 위해 일부 계정에서 진행한 시험이었으며 대화는 읽지 않았다고 밝혔습니다. 20.3155.2 버전에서는 모듈이 빠진 것이 확인됐습니다.",
+   "keywords": [
+    "클로드",
+    "앤트로픽"
+   ]
+  },
+  {
+   "region": "AWS·오픈AI",
+   "short": "AWS에서 오픈AI 에이전트",
+   "headline": "AWS 베드록에서\n오픈AI 코덱스\n에이전트 돌린다",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Cloud",
+    "Gear",
+    "Robot"
+   ],
+   "motion": "sway",
+   "stat1": "추가 요금 0",
+   "stat1_label": "프리뷰 기간 (모델·AWS 자원 비용은 별도)",
+   "stat2": "코덱스",
+   "stat2_label": "오픈AI 에이전트 루프를 관리형으로",
+   "source": "AWS 공식 블로그",
+   "hook": {
+    "q": "AWS에서\n오픈AI 에이전트?",
+    "hi": "프리뷰 추가요금 0",
+    "count": false
+   },
+   "summary": "AWS가 오픈AI 코덱스의 에이전트 루프를 아마존 베드록에서 관리형으로 돌려 주는 '베드록 매니지드 에이전트 for 오픈AI'를 프리뷰로 공개했습니다. 세션 저장과 컨텍스트 압축은 AWS가 맡고, 프리뷰 기간에는 별도 요금 없이 모델 추론과 AWS 자원 비용만 냅니다. 오픈AI 에이전트 API 형식을 따라 기존 코드를 그대로 쓸 수 있습니다.",
+   "keywords": [
+    "AWS",
+    "오픈AI"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "OpenAI",
+  "short": "폰으로 아이폰 앱 만들기",
+  "headline": "코덱스로\n내 폰에서\n아이폰 앱 만들기",
+  "point1": "말로 설명하면 앱을 만들고 바로 미리보기",
+  "point1_sub": "챗GPT 플러스·프로·비즈니스 · 엑스코드 설치 불필요",
+  "point2": "앱 아이디어를 바로 만져 보고 싶을 때 쓰면 됩니다.",
+  "point2_sub": "실제 설치는 맥·엑스코드 필요 · 안드로이드 미리보기는 미지원",
+  "verdict": "써먹기",
+  "source": "OpenAI 도움말 · @OpenAIDevs",
+  "icon": [
+   "Hammer and wrench",
+   "Mobile phone",
+   "Joystick"
+  ]
+ },
+ "market": {
+  "date_label": "12/28 마감 (KST 06:00)",
+  "headline": "칩 수출법 부담\n나스닥\n−0.38%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 25090.63,
+    "pct": -0.38
+   },
+   {
+    "name": "오라클",
+    "value": 117.71,
+    "pct": -1.94
+   },
+   {
+    "name": "마이크론",
+    "value": 746.26,
+    "pct": -1.81
+   }
+  ],
+  "note": "Reuters: 쿠바 공습에 위험 회피, 칩 수출법이 기술주 부담 · 반도체는 낙폭 되돌려 소폭 상승 마감",
+  "icon": [
+   "Money with wings",
+   "Coin"
+  ]
+ },
+ "oneliner": "공짜든 유료든\nAI의 답은\n검산해야 내 것",
+ "scripts": [
+  "9.11과 9.9 뭐가 더 클까? 국산 AI는 틀렸다. 오늘 AI, 핵심만 정리.",
+  "모두의 AI, 9.11이 9.9보다 크다고 답했습니다. 3사가 추가 학습으로 고치는 중, 답은 검산하고 쓰세요.",
+  "앤트로픽이 클로드 앱의 숨은 기기 검사를 뺐습니다. 리셀러 적발 시험이었다는 설명, 끄는 설정은 없었습니다.",
+  "AWS가 오픈AI 코덱스 에이전트를 베드록에서 돌려 줍니다. 프리뷰 기간 추가 요금은 없습니다.",
+  "코덱스가 아이폰 앱을 만들어 브라우저에서 바로 보여 줍니다. 엑스코드 없이도 됩니다. 앱 아이디어를 만져 보고 싶을 때 쓰면 됩니다.",
+  "나스닥 0.38, 오라클 1.94, 마이크론 1.81퍼센트 하락. 로이터는 칩 수출법 부담을 꼽았습니다.",
+  "오늘의 한 줄. 공짜든 유료든, AI의 답은 검산해야 내 것이 됩니다. 여러분은 AI 답을 어디까지 믿고 쓰시나요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true
+}
