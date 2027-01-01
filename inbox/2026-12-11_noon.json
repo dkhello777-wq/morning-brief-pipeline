@@ -1,0 +1,244 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.11 FRI",
+ "title": "간밤의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "앤트로픽 450억$\n데이터센터 멈춤?",
+  "hi": "나스닥 −3%",
+  "count": false
+ },
+ "question": "AI가 알아서 메일·일정을 처리해 준다면, 어디까지 맡기시겠어요?",
+ "keywords": [
+  "AI뉴스",
+  "앤트로픽",
+  "클로드듀엣"
+ ],
+ "issues": [
+  {
+   "region": "AI 데이터센터 자금",
+   "short": "엔스케일 공사 일시 중단",
+   "headline": "앤트로픽용\n데이터센터\n공사 멈춤",
+   "ill": {
+    "kind": "number",
+    "value": 450,
+    "suffix": "억$",
+    "label": "앤트로픽 6년 계약 (블룸버그)"
+   },
+   "icon": [
+    "Building construction",
+    "Construction",
+    "Hourglass done"
+   ],
+   "motion": "shake",
+   "stat1": "450억$",
+   "stat1_label": "앤트로픽 6년 사용 계약",
+   "stat2": "2027년 1분기",
+   "stat2_label": "자금 조달 마감 예상 (엔스케일)",
+   "source": "Bloomberg · Reuters · TechCrunch",
+   "hook": {
+    "q": "앤트로픽 450억$\n데이터센터 멈춤?",
+    "hi": "나스닥 −3%",
+    "count": false
+   },
+   "summary": "엔비디아가 투자한 영국 엔스케일이 미국 웨스트버지니아 모나크 데이터센터 공사를 단계적으로 줄여 일시 중단한다고 밝혔습니다. 앤트로픽이 6년간 450억 달러를 쓰기로 한 사업으로, 엔스케일은 자금 조달이 2027년 1분기에 마무리되면 공사를 다시 시작한다고 했습니다. 같은 날 나스닥은 3.03퍼센트, 엔비디아는 5.46퍼센트 내렸습니다.",
+   "question": "AI 데이터센터 투자, 속도 조절이 필요할까요?",
+   "keywords": [
+    "앤트로픽",
+    "데이터센터"
+   ]
+  },
+  {
+   "region": "타임 올해의 인물",
+   "short": "다리오 아모데이",
+   "headline": "타임 올해의 인물\n앤트로픽 CEO\n아모데이",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Trophy",
+    "Glowing star"
+   ],
+   "motion": "bob",
+   "stat1": "1.5조$",
+   "stat1_label": "11/19 나스닥 상장 때 가치 (타임)",
+   "stat2": "절반+",
+   "stat2_label": "포춘 500 중 클로드 사용 기업",
+   "source": "TIME (12/10)",
+   "hook": {
+    "q": "올해의 인물\n앤트로픽 CEO?",
+    "hi": "상장 1.5조$",
+    "count": false
+   },
+   "summary": "타임이 2026년 올해의 인물로 앤트로픽 CEO 다리오 아모데이를 선정했습니다. 타임은 새로운 형태의 지능을 개척하고 이 시대의 약속과 위험을 함께 말해 온 점을 이유로 들었습니다. 타임에 따르면 앤트로픽은 11월 19일 나스닥에 1조 5천억 달러 가치로 상장했고, 포춘 500 기업의 절반 이상이 클로드를 씁니다.",
+   "keywords": [
+    "올해의인물"
+   ]
+  },
+  {
+   "region": "영국 AI 저작권 판결",
+   "short": "게티, 2심도 패소",
+   "headline": "AI 모델 가중치\n사진 복제물\n아니다",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Camera",
+    "Copyright"
+   ],
+   "motion": "sway",
+   "stat1": "3인 일치",
+   "stat1_label": "항소법원 재판부, 게티 항소 기각",
+   "stat2": "12/10",
+   "stat2_label": "항소법원 판결 선고",
+   "source": "England and Wales Court of Appeal · The Decoder",
+   "hook": {
+    "q": "AI 모델 속\n내 사진 있나?",
+    "hi": "2심도 게티 패소",
+    "count": false
+   },
+   "summary": "영국 항소법원이 게티이미지가 스태빌리티AI를 상대로 낸 항소를 재판관 3인 일치로 기각했습니다. 스테이블 디퓨전 모델 가중치는 사진의 복제물을 담고 있지 않으므로 영국 저작권법상 침해 복제물이 될 수 없다는 판단입니다. 학습 자체가 적법했는지는 이번 판결이 다루지 않았습니다.",
+   "keywords": [
+    "AI저작권",
+    "게티이미지"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "앤트로픽",
+  "short": "클로드 듀엣 대기 없이 개방",
+  "headline": "알아서 일하는\n클로드 듀엣\n대기 없이 개방",
+  "point1": "메일·캘린더 보고 먼저 일을 시작하는 에이전트",
+  "point1_sub": "Pro·Max·Ultra·Team 유료 플랜 · 150개국 이상 · EEA·영국·스위스 제외",
+  "point2": "클로드·클로드 코드와 사용량 한도 공유",
+  "point2_sub": "iOS·안드로이드·맥·웹 · 기업 요금제는 비공개 베타 신청",
+  "verdict": "지켜보기",
+  "source": "Anthropic 공식 안내 (12/10)",
+  "icon": [
+   "Calendar",
+   "Envelope"
+  ]
+ },
+ "market": {
+  "date_label": "12/10 마감 (KST 06:00)",
+  "headline": "나스닥 −3.03%\nAMD −6.94%\n엔비디아 −5.46%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 23334.34,
+    "pct": -3.03
+   },
+   {
+    "name": "AMD",
+    "value": 407.45,
+    "pct": -6.94
+   },
+   {
+    "name": "엔비디아",
+    "value": 125.57,
+    "pct": -5.46
+   }
+  ],
+  "note": "로이터: AI주 매도세와 금리 상승 우려 · 브로드컴은 +1.99%",
+  "icon": [
+   "Money with wings",
+   "Chart decreasing"
+  ]
+ },
+ "oneliner": "돈줄은 숨 고르고\n도구는 오늘도\n한 발 더",
+ "scripts": [
+  "450억 달러 데이터센터 멈춤? 나스닥 3퍼센트 하락. 오늘 AI, 핵심만 정리.",
+  "엔스케일이 앤트로픽용 데이터센터 공사를 자금 조달 때까지 멈춥니다. 6년 450억 달러 계약.",
+  "타임 올해의 인물에 앤트로픽 CEO 다리오 아모데이. 지난달 상장 때 가치 1조 5천억 달러.",
+  "영국 항소법원, AI 모델 가중치는 사진 복제물이 아니라고 판결. 게티이미지 2심도 패소.",
+  "앤트로픽, 먼저 일을 시작하는 에이전트 클로드 듀엣을 유료 플랜에 대기 없이 개방. 유럽경제지역·영국·스위스는 아직 제외.",
+  "나스닥 3.03퍼센트, AMD 6.94, 엔비디아 5.46퍼센트 하락. AI 매도세와 금리 우려, 로이터 분석.",
+  "오늘의 한 줄. 돈줄은 숨 고르고, 도구는 오늘도 한 발 더. AI가 알아서 메일과 일정을 처리해 준다면, 어디까지 맡기시겠어요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "recent_icons": [
+  "Abacus",
+  "Alarm clock",
+  "Artist palette",
+  "Balance scale",
+  "Ballot box with ballot",
+  "Banana",
+  "Bank",
+  "Bar chart",
+  "Battery",
+  "Bullet train",
+  "Bust in silhouette",
+  "Card file box",
+  "Chains",
+  "Chart increasing",
+  "Check mark",
+  "Classical building",
+  "Clipboard",
+  "Cloud with snow",
+  "Coin",
+  "Computer disk",
+  "Counterclockwise arrows button",
+  "Crayon",
+  "Dollar banknote",
+  "Droplet",
+  "Envelope with arrow",
+  "Fountain pen",
+  "Framed picture",
+  "Fuel pump",
+  "Gear",
+  "Glasses",
+  "Headphone",
+  "Heavy dollar sign",
+  "High voltage",
+  "Hourglass not done",
+  "Houses",
+  "Hundred points",
+  "Ice",
+  "Identification card",
+  "Input numbers",
+  "Ledger",
+  "Light rail",
+  "Locomotive",
+  "Magic wand",
+  "Memo",
+  "Metro",
+  "Milky way",
+  "Money bag",
+  "Mountain",
+  "Mountain railway",
+  "Newspaper",
+  "No entry",
+  "Office building",
+  "Open file folder",
+  "Page facing up",
+  "Page with curl",
+  "Paintbrush",
+  "Pencil",
+  "Puzzle piece",
+  "Railway car",
+  "Railway track",
+  "Receipt",
+  "Red triangle pointed down",
+  "Ringed planet",
+  "Robot",
+  "Rolled-up newspaper",
+  "Round pushpin",
+  "School",
+  "Scroll",
+  "Ship",
+  "Shopping bags",
+  "Snowflake",
+  "Snowman",
+  "Speech balloon",
+  "Station",
+  "Stopwatch",
+  "Studio microphone",
+  "Thermometer",
+  "Tram car",
+  "Unlocked",
+  "Up arrow",
+  "Warning"
+ ],
+ "no_countup": true
+}

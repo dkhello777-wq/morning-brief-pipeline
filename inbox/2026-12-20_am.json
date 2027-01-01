@@ -1,0 +1,269 @@
+{
+ "edition": "am",
+ "date_short": "12.20 SUN",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "강원 산지 많은 눈\n남부 일부 30cm 이상",
+  "hi": "20~21일 예보 · 기상청 20일 5시 발표",
+  "count": false
+ },
+ "question": "주말 눈길, 이동 계획 있으신가요?",
+ "keywords": [
+  "대설",
+  "한미정상회담",
+  "유엔평화유지군"
+ ],
+ "issues": [
+  {
+   "region": "강원 산지 눈",
+   "short": "기상청 20일 05시 예보: 20~21일 예상 적설 강원산지 5~20cm, 많은 곳 강원남부산지 30cm 이상 · 누적 예상치이며 관측값 아님 (기상청 12/20)",
+   "headline": "강원 산지 5~20cm\n남부 산지 일부\n30cm 이상",
+   "ill": {
+    "kind": "icon",
+    "label": "20~21일 누적 예상 · 예보 바뀔 수 있음 (기상청)"
+   },
+   "icon": [
+    "Sled"
+   ],
+   "motion": "bob",
+   "stat1": "5~20cm",
+   "stat1_label": "강원산지 예상 적설 (20~21일)",
+   "stat2": "30cm 이상",
+   "stat2_label": "강원남부산지 일부 (예보)",
+   "source": "기상청 예보 (12/20 05시)",
+   "hook": {
+    "q": "강원 산지 많은 눈\n남부 일부 30cm 이상",
+    "hi": "20~21일 예보 · 기상청 20일 5시 발표",
+    "count": false
+   },
+   "summary": "일요일 아침 강원 동해안과 산지부터 비나 눈이 시작됩니다. 기상청은 20~21일 강원산지에 5~20cm, 남부 산지 일부엔 30cm 이상을 예보했습니다.",
+   "question": "주말 눈길, 이동 계획 있으신가요?",
+   "keywords": [
+    "대설",
+    "강원"
+   ]
+  },
+  {
+   "region": "한미 정상회담",
+   "short": "이재명·트럼프 대통령, 현지 18일 마러라고에서 약 2시간 회담(취임 후 네 번째) · 이 대통령, 핵잠·원자력 안보 협의 가속 당부 · 트럼프, 무역적자·주한미군 주둔 비용 포함 협력 기대 · 무역적자 대응은 계속 협의하기로 · 공동선언·공동기자회견은 없었음 (청와대 브리핑·연합뉴스·뉴스핌 12/19)",
+   "headline": "한미 정상 2시간 회담\n트럼프, 무역적자 강조\n안보 협의 가속 당부",
+   "ill": {
+    "kind": "icon",
+    "label": "무역적자 대응은 계속 협의 (청와대 브리핑)"
+   },
+   "icon": [
+    "Bridge at night"
+   ],
+   "motion": "sway",
+   "stat1": "약 2시간",
+   "stat1_label": "마러라고 회담 (현지 18일)",
+   "stat2": "네 번째",
+   "stat2_label": "두 정상 취임 후 정상회담",
+   "source": "청와대 국가안보실장 브리핑 · 연합뉴스 (12/19)",
+   "hook": {
+    "q": "한미 정상 2시간 회담\n무역적자 계속 협의",
+    "hi": "핵잠·원자력 협의 가속 당부",
+    "count": false
+   },
+   "summary": "이재명 대통령과 트럼프 대통령이 마러라고에서 약 2시간 회담했습니다. 이 대통령은 핵잠·원자력 협의 가속을 당부했고, 미국 측은 무역적자에 방점을 둬 두 나라가 계속 협의하기로 했습니다.",
+   "question": "이번 한미 정상회담, 어떻게 보시나요?",
+   "keywords": [
+    "한미정상회담",
+    "무역적자"
+   ]
+  },
+  {
+   "region": "유엔 레바논 평화유지군",
+   "short": "유엔 안보리, 현지 18일 결의 2844 채택 · 레바논 평화유지군(UNIFIL) 임무 2026년 12월 31일 종료 재확인 · 2027년 1월 1일부터 질서 있는 단계 철수 계획 · 철수 기간 지뢰 제거 등 잔여 임무 허용 (UNIFIL 12/19)",
+   "headline": "레바논 평화유지군\n12월 31일 임무 종료\n1월부터 단계 철수",
+   "ill": {
+    "kind": "icon",
+    "label": "안보리 결의 2844 · 철수 완료 아님 (UNIFIL)"
+   },
+   "icon": [
+    "Door"
+   ],
+   "motion": "pulse",
+   "stat1": "12월 31일",
+   "stat1_label": "임무 종료일 (결의 2790)",
+   "stat2": "1월 1일",
+   "stat2_label": "단계 철수 시작 계획",
+   "source": "UNIFIL 공식 발표 (12/19)",
+   "hook": {
+    "q": "레바논 평화유지군\n1월부터 단계 철수",
+    "hi": "안보리 결의 2844 · 임무 12월 31일 종료",
+    "count": false
+   },
+   "summary": "유엔 안보리가 레바논 평화유지군의 단계적 철수 절차를 담은 결의 2844를 채택했습니다. 임무는 이달 31일 끝나고, 내년 1월 1일부터 철수에 들어갈 계획입니다.",
+   "question": "평화유지군 철수, 어떻게 보시나요?",
+   "keywords": [
+    "유엔",
+    "레바논"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "구글",
+  "short": "구글, 새 모델 '제미나이 헬륨' 공개 (12/18) · 버그 수정 등 반복·대량 작업용 · 구글 내부 비교에서 일부 코딩 비용 20~30% 절감(구글 추정) · 개발자와 제미나이 앱 등에 순차 제공 (구글·CNBC)",
+  "headline": "구글\n반복 작업용 모델\n제미나이 헬륨",
+  "point1": "반복·대량 작업용 설계",
+  "point1_sub": "버그 수정·여러 단계 사무 작업 (구글 설명)",
+  "point2": "앱·개발자 도구에 순차 제공",
+  "point2_sub": "제미나이 앱·개발자 API 등",
+  "verdict": "써보기",
+  "source": "구글 블로그 · CNBC (12/18)",
+  "icon": [
+   "Balloon"
+  ]
+ },
+ "market": {
+  "date_label": "주말 휴장 · 현지 12/18(금) 종가",
+  "headline": "다우 +1.23%\nS&P +1.46%\n나스닥 +1.92%",
+  "dow": {
+   "value": 49574.63,
+   "pct": 1.23
+  },
+  "spx": {
+   "value": 7301.33,
+   "pct": 1.46
+  },
+  "ndx": {
+   "value": 24888.18,
+   "pct": 1.92
+  },
+  "note": "정규장 종가 · 전 거래일(12/17) 대비 · Yahoo Finance·AP",
+  "icon": [
+   "Chequered flag"
+  ]
+ },
+ "oneliner": "강원 산지 많은 눈 예보\n한미 정상, 무역적자 계속 협의",
+ "scripts": [
+  "강원 산지에 많은 눈이 예보됐습니다. 간밤 이슈, 핵심만 정리.",
+  "기상청은 20일부터 21일까지 강원 산지에 5에서 20센티미터, 남부 산지 일부엔 30센티미터 이상을 예보했습니다.",
+  "한미 정상이 마러라고에서 약 2시간 회담했습니다. 미국은 무역적자에 방점을 뒀고, 두 나라는 계속 협의하기로 했습니다.",
+  "유엔 안보리가 레바논 평화유지군 철수 결의를 채택했습니다. 임무는 이달 말 끝나고 1월 1일부터 단계 철수합니다.",
+  "구글이 반복 작업용 새 모델 제미나이 헬륨을 공개했습니다. 앱과 개발자 도구에 차례로 제공됩니다.",
+  "주말이라 뉴욕 증시는 쉽니다. 18일 다우 1.23퍼센트, S&P 500 1.46퍼센트, 나스닥 1.92퍼센트 올랐습니다.",
+  "오늘의 한 줄. 강원 산지 많은 눈 예보, 한미 정상은 무역적자 계속 협의. 주말 눈길, 이동 계획 있으신가요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-20_0600_am.md",
+  "drive_id": "1p5FNW3D454wfvGnyOB_AcYb1sWRzGdKh",
+  "version": "v01",
+  "claude_added": [
+   "이슈2 한미 정상회담 결과(지피디 원고 이슈 2건뿐, 청와대 브리핑·연합뉴스)"
+  ]
+ },
+ "recent_icons": [
+  "Airplane departure",
+  "Anchor",
+  "Articulated lorry",
+  "Bank",
+  "Bar chart",
+  "Basket",
+  "Bell",
+  "Brain",
+  "Building construction",
+  "Camera with flash",
+  "Canned food",
+  "Card file box",
+  "Card index",
+  "Chart decreasing",
+  "Chart increasing",
+  "Chart increasing with yen",
+  "Cityscape",
+  "Cityscape at dusk",
+  "Clapper board",
+  "Classical building",
+  "Clipboard",
+  "Cloud",
+  "Coin",
+  "Computer disk",
+  "Computer mouse",
+  "Control knobs",
+  "Desktop computer",
+  "Dove",
+  "Down arrow",
+  "Electric plug",
+  "Envelope with arrow",
+  "Factory",
+  "Feather",
+  "Fire",
+  "Fuel pump",
+  "Gear",
+  "Globe showing americas",
+  "Hammer",
+  "Hammer and pick",
+  "Hammer and wrench",
+  "High voltage",
+  "Hotel",
+  "House",
+  "Hut",
+  "Incoming envelope",
+  "Joystick",
+  "Key",
+  "Keyboard",
+  "Laptop",
+  "Left-right arrow",
+  "Light bulb",
+  "Link",
+  "Locked with key",
+  "Luggage",
+  "Magnifying glass tilted left",
+  "Megaphone",
+  "Memo",
+  "Microscope",
+  "Mobile phone",
+  "Mobile phone with arrow",
+  "Money bag",
+  "Money with wings",
+  "Movie camera",
+  "Musical notes",
+  "Newspaper",
+  "Office building",
+  "Oncoming automobile",
+  "Open mailbox with raised flag",
+  "Optical disk",
+  "Outbox tray",
+  "Package",
+  "Palm tree",
+  "Parachute",
+  "Pause button",
+  "Pick",
+  "Puzzle piece",
+  "Receipt",
+  "Red triangle pointed down",
+  "Rocket",
+  "Satellite antenna",
+  "Seedling",
+  "Shield",
+  "Shopping bags",
+  "Shopping cart",
+  "Skier",
+  "Snow-capped mountain",
+  "Sparkler",
+  "Sparkles",
+  "Speaker medium volume",
+  "Spiral notepad",
+  "Spouting whale",
+  "Stop sign",
+  "Stopwatch",
+  "Straight ruler",
+  "Studio microphone",
+  "Sunset",
+  "Tear-off calendar",
+  "Telephone",
+  "Triangular ruler",
+  "Trophy",
+  "Up arrow",
+  "Up-right arrow",
+  "Upwards button",
+  "Video camera"
+ ]
+}

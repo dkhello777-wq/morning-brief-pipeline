@@ -1,0 +1,199 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.30 WED",
+ "title": "오늘의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "로봇과 한 공간\n울타리 없이?",
+  "hi": "29일 정부 가이드",
+  "count": false
+ },
+ "question": "여러분 일터엔 어떤 AI 규칙이 먼저 필요할까요?",
+ "keywords": [
+  "AI뉴스",
+  "휴머노이드",
+  "AI청문회"
+ ],
+ "shorts_to_build": [],
+ "recent_icons": [
+  "Locked",
+  "Cloud with snow",
+  "Dove",
+  "Key",
+  "Chart decreasing",
+  "Money bag",
+  "House with garden",
+  "Speech balloon",
+  "Chart increasing",
+  "Mobile phone",
+  "Laptop",
+  "Cloud",
+  "Hammer and wrench",
+  "Money with wings",
+  "Thermometer",
+  "Ice",
+  "Package",
+  "Ship",
+  "Classical building",
+  "Robot",
+  "Hotel",
+  "Bullet train",
+  "Desktop computer",
+  "Balance scale",
+  "Snowflake",
+  "Credit card",
+  "Receipt",
+  "Computer disk",
+  "Factory",
+  "Shield",
+  "Toolbox",
+  "Gear",
+  "Coin",
+  "Bar chart"
+ ],
+ "issues": [
+  {
+   "region": "휴머노이드 안전",
+   "short": "울타리 없이 휴머노이드 협업",
+   "headline": "휴머노이드\n울타리 없이\n같이 일한다",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Mechanical arm",
+    "Safety vest"
+   ],
+   "motion": "sway",
+   "stat1": "29일",
+   "stat1_label": "산업부·노동부 안전 가이드 발표",
+   "stat2": "자율 지침",
+   "stat2_label": "위험성평가·안전조치가 전제",
+   "source": "산업통상부·고용노동부 (12/29) · 헤럴드경제",
+   "hook": {
+    "q": "로봇과 한 공간\n울타리 없이?",
+    "hi": "29일 정부 가이드",
+    "count": false
+   },
+   "summary": "산업통상부와 고용노동부가 29일 '휴머노이드 로봇 안전 가이드'를 마련해 배포한다고 밝혔습니다. 넘어짐과 충돌을 막는 안전조치와 위험성평가가 전제되면 방호울타리 없이 사람과 함께 일할 수 있고, 사람과 로봇 사이 거리 감시, 이동 속도와 힘 제한, 보호정지 등을 담았습니다. 국제표준이 정해지기 전에 현장에서 참고하는 자율 지침이며, 정부는 국제표준 확정 시점에 맞춰 산업안전보건법령에 기준을 넣는 방안을 검토합니다.",
+   "question": "로봇과 한 공간에서 일하는 현장, 여러분 직장에도 올까요?",
+   "keywords": [
+    "휴머노이드",
+    "로봇안전"
+   ]
+  },
+  {
+   "region": "미 하원 청문회",
+   "short": "AI CEO 5명, 2월 9일 청문회",
+   "headline": "AI CEO 5명\n미 하원\n한자리에",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Microphone",
+    "Classical building"
+   ],
+   "motion": "sway",
+   "stat1": "2/9",
+   "stat1_label": "하원 에너지·상무위 청문회 (2027)",
+   "stat2": "5명",
+   "stat2_label": "올트먼·머스크·저커버그·피차이·아모데이",
+   "source": "미 하원 에너지·상무위 민주당 (12/29)",
+   "hook": {
+    "q": "AI CEO 5명\n한자리에?",
+    "hi": "2월 9일 청문회",
+    "count": false
+   },
+   "summary": "미국 하원 에너지·상무위원회 차기 위원장인 프랭크 팰론 의원이 2027년 2월 9일 프런티어 AI 기업 CEO 청문회를 열겠다고 29일 밝혔습니다. 증인은 오픈AI 샘 올트먼, 스페이스X 일론 머스크, 메타 마크 저커버그, 구글·알파벳 순다르 피차이, 앤트로픽 다리오 아모데이 다섯 명입니다. 팰론 의원은 \"The American people want Congress to establish rules of the road for AI\"라며 의회가 AI 규칙을 만들 책임이 있다고 했습니다.",
+   "keywords": [
+    "AI청문회",
+    "미하원"
+   ]
+  },
+  {
+   "region": "중국 AI법",
+   "short": "중국 인공지능법 초안 첫 심의",
+   "headline": "중국 AI법\n81개 조항\n첫 심의",
+   "ill": {
+    "kind": "number",
+    "value": 81,
+    "suffix": "조",
+    "label": "인공지능법 초안 (6장)"
+   },
+   "icon": [
+    "Scroll",
+    "Page with curl"
+   ],
+   "motion": "sway",
+   "stat1": "6장 81조",
+   "stat1_label": "인공지능법 초안 구성",
+   "stat2": "12/28",
+   "stat2_label": "전인대 상무위 첫 심의 (초심)",
+   "source": "신화망 (12/28)",
+   "hook": {
+    "q": "중국 AI법\n첫 심의 시작",
+    "hi": "6장 81개 조항",
+    "count": false
+   },
+   "summary": "중국 '인공지능법 초안'이 12월 28일 제14기 전국인민대표대회 상무위원회 제26차 회의에 제출돼 첫 심의에 들어갔습니다. 신화망에 따르면 초안은 6장 81조로, 총체적 요구, 인공지능 발전 촉진, 거버넌스 강화, 국제 협력, 법적 책임의 다섯 부분을 규정합니다. 아직 첫 심의 단계라 확정된 법은 아닙니다.",
+   "keywords": [
+    "중국AI법",
+    "AI규제"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "Sand AI",
+  "short": "매기 2.5, 소리 붙은 30초 영상",
+  "headline": "소리 붙은\n30초 영상\n매기 2.5",
+  "point1": "글·사진·영상 참고로 1080p 영상 생성",
+  "point1_sub": "최대 30초 · 소리 자동 생성 · 편집·연장 지원",
+  "point2": "긴 컷을 한 번에 뽑을 때 쓰면 됩니다.",
+  "point2_sub": "히그스필드·VidMuse 등에서 크레딧 차감 (히그스필드 5초 12.5크레딧) · 무료 아님",
+  "verdict": "써먹기",
+  "source": "Sand AI 공식 사이트 · Higgsfield (12/29)",
+  "icon": [
+   "Clapper board",
+   "Movie camera",
+   "Film projector"
+  ]
+ },
+ "market": {
+  "date_label": "12/29 마감 (KST 06:00)",
+  "headline": "메모리주 약세\n나스닥\n−0.61%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 24936.33,
+    "pct": -0.61
+   },
+   {
+    "name": "마이크론",
+    "value": 712.35,
+    "pct": -4.54
+   },
+   {
+    "name": "알파벳(구글)",
+    "value": 285.55,
+    "pct": -1.59
+   }
+  ],
+  "note": "야후 파이낸스: 메모리주, 중국 CXMT(창신메모리) 경쟁 우려에 하락 · 앤트로픽(ANT) 150.34 −2.48%",
+  "icon": [
+   "Dollar banknote",
+   "Coin"
+  ]
+ },
+ "oneliner": "로봇 울타리도\nAI 법도\n규칙이 먼저다",
+ "scripts": [
+  "로봇과 한 공간, 울타리 없이? 29일 정부 가이드. 오늘 AI, 핵심만 정리.",
+  "산업부와 노동부가 휴머노이드 안전 가이드를 냈습니다. 안전이 확보되면 울타리 없이 같이 일하는 자율 지침입니다.",
+  "미 하원이 2월 9일 AI 청문회를 엽니다. 올트먼, 머스크, 저커버그, 피차이, 아모데이가 나옵니다.",
+  "중국이 81개 조항 인공지능법 초안을 전인대 상무위에 냈습니다. 첫 심의 단계로, 발전과 거버넌스, 책임을 담았습니다.",
+  "샌드AI 매기 2.5가 히그스필드에 올라왔습니다. 소리 붙은 풀HD 영상을 최대 30초, 편집도 됩니다. 긴 컷을 한 번에 뽑을 때 쓰면 됩니다.",
+  "나스닥 0.61, 마이크론 4.54, 알파벳 1.59퍼센트 하락. 메모리주엔 중국 창신메모리 경쟁 우려가 거론됐습니다.",
+  "오늘의 한 줄. 로봇 울타리도 AI 법도, 규칙이 먼저입니다. 여러분 일터엔 어떤 AI 규칙이 먼저 필요할까요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true,
+ "render_attempt": 2
+}

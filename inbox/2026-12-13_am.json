@@ -1,0 +1,262 @@
+{
+ "edition": "am",
+ "date_short": "12.13 SUN",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "트럼프\n임시예산안 서명",
+  "hi": "셧다운 피해 · 3월 19일까지",
+  "count": false
+ },
+ "question": "기름값 내린 거, 주유소에서 체감되세요?",
+ "keywords": [
+  "임시예산",
+  "석유최고가",
+  "G20"
+ ],
+ "issues": [
+  {
+   "region": "미 임시예산안 서명",
+   "short": "트럼프 대통령, 현지 12/12(토) H.R.1520 임시예산안 서명 (백악관) · 대다수 연방기관 2027년 3월 19일까지 예산 · 입법부·군 시설 건설·보훈은 2027 회계연도 전체 예산 · 상원 전날 밤 82대 14 가결, 셧다운 피함 (AP·CBS)",
+   "headline": "트럼프\n임시예산안\n서명",
+   "ill": {
+    "kind": "icon",
+    "label": "현지 12/12 서명 · 대다수 기관 3월 19일까지 (백악관)"
+   },
+   "icon": [
+    "Black nib",
+    "Label"
+   ],
+   "motion": "bob",
+   "stat1": "3월 19일",
+   "stat1_label": "대다수 연방기관 예산 기한",
+   "stat2": "서명",
+   "stat2_label": "셧다운 피함 (현지 12/12)",
+   "source": "백악관 · AP (12/12 현지)",
+   "hook": {
+    "q": "트럼프\n임시예산안 서명",
+    "hi": "셧다운 피해 · 3월 19일까지",
+    "count": false
+   },
+   "summary": "트럼프 대통령이 현지시간 12일 임시예산안에 서명했습니다. 셧다운을 피했고, 대다수 연방기관은 내년 3월 19일까지 운영 예산을 확보했습니다.",
+   "question": "미국 예산, 3월엔 또 고비일까요?",
+   "keywords": [
+    "임시예산",
+    "셧다운"
+   ]
+  },
+  {
+   "region": "석유 최고가격 인하",
+   "short": "산업통상부 13차 석유 최고가격, 12/12 0시부터 리터당 60원 인하 · 정유사 공급가격 상한 휘발유 1,724원·경유 1,713원·등유 1,320원 · 6월 말 이후 약 6개월 만 · 이번엔 2주간 적용 · 주유소 판매가 반영엔 시차 가능 (산업부 12/11, KBS)",
+   "headline": "석유 최고가\n리터당\n60원 인하",
+   "ill": {
+    "kind": "icon",
+    "label": "12/12 0시부터 · 정유사 공급가격 상한 (산업통상부)"
+   },
+   "icon": [
+    "Oil drum",
+    "Yen banknote"
+   ],
+   "motion": "pulse",
+   "stat1": "60원",
+   "stat1_label": "리터당 인하 (휘발유·경유·등유)",
+   "stat2": "2주",
+   "stat2_label": "13차 최고가격 적용 기간",
+   "source": "산업통상부 (12/11) · KBS",
+   "hook": {
+    "q": "석유 최고가\n리터당 60원↓",
+    "hi": "휘발유 1,724원",
+    "count": false
+   },
+   "summary": "정부가 석유 최고가격을 반년 만에 리터당 60원 내렸습니다. 휘발유 1,724원, 경유 1,713원으로 2주간 적용되고, 주유소 가격 반영엔 며칠 시차가 있을 수 있습니다.",
+   "question": "기름값 내린 거, 주유소에서 체감되세요?",
+   "keywords": [
+    "석유최고가",
+    "기름값"
+   ]
+  },
+  {
+   "region": "G20·페루 순방",
+   "short": "이재명 대통령 12/13~19 순방 · 미국 마이애미 G20 정상회의(현지 14~15일, 성장·에너지·혁신 세션) 참석 · 이어 페루 공식 방문(16~17일) · 출국 예정, 양자회담은 조율 중 (청와대 브리핑 12/10)",
+   "headline": "이 대통령\n오늘 G20\n순방길",
+   "ill": {
+    "kind": "icon",
+    "label": "마이애미 G20 → 페루 · 12/13~19 (청와대)"
+   },
+   "icon": [
+    "Globe with meridians",
+    "Passport control"
+   ],
+   "motion": "sway",
+   "stat1": "14~15일",
+   "stat1_label": "G20 정상회의 (현지)",
+   "stat2": "페루",
+   "stat2_label": "이어 공식 방문",
+   "source": "청와대 브리핑 (12/10)",
+   "hook": {
+    "q": "이 대통령\n오늘 G20 순방",
+    "hi": "마이애미 → 페루",
+    "count": false
+   },
+   "summary": "이재명 대통령은 오늘 미국 마이애미에서 열리는 주요 20개국 정상회의 참석을 위해 출국할 예정입니다. 성장과 에너지, 혁신을 논의하고 이후 페루를 공식 방문합니다.",
+   "question": "이번 순방, 가장 기대되는 성과는?",
+   "keywords": [
+    "G20",
+    "순방"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "메타",
+  "short": "메타 슈퍼인텔리전스 랩스, 장기 개인 비서 AI 평가 'PSIVal' 공개 (12/11 공식 블로그) · 가상 환경에서 몇 주·몇 달에 걸친 사람의 목표 달성을 평가 · 37개 시나리오 · 자사 최고 모델(Muse Wonder Full)도 평균 통과율 27.6% · 메타 자체 평가",
+  "headline": "메타\n장기 비서 AI\n평가 공개",
+  "point1": "몇 주·몇 달짜리 생활 과제를 해내는지 시험",
+  "point1_sub": "메타 공식 블로그 (12/11) · 37개 시나리오",
+  "point2": "자사 최고 모델도 평균 통과율 27.6%",
+  "point2_sub": "메타 자체 평가 · 4번에 1번꼴 통과",
+  "verdict": "지켜보기",
+  "source": "메타 슈퍼인텔리전스 랩스 (12/11)",
+  "icon": [
+   "Test tube",
+   "Compass"
+  ]
+ },
+ "market": {
+  "date_label": "현지 12/11(금) 정규장 종가 · 주말 휴장",
+  "headline": "다우 −0.31%\nS&P +0.28%\n나스닥 +1.09%",
+  "dow": {
+   "value": 48993.88,
+   "pct": -0.31
+  },
+  "spx": {
+   "value": 7066.17,
+   "pct": 0.28
+  },
+  "ndx": {
+   "value": 23587.96,
+   "pct": 1.09
+  },
+  "note": "정규장 종가 · 전 거래일(12/10) 대비 · Yahoo Finance 기록 (At close 4:20 PM EST) · 주말 휴장",
+  "icon": [
+   "Crescent moon"
+  ]
+ },
+ "oneliner": "예산은 넘겼고\n기름값은 내렸다",
+ "scripts": [
+  "트럼프 대통령이 임시예산안에 서명했습니다. 간밤 이슈, 핵심만 정리.",
+  "트럼프 대통령이 현지 12일 임시예산안에 서명해 셧다운을 피했고, 대다수 연방기관은 3월 19일까지 예산을 확보했습니다.",
+  "석유 최고가격이 반년 만에 리터당 60원 내렸습니다. 휘발유 1천724원, 경유 1천713원으로 2주간 적용됩니다.",
+  "이재명 대통령은 오늘 마이애미 G20 정상회의 참석을 위해 출국할 예정이고, 이어 페루를 공식 방문합니다.",
+  "메타가 AI 비서의 몇 달짜리 생활 과제 수행을 보는 평가를 공개. 자사 최고 모델도 평균 통과율 27.6퍼센트.",
+  "뉴욕 증시는 주말 휴장. 금요일 종가 기준 나스닥 1.09퍼센트, S&P 500 0.28퍼센트 상승, 다우 0.31퍼센트 하락.",
+  "오늘의 한 줄. 예산은 넘겼고, 기름값은 내렸다. 기름값 내린 거, 주유소에서 체감되세요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-13_0600_am.md",
+  "drive_id": "1P8fy98325dXWS4zk651P8SbbYyHko6g2",
+  "version": "v01",
+  "claude_added": [
+   "issue2 석유 최고가",
+   "ai 메타 PSIVal"
+  ]
+ },
+ "recent_icons": [
+  "Abacus",
+  "Airplane",
+  "Airplane departure",
+  "Balance scale",
+  "Ballot box with ballot",
+  "Bank",
+  "Bar chart",
+  "Battery",
+  "Building construction",
+  "Bust in silhouette",
+  "Calendar",
+  "Camera",
+  "Card index dividers",
+  "Chart decreasing",
+  "Chart increasing",
+  "Check mark",
+  "Check mark button",
+  "Clipboard",
+  "Coin",
+  "Computer disk",
+  "Construction",
+  "Copyright",
+  "Counterclockwise arrows button",
+  "Crayon",
+  "Desktop computer",
+  "Dna",
+  "Down arrow",
+  "Droplet",
+  "Envelope",
+  "Envelope with arrow",
+  "Eye",
+  "Film projector",
+  "Fountain pen",
+  "Fuel pump",
+  "Gear",
+  "Gem stone",
+  "Glasses",
+  "Glowing star",
+  "High voltage",
+  "Hourglass done",
+  "Houses",
+  "Hundred points",
+  "Ice",
+  "Input numbers",
+  "Laptop",
+  "Ledger",
+  "Left speech bubble",
+  "Light rail",
+  "Locked with key",
+  "Locomotive",
+  "Magic wand",
+  "Magnet",
+  "Mantelpiece clock",
+  "Mechanical arm",
+  "Metro",
+  "Microphone",
+  "Microscope",
+  "Mobile phone",
+  "Money bag",
+  "Money with wings",
+  "Mountain railway",
+  "Office building",
+  "Open file folder",
+  "Package",
+  "Page facing up",
+  "Party popper",
+  "Pencil",
+  "Popcorn",
+  "Puzzle piece",
+  "Railway car",
+  "Railway track",
+  "Receipt",
+  "Red triangle pointed down",
+  "Robot",
+  "Satellite",
+  "School",
+  "Scroll",
+  "Shield",
+  "Shopping bags",
+  "Speech balloon",
+  "Spiral calendar",
+  "Spiral notepad",
+  "Telephone receiver",
+  "Television",
+  "Thermometer",
+  "Toolbox",
+  "Tram car",
+  "Trophy",
+  "Up arrow",
+  "Up-down arrow",
+  "Vertical traffic light",
+  "Zzz"
+ ]
+}

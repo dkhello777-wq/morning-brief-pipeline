@@ -1,0 +1,214 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.15 TUE",
+ "title": "간밤의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "말로 시키니\n11분 일이 2분?",
+  "hi": "속도 10배↑",
+  "count": false
+ },
+ "question": "컴퓨터 작업을 말로 시킬 수 있다면, 어떤 일부터 맡기겠어요?",
+ "keywords": [
+  "AI뉴스",
+  "스카이다이브",
+  "오라클"
+ ],
+ "shorts_to_build": [],
+ "recent_icons": [
+  "Telephone",
+  "Sparkles",
+  "Card file box",
+  "Key",
+  "Cityscape",
+  "Megaphone",
+  "Light bulb",
+  "Mobile phone with arrow",
+  "Chart decreasing",
+  "Goggles",
+  "Speaker high volume",
+  "Bellhop bell",
+  "Fork and knife with plate",
+  "People hugging",
+  "Sun with face",
+  "World map",
+  "Handshake",
+  "Ship",
+  "Dollar banknote",
+  "Balance scale",
+  "Briefcase",
+  "Robot",
+  "Speaking head",
+  "Night with stars",
+  "Nut and bolt",
+  "Gear",
+  "Abacus",
+  "Input numbers",
+  "Scroll",
+  "Locked",
+  "Warning",
+  "Glasses",
+  "Speech balloon",
+  "Headphone",
+  "Coin",
+  "Bar chart",
+  "House with garden",
+  "Downwards button",
+  "Small airplane",
+  "Black nib",
+  "Oil drum",
+  "Globe with meridians"
+ ],
+ "issues": [
+  {
+   "region": "오픈AI 새 기능",
+   "short": "말로 컴퓨터 조작",
+   "headline": "말로 시키는\n컴퓨터 작업\n11분 → 2분",
+   "ill": {
+    "kind": "number",
+    "value": 2,
+    "suffix": "분",
+    "label": "OSWorld 과제당 소요 (기존 11분)"
+   },
+   "icon": [
+    "Desktop computer",
+    "Studio microphone",
+    "Computer mouse"
+   ],
+   "motion": "bob",
+   "stat1": "10배+",
+   "stat1_label": "기존 챗GPT 컴퓨터 조작 대비 속도",
+   "stat2": "맥 앱",
+   "stat2_label": "프로·비즈니스 프리미엄부터, 윈도는 추후",
+   "source": "OpenAI · CNBC · The Verge",
+   "hook": {
+    "q": "말로 시키니\n11분 일이 2분?",
+    "hi": "속도 10배↑",
+    "count": false
+   },
+   "summary": "오픈AI가 12월 14일(현지) 말이나 글로 지시하면 화면을 보고 클릭·입력·앱 이동을 대신하는 '스카이다이브'를 공개했습니다. 기존 챗GPT 컴퓨터 조작보다 10배 넘게 빠르다고 밝혔고, 데스크톱 소프트웨어 과제 벤치마크 OSWorld 2.1에서 과제당 약 2분으로 기존 11분보다 5배 넘게 빨랐다고 했습니다(회사 자체 평가). 맥용 챗GPT 데스크톱 앱에서 EU·영국·스위스 밖의 프로 사용자와 비즈니스 프리미엄 사용자부터 쓸 수 있고, 윈도는 추후 지원 예정입니다.",
+   "question": "컴퓨터 작업을 말로 시킨다면, 무엇부터 맡기겠어요?",
+   "keywords": [
+    "스카이다이브",
+    "오픈AI"
+   ]
+  },
+  {
+   "region": "오라클 실적",
+   "short": "오라클 매출 +38%",
+   "headline": "클라우드 146%↑\n오라클 매출\n+38%",
+   "ill": {
+    "kind": "number",
+    "value": 38,
+    "suffix": "%",
+    "label": "9~11월 분기 매출 증가율 (221억 달러)"
+   },
+   "icon": [
+    "Office building",
+    "Money bag",
+    "Cloud"
+   ],
+   "motion": "spin",
+   "stat1": "6,380억$",
+   "stat1_label": "남은 계약 잔고 (RPO)",
+   "stat2": "−244억$",
+   "stat2_label": "분기 잉여현금흐름 (건설 앞당긴 탓)",
+   "source": "Oracle · Reuters",
+   "hook": {
+    "q": "오라클\n분기 매출 +38%",
+    "hi": "매출 +38%",
+    "count": false
+   },
+   "summary": "오라클이 12월 14일(현지) 9~11월 분기 매출이 1년 전보다 38% 늘어난 221억 달러라고 발표했습니다. 클라우드 인프라(IaaS) 매출은 146% 늘어난 100억 달러였고, 앞으로 매출로 잡힐 계약 잔고(RPO)는 6,380억 달러로 1년 새 1,150억 달러 늘었지만 직전 분기 6,640억 달러보다는 줄었습니다(Reuters). 데이터센터 건설을 앞당기면서 분기 잉여현금흐름은 −244억 달러였고, 회사는 2027~2030 회계연도 투자 자금을 기존 부채 차환을 빼고 모두 확보했다고 밝혔습니다.",
+   "question": "AI 데이터센터 투자, 계속 늘어도 괜찮을까요?",
+   "keywords": [
+    "오라클",
+    "AI투자"
+   ]
+  },
+  {
+   "region": "영국 규제",
+   "short": "왓츠앱 AI 개방 명령",
+   "headline": "왓츠앱에\n경쟁사 AI도\n허용하라",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Stop sign",
+    "Envelope with arrow",
+    "Bell"
+   ],
+   "motion": "sway",
+   "stat1": "12/9",
+   "stat1_label": "조사 개시 → 5일 만에 임시 조치",
+   "stat2": "최대 5%",
+   "stat2_label": "불이행 시 전 세계 매출 기준 벌금",
+   "source": "영국 CMA · Reuters · Bloomberg",
+   "hook": {
+    "q": "경쟁 AI 빼려던\n왓츠앱, 제동",
+    "hi": "불이행 시 벌금 최대 5%",
+    "count": false
+   },
+   "summary": "영국 경쟁시장청(CMA)이 12월 14일 메타에 경쟁사 AI 비서·에이전트가 왓츠앱에서 계속 운영되도록 하라는 임시 조치를 내렸습니다. 12월 9일 조사 개시 직전과 같은 조건으로 허용해야 하며, CMA는 메타가 자사 에이전트 '뮤즈'는 눈에 띄게 두면서 경쟁 에이전트를 막아 지배적 지위를 남용했는지 조사 중이고 위법 여부는 예단하지 않는다고 했습니다. 정당한 사유 없이 따르지 않으면 전 세계 매출의 최대 5% 벌금을 물릴 수 있습니다. 메타는 \"The facts are that there is no reason for the CMA to intervene in the WhatsApp Business API\"라며 개입할 이유가 없다는 입장입니다(Bloomberg).",
+   "question": "메신저 안의 AI, 한 회사 것만 써도 괜찮을까요?",
+   "keywords": [
+    "왓츠앱",
+    "AI규제"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "DeepSeek",
+  "short": "딥시크 새 플래시 모델",
+  "headline": "딥시크 웹·앱\n새 모델로\n자동 교체",
+  "point1": "웹·앱·API가 V4.1 플래시 1214로 바뀜",
+  "point1_sub": "오픈소스(MIT) · API 가격 그대로 · 기존 사용자 자동 적용",
+  "point2": "여러 단계 작업을 한 번에 시킬 때 쓰면 됩니다.",
+  "point2_sub": "도구 병렬 호출로 작업 시간 단축 · 선두 상용 모델과는 격차 있다고 밝힘",
+  "verdict": "써먹기",
+  "source": "DeepSeek 공식 문서 · Hugging Face",
+  "icon": [
+   "Spouting whale",
+   "Mobile phone"
+  ]
+ },
+ "market": {
+  "date_label": "12/14 마감 (KST 06:00)",
+  "headline": "나스닥 −1.18%\n메타 −4%\n엔비디아 −3%",
+  "icon": [
+   "Red triangle pointed down",
+   "Money with wings"
+  ],
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 23308.75,
+    "pct": -1.18
+   },
+   {
+    "name": "메타",
+    "value": 659.14,
+    "pct": -4.03
+   },
+   {
+    "name": "엔비디아",
+    "value": 123.62,
+    "pct": -3.07
+   }
+  ],
+  "note": "Reuters: 엔비디아, 작년 5월 이후 최저 수준"
+ },
+ "oneliner": "클릭보다\n무엇을 시킬지가\n실력이 된다",
+ "scripts": [
+  "말로 시키니 11분 일이 2분? 오픈AI 스카이다이브. 오늘 AI, 핵심만 정리.",
+  "오픈AI 스카이다이브, 말로 컴퓨터를 조작합니다. 과제당 11분이 2분, 프로 요금제부터 씁니다.",
+  "오라클 분기 매출이 38퍼센트 늘어 221억 달러. 남은 계약 잔고는 6,380억 달러입니다.",
+  "영국이 메타에 경쟁사 AI도 왓츠앱에 허용하라고 임시 명령했습니다. 따르지 않으면 매출 최대 5퍼센트 벌금.",
+  "딥시크가 웹과 앱, 에이피아이의 플래시 모델을 새 버전으로 바꿨습니다. 여러 단계 작업을 한 번에 시킬 때 쓰면 됩니다.",
+  "나스닥 1.18, 메타 4.03, 엔비디아 3.07퍼센트 하락. 엔비디아는 작년 5월 이후 최저입니다.",
+  "오늘의 한 줄. 클릭보다 무엇을 시킬지가 실력이 됩니다. 컴퓨터 작업을 말로 시킬 수 있다면, 어떤 일부터 맡기겠어요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "note": "이해관계 고지용: 오픈AI는 앤트로픽 경쟁사. 오라클 신규 계약 상대에 구글(앤트로픽 투자사·경쟁사)·메타(경쟁사). 시장 표의 엔비디아는 앤트로픽 투자사. 앤트로픽 주가는 넣지 않음.",
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true
+}

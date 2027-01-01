@@ -1,0 +1,247 @@
+{
+ "edition": "pm",
+ "date_short": "12.03 THU",
+ "title": "오늘의\n국내 이슈\n저녁 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "가구 평균소득\n7,587만 원",
+  "hi": "전년보다 2.1%↑",
+  "count": false
+ },
+ "question": "작년 우리 집 소득, 체감은 어떠셨나요?",
+ "keywords": [
+  "가구소득",
+  "코스피",
+  "김정은방중"
+ ],
+ "issues": [
+  {
+   "region": "가구 소득",
+   "short": "2026년 가계금융복지조사 · 2025년 가구 연평균 소득 7,587만 원 · 전년 대비 +2.1% · 개인 연봉 아닌 가구 전체 평균 (국가데이터처·한국은행·금감원 12/3)",
+   "headline": "가구 평균소득\n7,587만 원\n2.1% 늘어",
+   "ill": {
+    "kind": "number",
+    "value": 7587,
+    "suffix": "만 원",
+    "label": "2025년 가구 연평균 소득 · 개인 연봉 아님 · 가계금융복지조사"
+   },
+   "icon": [
+    "Family",
+    "Wallet",
+    "Coin"
+   ],
+   "motion": "bob",
+   "stat1": "+2.1%",
+   "stat1_label": "전년 대비 · 가구 연평균 소득",
+   "stat2": "2025년",
+   "stat2_label": "소득 기준 연도 (2026년 조사)",
+   "source": "국가데이터처 · 한국은행 · 금감원 (12/3)",
+   "hook": {
+    "q": "가구 평균소득\n7,587만 원",
+    "hi": "전년보다 2.1%↑",
+    "count": false
+   },
+   "summary": "국가데이터처 등의 조사에서 지난해 우리나라 가구의 연평균 소득은 7,587만 원으로 집계됐습니다. 전년보다 2.1% 늘었고, 개인 연봉이 아닌 가구 전체의 평균입니다.",
+   "question": "작년 우리 집 소득, 체감은 어떠셨나요?",
+   "keywords": [
+    "가구소득",
+    "가계금융복지조사"
+   ]
+  },
+  {
+   "region": "구글 실시간 번역",
+   "short": "구글, 제미나이 4 라이브 번역 발표 (12/2) · 말한 내용을 다른 언어 음성으로 들려주는 실시간 음성 번역 · 구글 번역 앱 등에 순차 적용 · 70개 넘는 언어",
+   "headline": "말하면 바로\n다른 언어로\n구글 번역",
+   "ill": {
+    "kind": "icon",
+    "label": "제미나이 4 라이브 번역 · 구글 번역 앱 등에 순차 적용 (구글 12/2)"
+   },
+   "icon": [
+    "Speaking head",
+    "Globe showing Asia-Australia",
+    "Headphone"
+   ],
+   "motion": "pulse",
+   "stat1": "70+",
+   "stat1_label": "지원 언어 수 (구글 발표)",
+   "stat2": "순차",
+   "stat2_label": "구글 번역 앱 등에 차례로 적용",
+   "source": "구글 공식 블로그 (12/2)",
+   "hook": {
+    "q": "말하면 바로\n다른 언어로?",
+    "hi": "구글 실시간 번역",
+    "count": false
+   },
+   "summary": "구글은 제미나이 4 기반의 실시간 음성 번역을 구글 번역 앱 등에 순차 적용한다고 발표했습니다. 말한 내용을 다른 언어 음성으로 들려주는 기능입니다.",
+   "question": "실시간 음성 번역, 여행 때 써 보실 건가요?",
+   "keywords": [
+    "구글번역",
+    "제미나이"
+   ]
+  },
+  {
+   "region": "김정은 방중 종료",
+   "short": "중국 외교부 \"김정은 위원장 방중 일정 종료\" (12/3) · 시진핑 주석 회담·톈진 시찰 · 북한 도착 여부는 미확인",
+   "headline": "김정은\n첫 국빈 방중\n일정 종료",
+   "ill": {
+    "kind": "icon",
+    "label": "중국 외교부 브리핑 · 북한 도착 여부 미확인 (SBS 12/3)"
+   },
+   "icon": [
+    "Locomotive",
+    "Railway track",
+    "Waving hand"
+   ],
+   "motion": "drive",
+   "stat1": "종료",
+   "stat1_label": "방중 일정 · 중국 외교부",
+   "stat2": "톈진",
+   "stat2_label": "2~3일 시찰 (신화통신)",
+   "source": "SBS · AP (12/3)",
+   "hook": {
+    "q": "김정은\n방중 종료",
+    "hi": "북한 도착은 미확인",
+    "count": false
+   },
+   "summary": "중국 외교부는 김정은 북한 국무위원장의 첫 국빈 방중 일정이 끝났다고 밝혔습니다. 김 위원장은 이번 방문에서 시진핑 주석을 만났고 톈진을 둘러봤습니다.",
+   "question": "북·중 밀착, 어떻게 보세요?",
+   "keywords": [
+    "김정은방중",
+    "북중관계"
+   ]
+  }
+ ],
+ "market": {
+  "date_label": "12/3(목) 정규장 마감",
+  "headline": "코스피 +3.17%\n코스닥 +3.27%",
+  "headline_short": "코스피 +3.17%, 코스닥 +3.27%",
+  "rows": [
+   {
+    "name": "코스피",
+    "value": 5518.27,
+    "pct": 3.17
+   },
+   {
+    "name": "코스닥",
+    "value": 756.13,
+    "pct": 3.27
+   }
+  ],
+  "note": "전 거래일 대비 · 코스피 6거래일 연속 상승 · 5,500선 회복"
+ },
+ "oneliner": "코스피는 5,500 회복\n가구소득은 2.1%↑",
+ "scripts": [
+  "코스피가 5,500선을 회복했습니다. 지난해 가구 소득 통계도 나왔습니다. 오늘 이슈, 핵심만 정리.",
+  "지난해 가구 연평균 소득은 7,587만 원. 전년보다 2.1퍼센트 늘었고, 개인 연봉이 아닌 가구 평균입니다.",
+  "구글, 제미나이 4 기반 실시간 음성 번역을 구글 번역 앱 등에 순차 적용한다고 발표했습니다.",
+  "중국 외교부, 김정은 위원장의 첫 국빈 방중 일정이 끝났다고 밝혔습니다. 시진핑 주석을 만나고 톈진을 둘러봤습니다.",
+  "코스피는 3.17퍼센트 오른 5,518.27, 6거래일 연속 상승입니다. 코스닥도 3.27퍼센트 오른 756.13에 마감.",
+  "오늘의 한 줄. 코스피는 5,500 회복, 가구소득은 2.1퍼센트 증가. 작년 우리 집 소득, 체감은 어떠셨나요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-03_1700_pm.md",
+  "drive_id": "1LLDDTjRFiPPVNwlo7CeH2XyxAIkW9t2X",
+  "job_id": "cardnews-20261203-1700",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Alarm clock",
+  "Anatomical heart",
+  "Anchor",
+  "Baby bottle",
+  "Balance scale",
+  "Bank",
+  "Bar chart",
+  "Bell",
+  "Bento box",
+  "Bookmark tabs",
+  "Brain",
+  "Bread",
+  "Bridge at night",
+  "Briefcase",
+  "Camera with flash",
+  "Candle",
+  "Card file box",
+  "Card index",
+  "Card index dividers",
+  "Carrot",
+  "Chart increasing",
+  "Check mark button",
+  "Cheese wedge",
+  "Clapper board",
+  "Classical building",
+  "Compass",
+  "Computer mouse",
+  "Construction worker",
+  "Date",
+  "Desktop computer",
+  "Detective",
+  "Ear with hearing aid",
+  "Euro banknote",
+  "Factory",
+  "Film frames",
+  "Fire",
+  "Framed picture",
+  "Fuel pump",
+  "Gear",
+  "Graduation cap",
+  "Hammer and wrench",
+  "Heavy dollar sign",
+  "High voltage",
+  "Hospital",
+  "Hourglass with flowing sand",
+  "House",
+  "House with garden",
+  "Incoming envelope",
+  "Key",
+  "Keyboard",
+  "Label",
+  "Laptop",
+  "Link",
+  "Lock with ink pen",
+  "Locked",
+  "Magnifying glass tilted left",
+  "Man office worker",
+  "Mechanical arm",
+  "Memo",
+  "Microscope",
+  "Mobile phone",
+  "Mobile phone with arrow",
+  "Money bag",
+  "Motor boat",
+  "Musical notes",
+  "Name badge",
+  "Newspaper",
+  "No entry",
+  "Oil drum",
+  "Package",
+  "Placard",
+  "Pound banknote",
+  "Railway car",
+  "Repeat button",
+  "Round pushpin",
+  "School",
+  "Shield",
+  "Shopping basket",
+  "Speech balloon",
+  "Station",
+  "Steam locomotive",
+  "Stethoscope",
+  "Technologist",
+  "Telephone",
+  "Test tube",
+  "Timer clock",
+  "Trackball",
+  "Train",
+  "Tram",
+  "Turtle",
+  "Upwards button",
+  "Wilted flower",
+  "Wrapped gift",
+  "Yen banknote"
+ ]
+}

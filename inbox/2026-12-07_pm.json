@@ -1,0 +1,250 @@
+{
+ "edition": "pm",
+ "date_short": "12.07 MON",
+ "title": "오늘의\n국내 이슈\n저녁 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "단독판사들\n탄핵 반대 공동 의견",
+  "hi": "국회 표결과 별개",
+  "count": false
+ },
+ "question": "대법원장 탄핵 논란, 어떻게 보세요?",
+ "keywords": [
+  "단독판사회의",
+  "LG전자",
+  "태국"
+ ],
+ "issues": [
+  {
+   "region": "대법원장 탄핵 논란",
+   "short": "서울중앙지법 단독판사들 12/7 공동 의견 채택 · 재판 독립 침해하는 부당한 탄핵 반대 취지 · 국회 표결 결과 아님 · 민주당 12/8 의원총회서 탄핵안 보고 예정, 발의 시점은 의총 뒤 결정",
+   "headline": "단독판사들\n부당한 탄핵\n반대 의견",
+   "ill": {
+    "kind": "icon",
+    "label": "서울중앙지법 단독판사회의 공동 의견 · 국회 표결과 별개 (연합뉴스·뉴시스 12/7)"
+   },
+   "icon": [
+    "Hammer",
+    "Busts in silhouette",
+    "Pushpin"
+   ],
+   "motion": "pulse",
+   "stat1": "공동 의견",
+   "stat1_label": "서울중앙지법 단독판사들 (12/7)",
+   "stat2": "12/8 의총",
+   "stat2_label": "민주당 탄핵안 보고 예정 · 발의 시점 미정",
+   "source": "연합뉴스 · 뉴시스 (12/7)",
+   "hook": {
+    "q": "단독판사들\n탄핵 반대 공동 의견",
+    "hi": "국회 표결과 별개",
+    "count": false
+   },
+   "summary": "조희대 대법원장 탄핵 추진을 두고 서울중앙지법 단독판사들이 오늘 공동 의견을 채택했습니다. 재판 독립을 해치는 부당한 탄핵에 반대한다는 취지로, 국회의 표결 결과는 아닙니다. 더불어민주당은 내일 의원총회에서 탄핵안을 보고할 예정이고, 발의 시점은 의원들의 의견을 들은 뒤 결정하겠다고 밝혔습니다.",
+   "question": "대법원장 탄핵 논란, 어떻게 보세요?",
+   "keywords": [
+    "단독판사회의",
+    "탄핵"
+   ]
+  },
+  {
+   "region": "LG전자 TV AI",
+   "short": "LG전자, 2027년 1/4 라스베이거스 CES 사전 행사서 대화 맥락에 맞춰 기능 제안하는 TV AI 공개 예정 · 전시 계획이며 출시·판매 일정은 미확인",
+   "headline": "LG전자\n대화 읽는\nTV AI 공개 예정",
+   "ill": {
+    "kind": "icon",
+    "label": "내년 1/4 CES 사전 행사 · 전시 계획, 출시 일정 미확인 (LG전자 12/7)"
+   },
+   "icon": [
+    "Mobile phone",
+    "Thought balloon",
+    "Sparkles"
+   ],
+   "motion": "bob",
+   "stat1": "1월 4일",
+   "stat1_label": "CES 사전 행사 · 라스베이거스",
+   "stat2": "전시 계획",
+   "stat2_label": "출시·판매 일정 미확인",
+   "source": "LG전자 보도자료 · 연합뉴스 (12/7)",
+   "hook": {
+    "q": "LG전자\n대화 읽는 TV AI",
+    "hi": "내년 1월 CES 공개 예정",
+    "count": false
+   },
+   "summary": "엘지전자는 내년 1월 4일 라스베이거스에서 대화 흐름을 파악해 필요한 기능을 제안하는 TV 인공지능을 선보인다고 밝혔습니다. 이번 발표는 전시 계획으로, 출시와 판매 일정은 확인되지 않았습니다.",
+   "question": "TV가 먼저 기능을 제안한다면, 쓰실 건가요?",
+   "keywords": [
+    "LG전자",
+    "CES"
+   ]
+  },
+  {
+   "region": "태국 불신임 토론",
+   "short": "태국 하원, 아누틴 총리 포함 내각 인사 18명 불신임 토론 시작 · 표결은 현지시간 12/11 예정",
+   "headline": "태국 하원\n총리 등 18명\n불신임 토론",
+   "ill": {
+    "kind": "number",
+    "value": 18,
+    "decimals": 0,
+    "suffix": "명",
+    "label": "아누틴 총리 포함 내각 인사 · 표결 현지 12/11 예정 (AP 12/7)"
+   },
+   "icon": [
+    "Elephant",
+    "Speaking head",
+    "Spiral calendar"
+   ],
+   "motion": "sway",
+   "stat1": "18명",
+   "stat1_label": "총리 포함 불신임 대상",
+   "stat2": "12/11 표결",
+   "stat2_label": "현지시간 · 예정",
+   "source": "AP · 태국 공영방송 (12/7)",
+   "hook": {
+    "q": "태국 하원\n총리 불신임 토론",
+    "hi": "표결은 11일 예정",
+    "count": false
+   },
+   "summary": "태국 하원이 아누틴 총리를 포함해 내각 인사 열여덟 명을 대상으로 불신임 토론을 시작했습니다. 표결은 현지시간 11일 예정입니다.",
+   "question": "태국 정국, 어떻게 보세요?",
+   "keywords": [
+    "태국",
+    "불신임"
+   ]
+  }
+ ],
+ "market": {
+  "date_label": "12/7(월) 정규장 마감",
+  "headline": "코스피 −0.34%\n코스닥 −0.58%",
+  "headline_short": "코스피 −0.34%, 코스닥 −0.58%",
+  "rows": [
+   {
+    "name": "코스피",
+    "value": 5223.94,
+    "pct": -0.34
+   },
+   {
+    "name": "코스닥",
+    "value": 707.27,
+    "pct": -0.58
+   }
+  ],
+  "note": "정규장 종가 · 원·달러 1,314.4원(−8.3원, 15:30 주간 종가)"
+ },
+ "oneliner": "법원은 반대 의견\n국회는 내일 의총",
+ "scripts": [
+  "서울중앙지법 단독판사들이 탄핵 추진에 공동 의견을 냈습니다. 오늘 이슈, 핵심만 정리.",
+  "단독판사들, 재판 독립을 해치는 부당한 탄핵에 반대 의견. 표결과는 별개고, 민주당은 내일 의총에 보고합니다.",
+  "엘지전자, 대화 흐름을 읽고 기능을 제안하는 TV 인공지능을 내년 1월 4일 공개할 계획입니다.",
+  "태국 하원, 아누틴 총리 등 내각 인사 열여덟 명 불신임 토론 시작. 표결은 현지시간 11일 예정.",
+  "코스피는 상승 출발했지만 0.34퍼센트 내린 5,223.94로 마감. 코스닥은 0.58퍼센트 내렸고, 환율은 8원 30전 하락.",
+  "오늘의 한 줄. 법원은 반대 의견, 국회는 내일 의총. 대법원장 탄핵 논란, 어떻게 보세요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-07_1700_pm.md",
+  "drive_id": "1TOs7dGt_SYowKHrpkZphDaGl35fDFsse",
+  "job_id": "cardnews-20261207-1700",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Artist palette",
+  "Automobile",
+  "Balance scale",
+  "Ballot box with ballot",
+  "Bar chart",
+  "Battery",
+  "Bookmark tabs",
+  "Brain",
+  "Calendar",
+  "Card index dividers",
+  "Chart decreasing",
+  "Chart increasing",
+  "Cityscape",
+  "Classical building",
+  "Closed umbrella",
+  "Cloud with lightning and rain",
+  "Cloud with rain",
+  "Coin",
+  "Construction worker",
+  "Crescent moon",
+  "Crystal ball",
+  "Desktop computer",
+  "Dollar banknote",
+  "Dove",
+  "Down arrow",
+  "Ear",
+  "Envelope",
+  "Eye",
+  "Factory",
+  "Factory worker",
+  "Film projector",
+  "Flag in hole",
+  "Gear",
+  "Gem stone",
+  "Globe with meridians",
+  "Guitar",
+  "Hammer and wrench",
+  "Handshake",
+  "Heavy dollar sign",
+  "Hourglass done",
+  "Hourglass not done",
+  "Joystick",
+  "Key",
+  "Keyboard",
+  "Laptop",
+  "Ledger",
+  "Left speech bubble",
+  "Light bulb",
+  "Locked",
+  "Locked with pen",
+  "Magnifying glass tilted left",
+  "Mantelpiece clock",
+  "Mechanical arm",
+  "Megaphone",
+  "Memo",
+  "Military helmet",
+  "Money bag",
+  "Musical note",
+  "Musical score",
+  "Newspaper",
+  "Night with stars",
+  "Notebook",
+  "Office worker",
+  "Open file folder",
+  "Owl",
+  "Package",
+  "Page facing up",
+  "Pick",
+  "Police car light",
+  "Puzzle piece",
+  "Radio",
+  "Red triangle pointed down",
+  "Robot",
+  "Rock",
+  "Rocket",
+  "Satellite antenna",
+  "Scroll",
+  "Seedling",
+  "Snail",
+  "Speaker high volume",
+  "Speech balloon",
+  "Stop sign",
+  "Studio microphone",
+  "Sunrise",
+  "Sunrise over mountains",
+  "Tear-off calendar",
+  "Technologist",
+  "Telescope",
+  "Television",
+  "Ten-thirty",
+  "Umbrella with rain drops",
+  "Video game",
+  "Wind face",
+  "World map",
+  "Wrench",
+  "Writing hand"
+ ]
+}

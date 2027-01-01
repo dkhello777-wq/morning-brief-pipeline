@@ -1,0 +1,256 @@
+{
+ "edition": "am",
+ "date_short": "12.18 FRI",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "한·페루 정상회담\n협력 문건 15건",
+  "hi": "조선·방산·무역 협력 확대",
+  "count": false
+ },
+ "question": "페루와의 협력, 어디서 성과가 날까요?",
+ "keywords": [
+  "페루",
+  "마이크론",
+  "커넥티드카"
+ ],
+ "issues": [
+  {
+   "region": "한·페루 정상회담",
+   "short": "이재명 대통령·게이코 후지모리 페루 대통령, 리마에서 정상회담 (현지 12/17) · 조선·방산·항공우주·핵심광물(아연)·무역 등 협력 문건 15건 채택 · 내년 상반기 한·페루 FTA 공동위원회 개최 합의(2014년 이후 처음) · MOU·의향서 중심, 수주 확정 아님 (연합뉴스·뉴스1)",
+   "headline": "한·페루\n협력 문건 15건\n조선·방산 확대",
+   "ill": {
+    "kind": "icon",
+    "label": "MOU 중심 · 수주 확정 아님 (연합뉴스)"
+   },
+   "icon": [
+    "Anchor"
+   ],
+   "motion": "sway",
+   "stat1": "15건",
+   "stat1_label": "협력 문건 채택 (현지 12/17)",
+   "stat2": "FTA 공동위",
+   "stat2_label": "내년 상반기 개최 합의",
+   "source": "연합뉴스·뉴스1 (12/18)",
+   "hook": {
+    "q": "한·페루 정상회담\n협력 문건 15건",
+    "hi": "조선·방산·무역 협력 확대",
+    "count": false
+   },
+   "summary": "이재명 대통령과 게이코 후지모리 페루 대통령이 리마에서 정상회담을 열고 조선·방산·무역 등 협력 문건 15건을 채택했습니다. 양국은 내년 상반기 FTA 공동위원회도 다시 열기로 했습니다.",
+   "question": "페루와의 협력, 어디서 성과가 날까요?",
+   "keywords": [
+    "페루",
+    "조선방산"
+   ]
+  },
+  {
+   "region": "미국 커넥티드카 법안",
+   "short": "미 하원, '커넥티드 차량 보안법'(H.R. 8730) 상원 수정안 동의 (현지 12/17, 찬성 405·반대 7) · 외국 적대국 연계 차량과 관련 소프트웨어·하드웨어의 수입·판매 금지 · 상·하원 같은 문안 통과, 대통령 서명·발효는 미확인 (미 하원 사무처)",
+   "headline": "미 하원\n중국 등 연계 차량\n제한법 통과",
+   "ill": {
+    "kind": "icon",
+    "label": "상·하원 같은 문안 통과 · 서명 전 (미 하원 사무처)"
+   },
+   "icon": [
+    "Oncoming automobile"
+   ],
+   "motion": "bob",
+   "stat1": "405 대 7",
+   "stat1_label": "하원 표결 (현지 12/17)",
+   "stat2": "서명 전",
+   "stat2_label": "대통령 서명·발효 미확인",
+   "source": "미 하원 사무처 (12/17)",
+   "hook": {
+    "q": "미 하원, 적대국\n연계 차량 제한법",
+    "hi": "상·하원 같은 문안 통과",
+    "count": false
+   },
+   "summary": "미국 하원이 중국 등 외국 적대국과 연계된 차량의 수입·판매를 막는 법안의 상원 수정안에 동의했습니다. 상·하원이 같은 문안을 통과시켰고, 대통령 서명은 아직 확인되지 않았습니다.",
+   "question": "자동차 공급망, 어떻게 바뀔까요?",
+   "keywords": [
+    "커넥티드카",
+    "미국의회"
+   ]
+  },
+  {
+   "region": "마이크론 HBM 투자",
+   "short": "마이크론, 미국 뉴욕주 마시에 HBM 첨단 패키징 시설 250억 달러 투자 계획 발표 (12/17) · 2031년 생산 목표 · 2028년까지 울프스피드 기존 클린룸에 시험 라인 · 일자리 약 1만 8천 개(직접 3천) 예상 (마이크론)",
+   "headline": "마이크론\n뉴욕주 HBM 공장\n250억 달러 계획",
+   "ill": {
+    "kind": "icon",
+    "label": "2031년 생산 목표 · 투자 계획 (마이크론)"
+   },
+   "icon": [
+    "Puzzle piece"
+   ],
+   "motion": "pulse",
+   "stat1": "250억 달러",
+   "stat1_label": "투자 계획 (뉴욕주 마시)",
+   "stat2": "2031년",
+   "stat2_label": "새 시설 생산 목표 (시험 라인 2028년)",
+   "source": "마이크론 발표 (12/17)",
+   "hook": {
+    "q": "마이크론, HBM\n250억 달러 투자",
+    "hi": "2031년 생산 목표",
+    "count": false
+   },
+   "summary": "마이크론이 미국 뉴욕주에 고대역폭 메모리 첨단 패키징 시설을 짓기 위해 250억 달러를 투자할 계획입니다. 새 시설은 2031년 생산을 목표로 합니다.",
+   "question": "메모리 경쟁, 누가 앞설까요?",
+   "keywords": [
+    "마이크론",
+    "HBM"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "미스트랄",
+  "short": "프랑스 미스트랄, 엔비디아와 함께 만든 오픈 웨이트 모델 '미스트랄 5 나노'·'플래시' 미리보기 공개 (12/17) · 나노 950억 매개변수(활성 70억), 엔비디아 호퍼 GPU 1장으로 실행 · 플래시 4,220억(활성 240억) · 수정 MIT 라이선스, 대규모 수익 기업은 제한 (미스트랄)",
+  "headline": "미스트랄\n오픈 모델 2종\n미리보기 공개",
+  "point1": "나노: GPU 1장으로 돌리는 오픈 모델",
+  "point1_sub": "950억 매개변수(활성 70억) · 엔비디아와 공동 개발",
+  "point2": "플래시: 4,220억 매개변수(활성 240억)",
+  "point2_sub": "미리보기 · 수정 MIT 라이선스 (대형 기업 제한)",
+  "verdict": "지켜보기",
+  "source": "미스트랄 (12/17)",
+  "icon": [
+   "Feather",
+   "Brain"
+  ]
+ },
+ "market": {
+  "date_label": "현지 12/17(목) 정규장 종가",
+  "headline": "다우 +2.21%\nS&P +3.19%\n나스닥 +4.14%",
+  "dow": {
+   "value": 48973.79,
+   "pct": 2.21
+  },
+  "spx": {
+   "value": 7196.6,
+   "pct": 3.19
+  },
+  "ndx": {
+   "value": 24420.18,
+   "pct": 4.14
+  },
+  "note": "정규장 종가 · 전 거래일(12/16) 대비 · Yahoo Finance 기록",
+  "icon": [
+   "Up arrow"
+  ]
+ },
+ "oneliner": "페루와 협력은 넓히고\n뉴욕 증시는 크게 올랐다",
+ "scripts": [
+  "한국과 페루가 정상회담에서 협력 문건 15건을 채택했습니다. 간밤 이슈, 핵심만 정리.",
+  "이재명 대통령과 후지모리 대통령은 조선·방산·무역 협력을 넓히기로 했습니다. FTA 공동위원회도 다시 엽니다.",
+  "미국 하원이 중국 등 적대국 연계 차량을 막는 법안의 상원 수정안에 동의했습니다. 상·하원이 같은 문안을 통과.",
+  "마이크론이 뉴욕주에 HBM 패키징 시설을 짓는 데 250억 달러를 투자할 계획입니다. 2031년 생산 목표.",
+  "프랑스 미스트랄이 엔비디아와 만든 오픈 모델 미스트랄 5 나노와 플래시를 미리보기로 공개했습니다.",
+  "뉴욕 증시는 현지 17일 크게 올랐습니다. 다우 2.21퍼센트, S&P 500 3.19퍼센트, 나스닥 4.14퍼센트 상승 마감.",
+  "오늘의 한 줄. 페루와 협력은 넓히고, 뉴욕 증시는 크게 올랐다. 페루와의 협력, 어디서 성과가 날까요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  3
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-18_0600_am.md",
+  "drive_id": "1F0vvaItvwHwjcUFYCXxtCDQE2GtHCcV7",
+  "version": "v01",
+  "claude_added": [
+   "AI 항목(미스트랄 5, 지피디 원고에 AI 항목 없음)",
+   "market 공식 종가(Yahoo history)",
+   "FTA 공동위 내년 상반기·하원 표결수(연합뉴스·하원 사무처)"
+  ]
+ },
+ "recent_icons": [
+  "Abacus",
+  "Airplane departure",
+  "Bar chart",
+  "Bell",
+  "Bellhop bell",
+  "Building construction",
+  "Canned food",
+  "Card file box",
+  "Card index",
+  "Chart decreasing",
+  "Chart increasing",
+  "Cityscape",
+  "Cityscape at dusk",
+  "Classical building",
+  "Clipboard",
+  "Cloud",
+  "Coin",
+  "Computer mouse",
+  "Control knobs",
+  "Desktop computer",
+  "Down arrow",
+  "Electric plug",
+  "Envelope with arrow",
+  "Factory",
+  "Fork and knife with plate",
+  "Fuel pump",
+  "Gear",
+  "Glasses",
+  "Goggles",
+  "Hammer",
+  "Hammer and pick",
+  "Hammer and wrench",
+  "Headphone",
+  "House",
+  "Incoming envelope",
+  "Input numbers",
+  "Joystick",
+  "Key",
+  "Keyboard",
+  "Laptop",
+  "Light bulb",
+  "Link",
+  "Locked",
+  "Luggage",
+  "Magnifying glass tilted left",
+  "Megaphone",
+  "Memo",
+  "Microscope",
+  "Mobile phone",
+  "Mobile phone with arrow",
+  "Money bag",
+  "Money with wings",
+  "Musical notes",
+  "Newspaper",
+  "Nut and bolt",
+  "Office building",
+  "Open mailbox with raised flag",
+  "Package",
+  "Palm tree",
+  "Parachute",
+  "People hugging",
+  "Pick",
+  "Receipt",
+  "Red triangle pointed down",
+  "Rocket",
+  "Satellite antenna",
+  "Scroll",
+  "Seedling",
+  "Shield",
+  "Shopping bags",
+  "Shopping cart",
+  "Snow-capped mountain",
+  "Sparkles",
+  "Speaker high volume",
+  "Speaker medium volume",
+  "Speech balloon",
+  "Spouting whale",
+  "Stop sign",
+  "Straight ruler",
+  "Studio microphone",
+  "Sun with face",
+  "Sunset",
+  "Tear-off calendar",
+  "Telephone",
+  "Triangular ruler",
+  "Up-right arrow",
+  "Upwards button",
+  "Warning"
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "edition": "pm",
+ "date_short": "12.02 WED",
+ "title": "오늘의\n국내 이슈\n저녁 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "내년 예산\n825조 원 합의",
+  "hi": "본회의 의결 남아",
+  "count": false
+ },
+ "question": "내년 예산 825조 원, 어디에 더 써야 할까요?",
+ "keywords": [
+  "예산안",
+  "소비자물가",
+  "워런버핏"
+ ],
+ "issues": [
+  {
+   "region": "11월 물가",
+   "short": "11월 소비자물가 전년 동월 대비 +2.7% (10월 +2.8%) · 근원물가(식료품·에너지 제외) +2.9% · 국가데이터처 12/2",
+   "headline": "11월 물가\n2.7% 상승\n근원 2.9%",
+   "ill": {
+    "kind": "number",
+    "value": 2.7,
+    "suffix": "%",
+    "label": "11월 소비자물가 · 전년 동월 대비 (10월 +2.8%) · 국가데이터처"
+   },
+   "icon": [
+    "Shopping basket",
+    "Fuel pump",
+    "Bento box"
+   ],
+   "motion": "bob",
+   "stat1": "+2.7%",
+   "stat1_label": "11월 소비자물가 · 전년 동월 대비",
+   "stat2": "+2.9%",
+   "stat2_label": "11월 근원물가 (식료품·에너지 제외) · 전년 동월 대비",
+   "source": "국가데이터처 (12/2)",
+   "hook": {
+    "q": "11월 물가\n2.7% 상승",
+    "hi": "근원물가 2.9%",
+    "count": false
+   },
+   "summary": "11월 소비자물가는 작년 같은 달보다 2.7% 올랐습니다. 10월(2.8%)보다 상승률은 낮아졌지만, 식료품과 에너지를 뺀 근원물가는 2.9% 올랐습니다.",
+   "question": "요즘 물가, 체감은 어떠세요?",
+   "keywords": [
+    "소비자물가",
+    "근원물가"
+   ]
+  },
+  {
+   "region": "내년 예산안",
+   "short": "여야, 2027년 예산안 825조 원 처리 합의 · 정부안보다 4조 1천억 원 늘어 · 어린이집 급식비·노후 학교시설 지원 확대 · 본회의 의결 남음",
+   "headline": "내년 예산\n825조 원\n여야 합의",
+   "ill": {
+    "kind": "number",
+    "value": 825,
+    "suffix": "조 원",
+    "label": "여야 합의 규모 · 본회의 의결 전 · 정부안 대비 +4조 1천억 원"
+   },
+   "icon": [
+    "Classical building",
+    "Balance scale",
+    "School"
+   ],
+   "motion": "pulse",
+   "stat1": "+4.1조",
+   "stat1_label": "정부안 대비 증액 (여야 합의)",
+   "stat2": "합의",
+   "stat2_label": "본회의 의결 절차 남음",
+   "source": "SBS · YTN (12/2)",
+   "hook": {
+    "q": "내년 예산\n825조 원 합의",
+    "hi": "본회의 의결 남아",
+    "count": false
+   },
+   "summary": "여야가 내년도 예산안을 825조 원 규모로 처리하기로 합의했습니다. 정부안보다 4조 1천억 원 늘어난 규모로, 본회의 의결 절차가 남아 있습니다. 합의문에는 어린이집 급식비와 노후 학교시설 지원을 늘리는 내용도 담겼습니다.",
+   "question": "내년 예산 825조 원, 어디에 더 써야 할까요?",
+   "keywords": [
+    "예산안",
+    "국회"
+   ]
+  },
+  {
+   "region": "워런 버핏 별세",
+   "short": "미국 투자자 워런 버핏 별세 · 향년 96세 · 버크셔 해서웨이 현지시간 12/1 발표",
+   "headline": "워런 버핏\n별세\n향년 96세",
+   "ill": {
+    "kind": "icon",
+    "label": "버크셔 해서웨이 발표 · 현지시간 12월 1일"
+   },
+   "icon": [
+    "Wilted flower",
+    "Candle",
+    "Newspaper"
+   ],
+   "motion": "sway",
+   "stat1": "96세",
+   "stat1_label": "향년",
+   "stat2": "12/1",
+   "stat2_label": "버크셔 해서웨이 발표 (현지시간)",
+   "source": "버크셔 해서웨이 · AP (12/1)",
+   "hook": {
+    "q": "워런 버핏\n별세",
+    "hi": "향년 96세",
+    "count": false
+   },
+   "summary": "미국의 투자자 워런 버핏이 96세로 세상을 떠났습니다. 버크셔 해서웨이가 현지시간 1일 별세 소식을 발표했습니다. 버핏은 오랜 기간 이 회사를 이끌었습니다.",
+   "question": "워런 버핏 하면 어떤 말이 떠오르세요?",
+   "keywords": [
+    "워런버핏",
+    "버크셔해서웨이"
+   ]
+  }
+ ],
+ "market": {
+  "date_label": "12/2(수) 정규장 마감",
+  "headline": "코스피 +1.22%\n코스닥 +0.07%",
+  "headline_short": "코스피 +1.22%, 코스닥 +0.07%",
+  "rows": [
+   {
+    "name": "코스피",
+    "value": 5348.86,
+    "pct": 1.22
+   },
+   {
+    "name": "코스닥",
+    "value": 732.2,
+    "pct": 0.07
+   }
+  ],
+  "note": "전 거래일 대비 · 코스피 장중 5,400선 넘었다가 오름폭 줄여 마감"
+ },
+ "oneliner": "예산은 825조 합의\n물가는 2.7% 상승",
+ "scripts": [
+  "내년 예산 825조 원, 여야 합의. 오늘 국내 이슈, 핵심만 정리.",
+  "11월 소비자물가는 작년보다 2.7퍼센트 올랐습니다. 근원물가는 2.9퍼센트 상승.",
+  "여야, 내년 예산안 825조 원 처리 합의. 정부안보다 4조 1천억 원 늘었고, 본회의 의결이 남았습니다.",
+  "투자자 워런 버핏이 96세로 별세. 버크셔 해서웨이가 현지시간 1일 발표했습니다.",
+  "코스피는 장중 5,400선을 넘었다가 1.22퍼센트 오른 5,348.86, 코스닥은 0.07퍼센트 오른 732.20 마감.",
+  "오늘의 한 줄. 예산은 825조 합의, 물가는 2.7퍼센트 상승. 내년 예산 825조 원, 어디에 더 써야 할까요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-02_1700_pm.md",
+  "drive_id": "1KuGI398EtuGlg72fS9tx5yAcIpvGJi8H",
+  "job_id": "cardnews-20261202-1700",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Abacus",
+  "Anchor",
+  "Artist palette",
+  "Baby bottle",
+  "Bank",
+  "Bar chart",
+  "Brain",
+  "Bread",
+  "Bridge at night",
+  "Building construction",
+  "Calendar",
+  "Camera with flash",
+  "Card file box",
+  "Card index",
+  "Card index dividers",
+  "Carrot",
+  "Chart increasing",
+  "Check mark button",
+  "Cheese wedge",
+  "Clapper board",
+  "Coat",
+  "Coin",
+  "Compass",
+  "Computer mouse",
+  "Construction worker",
+  "Convenience store",
+  "Date",
+  "Desktop computer",
+  "Detective",
+  "Down arrow",
+  "Ear with hearing aid",
+  "Electric plug",
+  "Envelope with arrow",
+  "Factory",
+  "Factory worker",
+  "Film frames",
+  "Framed picture",
+  "Hammer and wrench",
+  "Heavy dollar sign",
+  "High voltage",
+  "Hourglass with flowing sand",
+  "House with garden",
+  "Keyboard",
+  "Label",
+  "Laptop",
+  "Light bulb",
+  "Lock with ink pen",
+  "Locked",
+  "Man office worker",
+  "Mantelpiece clock",
+  "Mechanical arm",
+  "Megaphone",
+  "Mobile phone",
+  "Mobile phone with arrow",
+  "Money bag",
+  "Money with wings",
+  "Musical notes",
+  "Name badge",
+  "No entry",
+  "Nut and bolt",
+  "Office building",
+  "Package",
+  "Pause button",
+  "Piggy bank",
+  "Placard",
+  "Police car light",
+  "Police officer",
+  "Pushpin",
+  "Railway car",
+  "Raised hand",
+  "Raising hands",
+  "Receipt",
+  "Ring buoy",
+  "Robot",
+  "Round pushpin",
+  "Safety vest",
+  "Scarf",
+  "Shield",
+  "Ship",
+  "Shopping bags",
+  "Shopping cart",
+  "Speech balloon",
+  "Station",
+  "Steam locomotive",
+  "Syringe",
+  "Technologist",
+  "Telephone",
+  "Timer clock",
+  "Trackball",
+  "Train",
+  "Tram",
+  "Turtle",
+  "Upwards button",
+  "Water wave",
+  "Wrapped gift"
+ ]
+}

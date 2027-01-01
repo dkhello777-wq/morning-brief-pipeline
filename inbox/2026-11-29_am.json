@@ -1,0 +1,269 @@
+{
+ "edition": "am",
+ "date_short": "11.29 SUN",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "대만 지방선거\n한 곳 차이",
+  "hi": "국민당 11 · 민진당 10",
+  "count": false
+ },
+ "question": "월요일에도 반등 이어질까요?",
+ "keywords": [
+  "대만지방선거",
+  "뉴욕증시",
+  "AI데이터센터"
+ ],
+ "issues": [
+  {
+   "region": "뉴욕 주간",
+   "short": "뉴욕 3대 지수 지난주 누적 다우 +5.5% · S&P500 +5.6% · 나스닥 +6.7%",
+   "headline": "뉴욕 3대 지수\n지난주\n5% 넘게 상승",
+   "ill": {
+    "kind": "number",
+    "value": 6.7,
+    "suffix": "%",
+    "label": "나스닥 주간 상승률 · 금요일 하루가 아닌 지난주 누적 (AP)"
+   },
+   "icon": [
+    "Bookmark tabs",
+    "Up-right arrow",
+    "Sparkles"
+   ],
+   "motion": "bob",
+   "stat1": "+5.5%",
+   "stat1_label": "다우 주간 · S&P500 +5.6%",
+   "stat2": "+6.7%",
+   "stat2_label": "나스닥 주간",
+   "source": "AP (11/27)",
+   "hook": {
+    "q": "뉴욕 한 주\n5% 넘게 상승",
+    "hi": "나스닥 +6.7%",
+    "count": false
+   },
+   "summary": "한 주 전체로 보면 뉴욕 3대 지수 모두 5% 넘게 올랐습니다. 다우 5.5%, S&P500 5.6%, 나스닥 6.7%로, 금요일 하루가 아닌 지난주 누적 상승률입니다.",
+   "question": "월요일에도 반등 이어질까요?",
+   "keywords": [
+    "뉴욕증시",
+    "주간상승"
+   ]
+  },
+  {
+   "region": "대만 지방선거",
+   "short": "대만 11/28 지방선거 22개 시·현 개표 집계 국민당 11곳 · 민진당 10곳 · 무소속 1곳",
+   "headline": "대만 지방선거\n국민당 11곳\n민진당 10곳",
+   "ill": {
+    "kind": "number",
+    "value": 22,
+    "suffix": "곳",
+    "label": "시·현 단체장 22곳 개표 집계 · 공식 공고 12/4 예정 (CNA)"
+   },
+   "icon": [
+    "Ballot box with ballot",
+    "Pie chart",
+    "Loudspeaker"
+   ],
+   "motion": "sway",
+   "stat1": "11 : 10",
+   "stat1_label": "국민당 대 민진당 · 무소속 1곳",
+   "stat2": "12/4",
+   "stat2_label": "선거 당국 공식 당선 공고 예정",
+   "source": "CNA · 대만 국제방송 (11/28~29)",
+   "hook": {
+    "q": "대만 지방선거\n한 곳 차이",
+    "hi": "국민당 11 · 민진당 10",
+    "count": false
+   },
+   "summary": "대만 지방선거에서 22개 시·현 가운데 야당 국민당이 11곳, 집권 민진당이 10곳, 무소속이 1곳을 차지한 것으로 집계됐습니다. 공식 당선 공고는 12월 4일 예정입니다.",
+   "question": "대만 선거 결과, 어떻게 보세요?",
+   "keywords": [
+    "대만",
+    "지방선거"
+   ]
+  },
+  {
+   "region": "타이베이·타이중",
+   "short": "국민당 장완안 타이베이 시장 53.7%로 재선 · 민진당 타이중 8년 만에 탈환",
+   "headline": "타이베이 수성\n타이중은\n민진당 탈환",
+   "ill": {
+    "kind": "number",
+    "value": 53.7,
+    "suffix": "%",
+    "label": "장완안 타이베이 시장 득표율 · 반올림 개표 수치 (연합뉴스)"
+   },
+   "icon": [
+    "Cityscape",
+    "Crown",
+    "Repeat button"
+   ],
+   "motion": "drive",
+   "stat1": "53.7%",
+   "stat1_label": "국민당 장완안 타이베이 재선",
+   "stat2": "8년 만",
+   "stat2_label": "민진당 타이중 탈환",
+   "source": "연합뉴스 · CNA (11/28~29)",
+   "hook": {
+    "q": "타이베이는 수성\n타이중은 탈환",
+    "hi": "53.7% 재선",
+    "count": false
+   },
+   "summary": "수도 타이베이에선 국민당 장완안 시장이 53.7% 득표율로 재선에 성공했고, 민진당은 타이중을 8년 만에 되찾았습니다.",
+   "question": "대만 정치, 앞으로 어떻게 될까요?",
+   "keywords": [
+    "타이베이",
+    "타이중"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "GS",
+  "short": "강원 동해 GS AI 데이터센터 착공 · 2028년부터 1.2GW 단계적 준공 · 장기 목표 2.4GW",
+  "headline": "동해 AI\n데이터센터\n1.2GW 착공",
+  "point1": "강원 동해에서 GS AI 데이터센터 공사가 시작됐습니다",
+  "point1_sub": "11/28 착공식 · 2028년부터 1.2GW 단계적 준공 계획",
+  "point2": "2.4GW는 추가 시설까지 포함한 장기 목표입니다",
+  "point2_sub": "현재 가동 규모 아님 · 준공 전 (과기정통부·GS)",
+  "verdict": "착공",
+  "source": "과학기술정보통신부 · GS (11/28)",
+  "icon": [
+   "Construction",
+   "Battery",
+   "Snowflake"
+  ]
+ },
+ "market": {
+  "date_label": "현지 11/27(금) 단축장 정규 종가 · 주말 휴장",
+  "headline": "다우 +1.18%\nS&P +1.60%\n나스닥 +2.31%",
+  "dow": {
+   "value": 50774.94,
+   "pct": 1.18
+  },
+  "spx": {
+   "value": 7297.49,
+   "pct": 1.6
+  },
+  "ndx": {
+   "value": 24129.5,
+   "pct": 2.31
+  },
+  "note": "주말이라 새 종가 없음 · 추수감사절 다음 날 단축장(한국 28일 03:00 마감) · 전 거래일(11/25) 대비"
+ },
+ "oneliner": "대만은 한 곳 차이\n뉴욕은 한 주 반등",
+ "scripts": [
+  "대만 지방선거, 국민당과 민진당 한 곳 차이. 오늘 세계 이슈, 핵심만 정리.",
+  "뉴욕 3대 지수, 지난주 누적으로 모두 5퍼센트 넘게 상승. 나스닥은 6.7퍼센트.",
+  "대만 22개 시·현 가운데 국민당 11곳, 민진당 10곳, 무소속 1곳으로 집계.",
+  "타이베이는 국민당 장완안 시장이 53.7퍼센트로 재선, 민진당은 타이중을 8년 만에 탈환.",
+  "강원 동해에서 GS AI 데이터센터 착공. 2028년부터 1.2기가와트 단계적 준공 계획.",
+  "미국 증시는 주말 휴장. 금요일 단축장 다우 1.18, 에스앤피 1.6, 나스닥 2.31퍼센트 상승.",
+  "오늘의 한 줄. 대만은 한 곳 차이, 뉴욕은 한 주 반등. 월요일에도 반등 이어질까요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-11-29_0600_am.md",
+  "drive_id": "1X2SrCbOm4wqELzdM-YVXtV3lSCyF-Srf",
+  "job_id": "cardnews-20261129-0600",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Abacus",
+  "Airplane",
+  "Alarm clock",
+  "Balance scale",
+  "Bank",
+  "Bar chart",
+  "Bed",
+  "Bell",
+  "Brain",
+  "Briefcase",
+  "Building construction",
+  "Bookmark tabs",
+  "Chains",
+  "Chart decreasing",
+  "Chart increasing",
+  "Classical building",
+  "Clipboard",
+  "Cloud",
+  "Coin",
+  "Computer disk",
+  "Crab",
+  "Credit card",
+  "Desktop computer",
+  "Droplet",
+  "Electric plug",
+  "Eye",
+  "Factory",
+  "Fire",
+  "Flag in hole",
+  "Floppy disk",
+  "Fuel pump",
+  "Gear",
+  "Globe showing Americas",
+  "Globe showing Asia-Australia",
+  "Globe showing Europe-Africa",
+  "Globe with meridians",
+  "Graduation cap",
+  "Handshake",
+  "High voltage",
+  "Hospital",
+  "Hourglass done",
+  "Hourglass not done",
+  "Hourglass with flowing sand",
+  "Japanese castle",
+  "Laptop",
+  "Locked with key",
+  "Luggage",
+  "Magnifying glass tilted left",
+  "Magnifying glass tilted right",
+  "Maple leaf",
+  "Mechanical arm",
+  "Megaphone",
+  "Memo",
+  "Microscope",
+  "Milky way",
+  "Mobile phone",
+  "Money bag",
+  "Money with wings",
+  "Night with stars",
+  "Office building",
+  "Oil drum",
+  "Open book",
+  "Package",
+  "Page facing up",
+  "Party popper",
+  "Pill",
+  "Prohibited",
+  "Puzzle piece",
+  "Receipt",
+  "Robot",
+  "Rocket",
+  "Satellite",
+  "Satellite antenna",
+  "School",
+  "Scroll",
+  "Seedling",
+  "Shield",
+  "Shopping basket",
+  "Shopping cart",
+  "Speaking head",
+  "Speech balloon",
+  "Spiral calendar",
+  "Spiral notepad",
+  "Statue of Liberty",
+  "Stethoscope",
+  "Stopwatch",
+  "Teacher",
+  "Tear-off calendar",
+  "Test tube",
+  "Thermometer",
+  "Trophy",
+  "Turkey",
+  "Up arrow",
+  "Video camera",
+  "World map"
+ ]
+}

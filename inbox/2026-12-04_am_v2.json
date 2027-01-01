@@ -1,0 +1,262 @@
+{
+  "edition": "am",
+  "date_short": "12.04 FRI",
+  "title": "간밤의\n세계 이슈\n핵심 정리",
+  "no_countup": true,
+  "hook": {
+    "q": "미 고용보고서\n오늘 밤 발표",
+    "hi": "실업수당 18만1천 건",
+    "count": false
+  },
+  "question": "미국 고용 숫자, 우리 증시에 어떤 영향 줄까요?",
+  "keywords": [
+    "미국고용",
+    "태권도",
+    "러시아비자"
+  ],
+  "issues": [
+    {
+      "region": "미국 고용",
+      "short": "미 노동부, 11/28 종료 주간 신규 실업수당 청구 18만1천 건 (계절조정 잠정치, 전주보다 1만 건 감소) · 11월 고용보고서는 한국시간 12/4 밤 10시 30분 발표",
+      "headline": "미 고용보고서\n오늘 밤\n10시 30분",
+      "ill": {
+        "kind": "number",
+        "value": 18.1,
+        "decimals": 1,
+        "suffix": "만 건",
+        "label": "주간 신규 실업수당 청구 · 11/28 종료 주간 · 계절조정 잠정치 (미 노동부)"
+      },
+      "icon": [
+        "Calendar",
+        "Clipboard",
+        "Hourglass done"
+      ],
+      "motion": "bob",
+      "stat1": "22:30",
+      "stat1_label": "11월 고용보고서 발표 · 한국시간 오늘 밤",
+      "stat2": "−1만",
+      "stat2_label": "실업수당 청구 · 전주 대비",
+      "source": "미 노동부 · 노동통계국 (12/3)",
+      "hook": {
+        "q": "미 고용보고서\n오늘 밤 발표",
+        "hi": "실업수당 18만1천 건",
+        "count": false
+      },
+      "summary": "미국의 주간 신규 실업수당 청구는 18만 1천 건이었습니다. 11월 고용보고서는 한국시간 오늘 밤 10시 30분에 나옵니다.",
+      "question": "미국 고용 숫자, 우리 증시에 어떤 영향 줄까요?",
+      "keywords": [
+        "미국고용",
+        "실업수당"
+      ]
+    },
+    {
+      "region": "유네스코 태권도",
+      "short": "유네스코, 북한이 신청한 '전통무술-태권도' 인류무형유산 대표목록 등재 (12/3) · 북한 단독 등재 · 남북 공동 등재는 이뤄지지 않음",
+      "headline": "태권도\n북한 신청으로\n유네스코 등재",
+      "ill": {
+        "kind": "icon",
+        "label": "인류무형유산 대표목록 · 북한 신청 항목 · 남북 공동 등재 아님 (연합뉴스)"
+      },
+      "icon": [
+        "Martial arts uniform",
+        "Scroll",
+        "Trophy"
+      ],
+      "motion": "pulse",
+      "stat1": "북한",
+      "stat1_label": "신청국 · 단독 등재",
+      "stat2": "공동 X",
+      "stat2_label": "남북 공동 등재는 이뤄지지 않음",
+      "source": "유네스코 · 연합뉴스 (12/3)",
+      "hook": {
+        "q": "태권도\n유네스코 등재",
+        "hi": "북한 신청 항목",
+        "count": false
+      },
+      "summary": "유네스코가 북한이 신청한 전통 무술 태권도를 인류무형유산 대표목록에 올렸습니다. 이번 결정은 북한이 제출한 항목에 대한 등재로, 남북 공동 등재는 이뤄지지 않았습니다.",
+      "question": "북한 이름으로 오른 태권도, 어떻게 보세요?",
+      "keywords": [
+        "태권도",
+        "유네스코"
+      ]
+    },
+    {
+      "region": "EU 러시아 비자",
+      "short": "EU 내무장관 합의 (12/3) · 러시아인 비필수 여행 비자 정책 대폭 강화 · 관광 목적 입국 크게 줄이고 비자 심사 강화 · 관광비자 전면 중단은 아님",
+      "headline": "EU\n러시아 관광비자\n심사 강화",
+      "ill": {
+        "kind": "icon",
+        "label": "EU 내무장관 회의 합의 · 관광비자 축소·심사 강화 · 전면 중단 아님 (EU 이사회)"
+      },
+      "icon": [
+        "Passport control",
+        "Magnifying glass tilted right",
+        "Airplane"
+      ],
+      "motion": "sway",
+      "stat1": "축소",
+      "stat1_label": "러시아인 관광 목적 비자",
+      "stat2": "강화",
+      "stat2_label": "비자 신청 심사",
+      "source": "EU 이사회 (12/3)",
+      "hook": {
+        "q": "EU, 러시아\n관광비자 줄인다",
+        "hi": "전면 중단은 아님",
+        "count": false
+      },
+      "summary": "유럽연합 내무장관들이 러시아인의 비자 신청을 더 엄격히 심사하고 관광비자 발급을 줄이기로 합의했습니다. 관광비자 발급을 전면 중단한다는 뜻은 아닙니다.",
+      "question": "EU의 러시아 비자 강화, 효과 있을까요?",
+      "keywords": [
+        "러시아비자",
+        "EU"
+      ]
+    }
+  ],
+  "ai": {
+    "company": "아마존",
+    "short": "새 AI 모델 '에르고' 공개 · 코드 작성과 여러 단계 업무 자동화에 초점 · 학습된 가중치 공개(오픈웨이트, 무료 사용과는 다름)",
+    "headline": "아마존 에르고\n가중치까지\n공개",
+    "point1": "코드 작성과 여러 단계 업무 자동화에 초점을 맞춘 모델입니다",
+    "point1_sub": "아마존 발표 · AWS 베드록에서 제공",
+    "point2": "개발자가 쓸 수 있게 학습된 가중치도 공개했습니다",
+    "point2_sub": "가중치 공개 = 무료 사용 아님",
+    "verdict": "개발자용",
+    "source": "아마존 · AWS 발표",
+    "icon": [
+      "Page facing up",
+      "Spiral notepad",
+      "Toolbox"
+    ]
+  },
+  "market": {
+    "date_label": "현지 12/3(목) 정규장 종가 · 한국 12/4 06:00 마감",
+    "headline": "다우 −0.20%\nS&P +0.06%\n나스닥 +0.34%",
+    "dow": {
+      "value": 51156.87,
+      "pct": -0.2
+    },
+    "spx": {
+      "value": 7405.98,
+      "pct": 0.06
+    },
+    "ndx": {
+      "value": 24773.02,
+      "pct": 0.34
+    },
+    "note": "다우 7거래일 연속 상승 멈춤 · 젠슨 황 상원 청문회 속 혼조 · 전 거래일(12/2) 대비"
+  },
+  "oneliner": "고용은 오늘 밤\n비자는 깐깐하게",
+  "scripts": [
+    "미국 고용보고서가 오늘 밤 나옵니다. 유럽연합은 러시아인 비자 심사를 강화하기로 했습니다.",
+    "미국 주간 신규 실업수당 청구 18만 1천 건. 11월 고용보고서는 한국시간 오늘 밤 10시 30분에 나옵니다.",
+    "유네스코, 북한이 신청한 태권도를 인류무형유산에 올렸습니다. 남북 공동 등재는 이뤄지지 않았습니다.",
+    "EU 내무장관들, 러시아인 비자 심사를 강화하고 관광비자를 줄이기로 합의. 전면 중단은 아닙니다.",
+    "아마존, 새 AI 모델 에르고 공개. 코드 작성과 업무 자동화에 초점, 학습된 가중치도 공개했습니다.",
+    "뉴욕증시 혼조. 다우 0.20퍼센트 내리고, 에스앤피 0.06, 나스닥 0.34퍼센트 올라 마감.",
+    "오늘의 한 줄. 고용은 오늘 밤, 비자는 깐깐하게. 미국 고용 숫자, 우리 증시에 어떤 영향 줄까요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+  ],
+  "shorts_to_build": [
+    1,
+    2
+  ],
+  "voice_id": "tc_68d4b115f0486108a7eefb37",
+  "gpt_script": {
+    "file": "2026-12-04_0600_am.md",
+    "drive_id": "1YJx4xXmR-67GUPprmjrcsP3ftRnDEQ6P",
+    "job_id": "cardnews-20261204-0600",
+    "version": "v01"
+  },
+  "recent_icons": [
+    "Alarm clock",
+    "Anatomical heart",
+    "Anchor",
+    "Balance scale",
+    "Bank",
+    "Bar chart",
+    "Bell",
+    "Bento box",
+    "Bookmark tabs",
+    "Brain",
+    "Bread",
+    "Bridge at night",
+    "Calendar",
+    "Camera with flash",
+    "Candle",
+    "Card file box",
+    "Card index",
+    "Card index dividers",
+    "Carrot",
+    "Chart increasing",
+    "Cheese wedge",
+    "Clapper board",
+    "Classical building",
+    "Coin",
+    "Compass",
+    "Desktop computer",
+    "Detective",
+    "Ear with hearing aid",
+    "Euro banknote",
+    "Factory",
+    "Family",
+    "Film frames",
+    "Fire",
+    "Framed picture",
+    "Fuel pump",
+    "Gear",
+    "Globe showing Asia-Australia",
+    "Graduation cap",
+    "Hammer and wrench",
+    "Headphone",
+    "Heavy dollar sign",
+    "High voltage",
+    "Hospital",
+    "Hourglass with flowing sand",
+    "House",
+    "Incoming envelope",
+    "Key",
+    "Label",
+    "Laptop",
+    "Link",
+    "Locomotive",
+    "Magnifying glass tilted left",
+    "Man office worker",
+    "Mechanical arm",
+    "Memo",
+    "Microscope",
+    "Mobile phone",
+    "Mobile phone with arrow",
+    "Money bag",
+    "Motor boat",
+    "Musical notes",
+    "Name badge",
+    "Newspaper",
+    "Oil drum",
+    "Package",
+    "Placard",
+    "Pound banknote",
+    "Railway car",
+    "Railway track",
+    "Repeat button",
+    "Round pushpin",
+    "School",
+    "Shield",
+    "Shopping basket",
+    "Speaking head",
+    "Speech balloon",
+    "Station",
+    "Steam locomotive",
+    "Stethoscope",
+    "Technologist",
+    "Telephone",
+    "Test tube",
+    "Train",
+    "Tram",
+    "Turtle",
+    "Upwards button",
+    "Wallet",
+    "Waving hand",
+    "Wilted flower",
+    "Wrapped gift",
+    "Yen banknote"
+  ]
+}

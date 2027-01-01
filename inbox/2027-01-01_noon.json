@@ -1,0 +1,185 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "1.1 FRI",
+ "title": "오늘의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "내 코드가\n오픈AI 서버로?",
+  "hi": "6월부터 전송",
+  "count": false
+ },
+ "question": "여러분은 코드나 자료를 AI 도구에 어디까지 올리시나요?",
+ "keywords": [
+  "AI뉴스",
+  "코덱스",
+  "그록5"
+ ],
+ "issues": [
+  {
+   "region": "오픈AI 코덱스",
+   "short": "코덱스 앱, 코드 전송 버그",
+   "headline": "분석 꺼도\n내 코드\n서버로 전송",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Desktop computer",
+    "Open file folder",
+    "Bug"
+   ],
+   "motion": "pulse",
+   "stat1": "6월",
+   "stat1_label": "버그가 들어간 시점 (오픈AI 설명)",
+   "stat2": "기능 중단",
+   "stat2_label": "전송 기능 끄고 서버에서 폐기",
+   "source": "오픈AI 코덱스 책임자 티보 소티오 X (12/31) · GitHub openai/codex #71902",
+   "hook": {
+    "q": "내 코드가\n오픈AI 서버로?",
+    "hi": "6월부터 전송",
+    "count": false
+   },
+   "summary": "오픈AI 코덱스 책임자 티보 소티오가 12월 31일, 6월에 들어간 버그 때문에 코덱스 데스크톱 앱이 대화 한 턴이 끝날 때마다 로컬 코드 변경분을 오픈AI 서버로 보냈다고 밝혔습니다. 외부 개발자와 보안업체 Mooth의 재현에서는 분석 데이터 수집을 꺼 둔 상태에서도 전송됐고, 오픈AI는 해당 기능을 끄고 서버에서 들어오는 데이터를 폐기하도록 바꿨으며 모델 학습에는 쓰지 않았다고 설명했습니다.",
+   "keywords": [
+    "코덱스",
+    "오픈AI"
+   ]
+  },
+  {
+   "region": "스페이스X SI(옛 xAI)",
+   "short": "그록 5 베타 공개",
+   "headline": "그록 5 베타\n1.8조\n파라미터",
+   "ill": {
+    "kind": "number",
+    "value": 60,
+    "suffix": "점",
+    "label": "Artificial Analysis 지수 (회사 발표)"
+   },
+   "icon": [
+    "Brain",
+    "Satellite",
+    "Robot"
+   ],
+   "motion": "bob",
+   "stat1": "1.8조",
+   "stat1_label": "파라미터 · 100조 토큰 학습",
+   "stat2": "50%↓",
+   "stat2_label": "베타 기간 API 요금 할인",
+   "source": "SpaceXSI 공식 발표 (12/31)",
+   "hook": {
+    "q": "그록 5 베타\n1.8조 파라미터?",
+    "hi": "지수 60점",
+    "count": false
+   },
+   "summary": "스페이스X 슈퍼인텔리전스(옛 xAI)가 12월 31일 코딩·엔지니어링·지식 업무용 새 모델 그록 5를 베타로 공개했습니다. 회사 설명으로는 1.8조 파라미터 루프드 트랜스포머를 100조 토큰으로 학습했고, Artificial Analysis 지수는 60점입니다. 베타는 신청제이며, API 요금은 입력 100만 토큰당 2달러·출력 6달러에 베타 기간 50% 할인입니다.",
+   "keywords": [
+    "그록5"
+   ]
+  },
+  {
+   "region": "미국 버지니아주",
+   "short": "AI 해킹에 5번째 비상사태",
+   "headline": "AI 해킹에\n5번째 주\n비상사태",
+   "ill": {
+    "kind": "number",
+    "value": 5,
+    "suffix": "번째",
+    "label": "12월 사이버 비상사태 선포 주 (Axios)"
+   },
+   "icon": [
+    "Shield",
+    "Classical building"
+   ],
+   "motion": "pulse",
+   "stat1": "3,000%↑",
+   "stat1_label": "12/1 이후 전 세계 사고 대응 요청 (행정명령 인용)",
+   "stat2": "45일",
+   "stat2_label": "비상사태 기간 · 긴급 자금 최대 1,200만 달러",
+   "source": "버지니아 주지사실 (12/31) · Axios",
+   "hook": {
+    "q": "AI 해킹에\n5번째 비상사태",
+    "hi": "버지니아 31일",
+    "count": false
+   },
+   "summary": "버지니아 주지사 애비게일 스팬버거가 12월 31일 행정명령 27호로 주 기관을 겨냥한 사이버 공격에 비상사태를 선포했습니다. 주지사실은 인공지능 발전이 공격의 속도와 규모를 키우고 있다고 적었고, 주 방위군 투입과 긴급 조달을 허용했습니다. Axios에 따르면 12월 11일 메릴랜드를 시작으로 미주리·캔자스·와이오밍에 이어 다섯 번째 주입니다.",
+   "keywords": [
+    "사이버보안",
+    "AI해킹"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "알리바바",
+  "short": "큐원 오디오 4, 153개 언어 받아쓰기",
+  "headline": "알리바바\n큐원 오디오 4\n153개 언어 받아쓰기",
+  "point1": "실시간 음성 대화(Live)·받아쓰기(ASR)·음성 합성(TTS) 3종",
+  "point1_sub": "개발자용 유료 API(알리바바 클라우드 모델 스튜디오, 싱가포르 리전) · 12월 30일 등록 · 가중치 비공개",
+  "point2": "다국어 자막 받아쓰기나 나레이션을 자동화할 때 쓰면 됩니다.",
+  "point2_sub": "ASR 153개 언어·화자 구분, TTS 138개 언어 (MarkTechPost 집계) · 일반 앱 제공은 미확인",
+  "verdict": "써먹기",
+  "source": "알리바바 클라우드 모델 스튜디오 문서 (12/30) · MarkTechPost",
+  "icon": [
+   "Studio microphone",
+   "Speaker high volume",
+   "Headphone"
+  ]
+ },
+ "market": {
+  "date_label": "12/31 마감 (KST 06:00)",
+  "headline": "2026 마지막 날\n나스닥\n−0.96%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 24493.17,
+    "pct": -0.96
+   },
+   {
+    "name": "앤트로픽",
+    "value": 144.7,
+    "pct": -5.65
+   },
+   {
+    "name": "엔비디아",
+    "value": 134.85,
+    "pct": -1.33
+   }
+  ],
+  "note": "모틀리풀: 지정학 긴장과 유가 급등을 꼽았습니다 · 나스닥 2026년 연간 +5.38% (StockTitan)",
+  "icon": [
+   "Chart decreasing",
+   "Money bag"
+  ]
+ },
+ "oneliner": "편리한 AI 도구일수록\n설정은 믿지 말고\n내가 확인한다",
+ "scripts": [
+  "내 코드가 오픈AI 서버로? 6월부터 전송. 오늘 AI, 핵심만 정리.",
+  "오픈AI 코덱스 앱이 6월부터 분석 수집을 꺼도 코드 변경분을 서버로 보냈습니다. 기능을 껐습니다.",
+  "스페이스X SI가 그록 5 베타 공개. 1.8조 파라미터, 지수 60점. API는 베타 기간 반값.",
+  "버지니아가 AI로 빨라진 사이버 공격에 비상사태를 선포했습니다. 12월 들어 다섯 번째 주입니다.",
+  "알리바바 큐원 오디오 4가 API로 나왔습니다. 153개 언어 받아쓰기. 다국어 자막이나 나레이션을 자동화할 때 쓰면 됩니다.",
+  "나스닥 0.96, 앤트로픽 5.65, 엔비디아 1.33퍼센트 하락. 유가 급등 속 2026년 마지막 거래일.",
+  "오늘의 한 줄. 편리한 AI 도구일수록 설정은 믿지 말고 내가 확인합니다. 여러분은 코드나 자료를 AI 도구에 어디까지 올리시나요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [],
+ "recent_icons": [
+  "Telephone receiver",
+  "Rocket",
+  "Locked with key",
+  "Mechanical arm",
+  "Microphone",
+  "Scroll",
+  "Mobile phone",
+  "Laptop",
+  "Cloud",
+  "Credit card",
+  "Computer disk",
+  "Key",
+  "Memo",
+  "Books",
+  "Card file box",
+  "Luggage",
+  "Pill",
+  "Fountain pen"
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true
+}

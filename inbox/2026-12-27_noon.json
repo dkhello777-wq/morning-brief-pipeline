@@ -1,0 +1,197 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "12.27 SUN",
+ "title": "오늘의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "메모장 AI도\n이제 구독?",
+  "hi": "월 9.99달러",
+  "count": false
+ },
+ "question": "AI가 써 준 글, 출처까지 확인하시나요?",
+ "keywords": [
+  "AI뉴스",
+  "메모장AI",
+  "가짜인용"
+ ],
+ "shorts_to_build": [],
+ "issues": [
+  {
+   "region": "마이크로소프트 유료화",
+   "short": "메모장·그림판 AI, 구독 필요",
+   "headline": "메모장·그림판 AI\n구독 필요 보도\nMS 발표는 아직",
+   "ill": {
+    "kind": "number",
+    "value": 9.99,
+    "suffix": "달러",
+    "label": "마이크로소프트 365 퍼스널 월 요금 (연 99.99달러)"
+   },
+   "icon": [
+    "Memo",
+    "Paintbrush",
+    "Credit card"
+   ],
+   "motion": "spin",
+   "stat1": "60개",
+   "stat1_label": "월 AI 크레딧 (퍼스널·패밀리, 마이크로소프트 지원 문서)",
+   "stat2": "무료 유지",
+   "stat2_label": "그림판 생성형 지우기 (Tom's Hardware)",
+   "source": "Tom's Hardware · Windows Latest (12/25) · 마이크로소프트 지원 문서",
+   "hook": {
+    "q": "메모장 AI도\n이제 구독?",
+    "hi": "월 9.99달러",
+    "count": false
+   },
+   "summary": "윈도우 11 메모장의 AI 글쓰기 도구(다시 쓰기·요약·작성)와 그림판 이미지 생성이 마이크로소프트 365 구독이 없으면 쓸 수 없게 바뀌었다고 Windows Latest와 Tom's Hardware가 12월 25일 전했습니다. 윈도우 11 26H2 빌드 26300.10253에서 확인된 변화이며, 퍼스널 플랜은 월 9.99달러(연 99.99달러), 패밀리는 월 12.99달러이고, 마이크로소프트 지원 문서는 두 플랜에 매달 AI 크레딧 60개가 들어 있다고 안내합니다. 그림판의 생성형 지우기는 무료로 남았고, 마이크로소프트의 공식 발표나 시험 운영 여부 설명은 아직 없다고 Tom's Hardware는 덧붙였습니다.",
+   "question": "메모장 AI, 월 9.99달러면 쓰시겠어요?",
+   "keywords": [
+    "메모장AI",
+    "마이크로소프트365"
+   ]
+  },
+  {
+   "region": "네이처 가짜 인용 연구",
+   "short": "작년 가짜 인용 12만 8천 건",
+   "headline": "AI 가짜 인용\n작년 12만 8천 건\n절반은 통과",
+   "ill": {
+    "kind": "number",
+    "value": 46,
+    "suffix": "%",
+    "label": "가짜 인용이 심사를 지나 학술지에 남은 비율 (바이오아카이브 표본 134건)"
+   },
+   "icon": [
+    "Books",
+    "Page facing up",
+    "Magnifying glass tilted left"
+   ],
+   "motion": "bob",
+   "stat1": "12만 8천 건",
+   "stat1_label": "2025년 가짜 인용 추정 (아카이브·바이오아카이브·SSRN·PMC)",
+   "stat2": "2022년 말",
+   "stat2_label": "가짜 인용이 늘기 시작한 시점 (네이처)",
+   "source": "네이처 · UC버클리 하스 (12/23) · The Decoder (12/26)",
+   "hook": {
+    "q": "AI 가짜 인용\n절반은 통과?",
+    "hi": "12만 8천 건",
+    "count": false
+   },
+   "summary": "코넬대와 UC버클리 연구진이 12월 23일 네이처에 낸 논문에서, 아카이브·바이오아카이브·SSRN·펍메드센트럴 네 곳의 2025년 논문에 실린 가짜 인용(AI가 지어낸 참고문헌)을 12만 8,193건으로 추정했습니다. 바이오아카이브 표본에서 확인된 가짜 인용 134건 가운데 약 46%는 심사를 거쳐 학술지에 실린 뒤에도 그대로 남았습니다. 가짜 인용은 2022년 말부터 늘기 시작했고 1인·소규모 팀과 경력이 짧은 연구자 논문에서 더 흔했으며, 연구진은 투고 단계에서 참고문헌 검사 도구를 쓰라고 제안했습니다.",
+   "question": "AI가 찾아 준 자료, 원문을 열어 보시나요?",
+   "keywords": [
+    "가짜인용",
+    "네이처"
+   ]
+  },
+  {
+   "region": "중국 데이터 정책",
+   "short": "합법 데이터, AI 학습 허용 서둘러",
+   "headline": "중국 \"합법 데이터\nAI 학습 허용\"\n정책 서둘러",
+   "ill": {
+    "kind": "icon"
+   },
+   "icon": [
+    "Card file box",
+    "Floppy disk",
+    "Classical building"
+   ],
+   "motion": "sway",
+   "stat1": "12/25",
+   "stat1_label": "전국 데이터 업무회의 (CCTV 뉴스 12/26 보도)",
+   "stat2": "12개 조항",
+   "stat2_label": "11월 26일 초안 · 최종안 시기 미정 (The Next Web)",
+   "source": "CCTV 뉴스 · 과기일보 (12/26) · The Next Web",
+   "hook": {
+    "q": "합법 데이터면\nAI 학습 OK?",
+    "hi": "12개 조항 초안",
+    "count": false
+   },
+   "summary": "중국 국가데이터국이 12월 25일 전국 데이터 업무회의에서 합법적으로 얻은 데이터를 AI 학습과 추론에 쓸 수 있게 데이터 규칙을 다듬는 정책을 서둘러 내놓겠다고 밝혔다고 CCTV 뉴스가 26일 전했습니다. 국가데이터국은 11월 26일 12개 조항의 초안을 공개해 의견을 받았고, 데이터 사용권이 있는 기업은 법과 계약을 어기지 않는 범위에서 AI 학습에 쓸 수 있다는 내용이 담겼다고 The Next Web이 전했습니다. 최종안이 언제 나올지는 밝히지 않았습니다.",
+   "keywords": [
+    "중국AI",
+    "데이터규제"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "알리바바",
+  "short": "해피슈림프 2.0, 10분 노래",
+  "headline": "알리바바 해피슈림프\n한국어 가사로\n10분 노래 만든다",
+  "point1": "글이나 참고 음원으로 노래 생성 · 10초~10분 · 참고 음원 최대 3개",
+  "point1_sub": "해외는 happyshrimp.ai 웹에서 무료 체험 · 유료 월 5달러부터 · 중국어·영어·한국어 지원 (The Decoder)",
+  "point2": "영상에 깔 배경 노래가 급할 때 쓰면 됩니다.",
+  "point2_sub": "남의 목소리·곡·가사는 허락을 받아야 함(API 문서) · 곡 끝에 AI 안내음 기본 삽입",
+  "verdict": "써먹기",
+  "source": "알리바바 클라우드 모델 스튜디오 문서 (12/25) · The Decoder (12/26)",
+  "icon": [
+   "Musical notes",
+   "Musical score",
+   "Headphone"
+  ]
+ },
+ "market": {
+  "date_label": "12/24 조기 마감 · 주간 정리 (25일 휴장)",
+  "headline": "성탄 전야 마감\n나스닥 +0.63%\n오라클 +1.88%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 25187.15,
+    "pct": 0.63
+   },
+   {
+    "name": "오라클",
+    "value": 120.04,
+    "pct": 1.88
+   },
+   {
+    "name": "마이크론",
+    "value": 760.19,
+    "pct": -1.41
+   }
+  ],
+  "note": "주간(12/18→12/24) 나스닥 +1.2% · 24일 앤트로픽 +2.71%, 엔비디아 +0.72% · 28일(월) 개장",
+  "icon": [
+   "Dollar banknote",
+   "Coin"
+  ]
+ },
+ "oneliner": "공짜 AI는 줄고\n검증할 일은\n늘어난다",
+ "scripts": [
+  "메모장 AI도 이제 구독? 월 9.99달러. 오늘 AI, 핵심만 정리.",
+  "메모장 AI 글쓰기와 그림판 이미지 생성에 마이크로소프트 365 구독이 필요해졌다는 보도. 월 9.99달러.",
+  "작년 논문의 AI 가짜 인용 12만 8천 건 추정. 표본 46퍼센트는 심사를 지나 학술지에 남았습니다.",
+  "중국 국가데이터국, 합법 취득 데이터는 AI 학습에 쓰게 하는 정책을 서두릅니다. 초안은 12개 조항.",
+  "알리바바 해피슈림프 2.0, 한국어 가사로 최대 10분 노래를 만듭니다. 영상에 깔 배경 노래가 급할 때 쓰면 됩니다.",
+  "나스닥 0.63, 오라클 1.88퍼센트 상승, 마이크론 1.41 하락. 주간 1.2퍼센트, 28일 개장.",
+  "오늘의 한 줄. 공짜 AI는 줄고, 검증할 일은 늘어납니다. AI가 써 준 글, 출처까지 확인하시나요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "recent_icons": [
+  "Luggage",
+  "Pill",
+  "Fountain pen",
+  "Laptop",
+  "Bank",
+  "Briefcase",
+  "Glasses",
+  "Electric plug",
+  "Speaker high volume",
+  "Hospital",
+  "Money bag",
+  "Ballot box with ballot",
+  "Calendar",
+  "Chart increasing",
+  "Brain",
+  "Mechanical arm",
+  "Pound banknote",
+  "Film frames",
+  "Money with wings",
+  "Wedding",
+  "Satellite antenna",
+  "Speech balloon",
+  "Mobile phone",
+  "Robot",
+  "Scroll",
+  "Microphone"
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true
+}

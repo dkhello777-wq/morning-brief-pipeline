@@ -1,0 +1,228 @@
+{
+ "edition": "am",
+ "date_short": "12.16 WED",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "미국 생산자물가\n전월 대비 −0.1%",
+  "hi": "1년 전보다는 +5.7%",
+  "count": false
+ },
+ "question": "물가, 요즘 어떻게 느끼시나요?",
+ "keywords": [
+  "생산자물가",
+  "반도체산단",
+  "페루"
+ ],
+ "issues": [
+  {
+   "region": "미국 11월 생산자물가",
+   "short": "미 노동통계국, 11월 최종수요 생산자물가지수(PPI) 전월 대비 −0.1%(계절 조정) · 전년 동월 대비 +5.7%(비계절 조정) · 상품 −1.4%(에너지 −6.8%, 휘발유 −15.6%), 서비스 +0.5% · 현지 12/15 발표 (BLS)",
+   "headline": "미국 생산자물가\n전월 대비 −0.1%",
+   "ill": {
+    "kind": "icon",
+    "label": "11월 최종수요 PPI · 현지 12/15 발표 (BLS)"
+   },
+   "icon": [
+    "Receipt",
+    "Fuel pump"
+   ],
+   "motion": "bob",
+   "stat1": "−0.1%",
+   "stat1_label": "전월 대비 (계절 조정)",
+   "stat2": "+5.7%",
+   "stat2_label": "전년 동월 대비 (비계절 조정)",
+   "source": "미국 노동통계국 (12/15 현지)",
+   "hook": {
+    "q": "미국 생산자물가\n전월 대비 −0.1%",
+    "hi": "1년 전보다는 +5.7%",
+    "count": false
+   },
+   "summary": "미국의 11월 생산자물가가 전달보다 0.1퍼센트 내렸습니다. 다만 1년 전보다는 5.7퍼센트 높았고, 한 달 사이 상품 가격은 내렸지만 서비스 가격은 올랐습니다.",
+   "question": "물가, 요즘 어떻게 느끼시나요?",
+   "keywords": [
+    "생산자물가",
+    "PPI"
+   ]
+  },
+  {
+   "region": "호남권 반도체 산단",
+   "short": "12/15 국무회의, 호남권 반도체 첨단 국가산업단지 조성안 의결 · 광주 군공항 일원에 반도체 국가산단 신속 조성 위해 사업계획 확정, 공공기관 예비타당성조사 면제 추진 · 면제 완료·착공·입주 확정 아님 (정책브리핑 12/15)",
+   "headline": "광주 군공항 일대\n반도체 국가산단\n사업계획 확정",
+   "ill": {
+    "kind": "icon",
+    "label": "공공기관 예타 면제 추진 · 착공 확정 아님 (정책브리핑)"
+   },
+   "icon": [
+    "Building construction"
+   ],
+   "motion": "pulse",
+   "stat1": "확정",
+   "stat1_label": "사업계획 (12/15 국무회의)",
+   "stat2": "추진",
+   "stat2_label": "공공기관 예타 면제",
+   "source": "정책브리핑 제53회 국무회의 (12/15)",
+   "hook": {
+    "q": "광주에\n반도체 국가산단",
+    "hi": "사업계획 확정 · 예타 면제 추진",
+    "count": false
+   },
+   "summary": "정부가 광주 군공항 일대에 반도체 국가산업단지를 조성하는 사업계획을 확정했습니다. 공공기관 예비타당성조사 면제를 추진합니다.",
+   "question": "호남권 반도체 산단, 어떻게 보시나요?",
+   "keywords": [
+    "반도체산단",
+    "광주"
+   ]
+  },
+  {
+   "region": "페루 공식 방문",
+   "short": "이재명 대통령, G20에 이어 현지 12/16~17 페루 공식 방문 예정 · 16일 오후 리마 도착·동포 간담회, 17일 정상회담·MOU 교환 예정 · 교역·투자, 핵심광물 공급망, 방산 협력 논의 예정 (청와대 12/10 브리핑)",
+   "headline": "이 대통령\n페루 공식 방문\n현지 16~17일",
+   "ill": {
+    "kind": "icon",
+    "label": "정상회담은 현지 17일 예정 (청와대)"
+   },
+   "icon": [
+    "Airplane departure",
+    "Pick"
+   ],
+   "motion": "sway",
+   "stat1": "16~17일",
+   "stat1_label": "페루 공식 방문 (현지)",
+   "stat2": "핵심광물",
+   "stat2_label": "공급망 협력 논의 예정",
+   "source": "청와대 브리핑 (12/10)",
+   "hook": {
+    "q": "이 대통령\n페루 방문",
+    "hi": "현지 16~17일 예정",
+    "count": false
+   },
+   "summary": "이재명 대통령은 G20 일정에 이어 현지시간 16일부터 페루를 공식 방문합니다. 교역·투자와 핵심광물 공급망 협력이 주요 의제입니다.",
+   "question": "페루와의 협력, 무엇이 가장 중요할까요?",
+   "keywords": [
+    "페루",
+    "핵심광물"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "오픈AI",
+  "short": "오픈AI, 말이나 글로 맥 화면을 조작하는 챗GPT '스카이다이브' 발표 (12/14) · 맥OS 챗GPT 앱 · 프로(유럽경제지역·영국·스위스 제외)와 비즈니스 프리미엄 이용자부터 제공 · 윈도는 아직 아님",
+  "headline": "오픈AI\n스카이다이브\n말로 맥 조작",
+  "point1": "말이나 글로 지시하면 맥 화면을 보고 클릭·입력",
+  "point1_sub": "오픈AI 발표 (12/14) · 맥OS 챗GPT 앱",
+  "point2": "프로·비즈니스 프리미엄 이용자부터 제공",
+  "point2_sub": "프로는 유럽경제지역·영국·스위스 제외",
+  "verdict": "지켜보기",
+  "source": "오픈AI (12/14)",
+  "icon": [
+   "Laptop",
+   "Parachute"
+  ]
+ },
+ "market": {
+  "date_label": "현지 12/15(화) 정규장 종가",
+  "headline": "다우 −1.62%\nS&P −1.30%\n나스닥 −0.87%",
+  "dow": {
+   "value": 47713.51,
+   "pct": -1.62
+  },
+  "spx": {
+   "value": 6893.46,
+   "pct": -1.3
+  },
+  "ndx": {
+   "value": 23106.43,
+   "pct": -0.87
+  },
+  "note": "정규장 종가 · 전 거래일(12/14) 대비 · Yahoo Finance 기록 (At close 4:10 PM 이후 재확인)",
+  "icon": [
+   "Down arrow"
+  ]
+ },
+ "oneliner": "생산자물가는 한 달 새 내리고\n뉴욕 증시도 내렸다",
+ "scripts": [
+  "미국 11월 생산자물가가 전달보다 0.1퍼센트 내렸습니다. 간밤 이슈, 핵심만 정리.",
+  "미국 11월 생산자물가는 전달보다 0.1퍼센트 내렸지만 1년 전보다 5.7퍼센트 높았습니다. 상품은 하락, 서비스는 상승.",
+  "정부가 광주 군공항 일대 반도체 국가산단 사업계획을 확정하고, 공공기관 예비타당성조사 면제를 추진합니다.",
+  "이재명 대통령은 G20에 이어 현지 16일부터 페루를 공식 방문합니다. 교역·투자와 핵심광물 공급망 협력이 의제입니다.",
+  "오픈AI가 말이나 글로 맥 화면을 조작하는 스카이다이브를 내놨습니다. 프로와 비즈니스 프리미엄 이용자부터 제공.",
+  "뉴욕 증시는 현지 15일 일제히 내렸습니다. 다우 1.62퍼센트, S&P 500 1.30퍼센트, 나스닥 0.87퍼센트 하락 마감.",
+  "오늘의 한 줄. 생산자물가는 한 달 새 내리고, 뉴욕 증시도 내렸다. 물가, 요즘 어떻게 느끼시나요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-16_0600_am.md",
+  "drive_id": "1eH9AKNdGuoXznm0LAOIbeiszmG490jQn",
+  "version": "v01",
+  "claude_added": [
+   "market 공식 종가(지피디 원고는 장중 수치)"
+  ]
+ },
+ "recent_icons": [
+  "Abacus",
+  "Balance scale",
+  "Bar chart",
+  "Bell",
+  "Bellhop bell",
+  "Brick",
+  "Briefcase",
+  "Canned food",
+  "Card file box",
+  "Chart decreasing",
+  "Cityscape",
+  "Cloud",
+  "Coin",
+  "Computer mouse",
+  "Desktop computer",
+  "Dollar banknote",
+  "Downwards button",
+  "Envelope with arrow",
+  "Fork and knife with plate",
+  "Gear",
+  "Glasses",
+  "Goggles",
+  "Handshake",
+  "Headphone",
+  "House with garden",
+  "Incoming envelope",
+  "Input numbers",
+  "Key",
+  "Light bulb",
+  "Locked",
+  "Megaphone",
+  "Mobile phone",
+  "Mobile phone with arrow",
+  "Money bag",
+  "Money with wings",
+  "Night with stars",
+  "Nut and bolt",
+  "Office building",
+  "People hugging",
+  "Placard",
+  "Red triangle pointed down",
+  "Robot",
+  "Scroll",
+  "Seat",
+  "Seedling",
+  "Ship",
+  "Sleeping face",
+  "Small airplane",
+  "Sparkles",
+  "Speaker high volume",
+  "Speaking head",
+  "Speech balloon",
+  "Spouting whale",
+  "Stop sign",
+  "Studio microphone",
+  "Sun with face",
+  "Sunset",
+  "Telephone",
+  "Warning",
+  "World map"
+ ]
+}

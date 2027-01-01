@@ -1,0 +1,247 @@
+{
+ "edition": "pm",
+ "date_short": "12.04 FRI",
+ "title": "오늘의\n국내 이슈\n저녁 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "코스피\n5.01% 하락",
+  "hi": "윤석열 2심 징역 23년",
+  "count": false
+ },
+ "question": "급락장, 오늘 내 계좌는 어떠셨나요?",
+ "keywords": [
+  "코스피급락",
+  "윤석열항소심",
+  "미국고용"
+ ],
+ "issues": [
+  {
+   "region": "윤석열 항소심",
+   "short": "서울고법 형사1부, 일반이적 등 혐의 항소심 (12/4) · 윤석열 전 대통령 징역 23년 · 1심 징역 30년보다 줄어 · 확정판결 아님 · 다른 재판 형량과 별개",
+   "headline": "윤석열\n일반이적 2심\n징역 23년",
+   "ill": {
+    "kind": "number",
+    "value": 23,
+    "suffix": "년",
+    "label": "일반이적 등 항소심 징역형 · 1심 30년 · 확정 아님 (뉴스핌·MBC)"
+   },
+   "icon": [
+    "Ledger",
+    "Hourglass not done",
+    "Notebook"
+   ],
+   "motion": "bob",
+   "stat1": "30년",
+   "stat1_label": "1심 징역형",
+   "stat2": "23년",
+   "stat2_label": "2심 징역형 · 확정판결 아님",
+   "source": "뉴스핌 · MBC (12/4)",
+   "hook": {
+    "q": "윤석열\n2심 징역 23년",
+    "hi": "1심 30년에서 줄어",
+    "count": false
+   },
+   "summary": "서울고등법원은 일반이적 등 혐의로 기소된 윤석열 전 대통령에게 징역 23년을 선고했습니다. 1심 징역 30년보다 줄었고, 확정판결은 아닙니다.",
+   "question": "항소심 결과, 어떻게 보세요?",
+   "keywords": [
+    "윤석열항소심",
+    "일반이적"
+   ]
+  },
+  {
+   "region": "미국 고용보고서",
+   "short": "미국 11월 고용보고서 · 한국시간 12/4 밤 10시 30분 발표 예정 (미 동부 오전 8시 30분) · 비농업 일자리 증감·실업률 확인 (미 노동통계국 일정)",
+   "headline": "오늘 밤\n미국 고용보고서\n10시 30분",
+   "ill": {
+    "kind": "icon",
+    "label": "미국 11월 고용보고서 · 한국시간 오늘 밤 10시 30분 발표 예정 (미 노동통계국)"
+   },
+   "icon": [
+    "Ten-thirty",
+    "Mantelpiece clock",
+    "Tear-off calendar"
+   ],
+   "motion": "pulse",
+   "stat1": "22:30",
+   "stat1_label": "한국시간 발표 예정",
+   "stat2": "11월",
+   "stat2_label": "비농업 일자리·실업률",
+   "source": "미 노동통계국 일정",
+   "hook": {
+    "q": "오늘 밤\n미국 고용보고서",
+    "hi": "한국시간 10시 30분",
+    "count": false
+   },
+   "summary": "오늘 밤 10시 30분에는 미국의 11월 고용보고서가 나옵니다. 비농업 일자리 증감과 실업률을 확인할 수 있습니다.",
+   "question": "미국 고용 숫자, 챙겨 보시나요?",
+   "keywords": [
+    "미국고용",
+    "고용보고서"
+   ]
+  },
+  {
+   "region": "기업용 AI",
+   "short": "세일즈포스·오픈AI '챗GPT포스' 발표 (12/3) · 챗GPT에서 음성으로 고객 기록 업데이트 · 슬랙봇 음성은 2027년 초 대상 업무 공간부터 순차 적용 예정",
+   "headline": "챗GPT에\n말로 하는\n고객 기록",
+   "ill": {
+    "kind": "icon",
+    "label": "세일즈포스·오픈AI 챗GPT포스 · 슬랙봇 음성은 2027년 초 순차 적용 예정 (세일즈포스 12/3)"
+   },
+   "icon": [
+    "Studio microphone",
+    "Handshake",
+    "Open file folder"
+   ],
+   "motion": "sway",
+   "stat1": "음성",
+   "stat1_label": "챗GPT에서 고객 기록 업데이트",
+   "stat2": "2027년 초",
+   "stat2_label": "슬랙봇 음성 · 대상 업무 공간부터 순차",
+   "source": "세일즈포스 발표 (12/3)",
+   "hook": {
+    "q": "챗GPT에\n말로 고객 기록?",
+    "hi": "챗GPT포스 발표",
+    "count": false
+   },
+   "summary": "세일즈포스와 오픈AI는 챗GPT에서 음성으로 고객 기록을 업데이트할 수 있는 기업용 기능을 발표했습니다. 슬랙봇 음성 기능은 내년 초부터 일부 업무 공간에 순차 적용될 예정입니다.",
+   "question": "회사 업무, 말로 시키게 될까요?",
+   "keywords": [
+    "챗GPT포스",
+    "세일즈포스"
+   ]
+  }
+ ],
+ "market": {
+  "date_label": "12/4(금) 정규장 마감",
+  "headline": "코스피 −5.01%\n코스닥 −5.92%",
+  "headline_short": "코스피 −5.01%, 코스닥 −5.92%",
+  "rows": [
+   {
+    "name": "코스피",
+    "value": 5241.55,
+    "pct": -5.01
+   },
+   {
+    "name": "코스닥",
+    "value": 711.39,
+    "pct": -5.92
+   }
+  ],
+  "note": "전 거래일 대비 · 양 시장 매도 사이드카 발동 · 코스피 7거래일 만에 하락"
+ },
+ "oneliner": "코스피는 5% 급락\n윤석열 2심은 23년",
+ "scripts": [
+  "코스피와 코스닥이 나란히 5퍼센트 넘게 내렸습니다. 윤석열 전 대통령 항소심 결과도 나왔습니다.",
+  "서울고법, 일반이적 등 혐의 윤석열 전 대통령에 징역 23년. 1심 30년보다 줄었고, 확정판결은 아닙니다.",
+  "오늘 밤 10시 30분 미국 11월 고용보고서. 비농업 일자리 증감과 실업률을 확인할 수 있습니다.",
+  "세일즈포스와 오픈AI, 챗GPT에서 음성으로 고객 기록을 바꾸는 기업용 기능 발표. 슬랙봇 음성은 내년 초 예정.",
+  "코스피는 5.01퍼센트 내린 5,241.55, 코스닥은 5.92퍼센트 내린 711.39. 두 시장 모두 매도 사이드카 발동.",
+  "오늘의 한 줄. 코스피는 5퍼센트 급락, 윤석열 2심은 징역 23년. 급락장, 오늘 내 계좌는 어떠셨나요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-04_1700_pm.md",
+  "drive_id": "1pYfMUMysd4CgbZXfoav0jM5kzYmxptBA",
+  "job_id": "cardnews-20261204-1700",
+  "version": "v01"
+ },
+ "recent_icons": [
+  "Alarm clock",
+  "Anatomical heart",
+  "Anchor",
+  "Baby bottle",
+  "Balance scale",
+  "Bank",
+  "Bar chart",
+  "Bell",
+  "Bento box",
+  "Bookmark tabs",
+  "Brain",
+  "Bread",
+  "Bridge at night",
+  "Briefcase",
+  "Camera with flash",
+  "Candle",
+  "Card file box",
+  "Card index",
+  "Card index dividers",
+  "Carrot",
+  "Chart increasing",
+  "Check mark button",
+  "Cheese wedge",
+  "Clapper board",
+  "Classical building",
+  "Compass",
+  "Computer mouse",
+  "Construction worker",
+  "Date",
+  "Desktop computer",
+  "Detective",
+  "Ear with hearing aid",
+  "Euro banknote",
+  "Factory",
+  "Film frames",
+  "Fire",
+  "Framed picture",
+  "Fuel pump",
+  "Gear",
+  "Graduation cap",
+  "Hammer and wrench",
+  "Heavy dollar sign",
+  "High voltage",
+  "Hospital",
+  "Hourglass with flowing sand",
+  "House",
+  "House with garden",
+  "Incoming envelope",
+  "Key",
+  "Keyboard",
+  "Label",
+  "Laptop",
+  "Link",
+  "Lock with ink pen",
+  "Locked",
+  "Magnifying glass tilted left",
+  "Man office worker",
+  "Mechanical arm",
+  "Memo",
+  "Microscope",
+  "Mobile phone",
+  "Mobile phone with arrow",
+  "Money bag",
+  "Motor boat",
+  "Musical notes",
+  "Name badge",
+  "Newspaper",
+  "No entry",
+  "Oil drum",
+  "Package",
+  "Placard",
+  "Pound banknote",
+  "Railway car",
+  "Repeat button",
+  "Round pushpin",
+  "School",
+  "Shield",
+  "Shopping basket",
+  "Speech balloon",
+  "Station",
+  "Steam locomotive",
+  "Stethoscope",
+  "Technologist",
+  "Telephone",
+  "Test tube",
+  "Timer clock",
+  "Trackball",
+  "Train",
+  "Tram",
+  "Turtle",
+  "Upwards button",
+  "Wilted flower",
+  "Wrapped gift",
+  "Yen banknote"
+ ]
+}

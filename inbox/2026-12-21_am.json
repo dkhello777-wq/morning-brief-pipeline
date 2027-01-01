@@ -1,0 +1,269 @@
+{
+ "edition": "am",
+ "date_short": "12.21 MON",
+ "title": "간밤의\n세계 이슈\n핵심 정리",
+ "no_countup": true,
+ "hook": {
+  "q": "모바일 장애인등록증\n하이패스 감면 신청 시작",
+  "hi": "오늘 오전 10시부터 · 등록 1시간 뒤 이용",
+  "count": false
+ },
+ "question": "하이패스 감면, 주변에 알려줄 분 있으신가요?",
+ "keywords": [
+  "하이패스",
+  "대미투자",
+  "정년연장"
+ ],
+ "issues": [
+  {
+   "region": "하이패스 감면",
+   "short": "보건복지부: 21일 오전 10시부터 모바일 장애인등록증 + 선·후불 하이패스 카드로 통행료 감면 신청 · 휴대전화 위치조회 동의 후 감면 신청 필요(자동 적용 아님) · 등록 1시간 뒤 이용 · 안양성남·인천김포 민자고속도로는 2027년 도입, 지자체 유료도로 제외 (보건복지부 12/17)",
+   "headline": "모바일 장애인등록증\n하이패스 감면\n오늘 10시 신청 시작",
+   "ill": {
+    "kind": "icon",
+    "label": "위치조회 동의·감면 신청 필요 · 자동 적용 아님 (보건복지부)"
+   },
+   "icon": [
+    "Motorway"
+   ],
+   "motion": "bob",
+   "stat1": "오전 10시",
+   "stat1_label": "감면 등록 신청 시작 (21일)",
+   "stat2": "1시간",
+   "stat2_label": "등록 뒤 이용 가능",
+   "source": "보건복지부 보도자료 · 정책브리핑 (12/17)",
+   "hook": {
+    "q": "모바일 장애인등록증\n하이패스 감면 신청 시작",
+    "hi": "오늘 오전 10시부터 · 등록 1시간 뒤 이용",
+    "count": false
+   },
+   "summary": "오늘 오전 10시부터 모바일 장애인등록증으로 하이패스 통행료 감면을 신청할 수 있습니다. 위치조회에 동의하고 감면 등록을 마치면 1시간 뒤 이용할 수 있습니다.",
+   "question": "하이패스 감면, 주변에 알려줄 분 있으신가요?",
+   "keywords": [
+    "하이패스",
+    "장애인등록증"
+   ]
+  },
+  {
+   "region": "대미 투자 1호",
+   "short": "한미전략투자 운영위원회 12/18 의결: 텍사스 AI 데이터센터용 가스복합화력발전 프로젝트 2차 투자금 76억 달러 집행 · 12/22(미 동부시간)까지 송금 예정 · 총사업비 223억 달러 중 1차 24억 달러 포함 누적 100억 달러 (산업통상부·재정경제부 12/18, 연합뉴스)",
+   "headline": "대미 투자 1호\n텍사스 발전 사업\n76억 달러 추가 집행",
+   "ill": {
+    "kind": "icon",
+    "label": "2차 투자금 의결 · 22일(미 동부)까지 송금 예정"
+   },
+   "icon": [
+    "Money bag"
+   ],
+   "motion": "pulse",
+   "stat1": "76억 달러",
+   "stat1_label": "2차 투자금 집행 의결 (12/18)",
+   "stat2": "100억 달러",
+   "stat2_label": "1차 포함 누적 (총사업비 223억 달러)",
+   "source": "산업통상부 · 재정경제부 · 연합뉴스 (12/18)",
+   "hook": {
+    "q": "대미 투자 1호\n76억 달러 추가 집행",
+    "hi": "텍사스 AI 데이터센터용 발전소 · 송금 예정",
+    "count": false
+   },
+   "summary": "정부가 미국 텍사스의 인공지능 데이터센터용 가스복합발전 사업에 2차 투자금 76억 달러를 집행하기로 의결했습니다. 22일까지 송금할 예정입니다.",
+   "question": "대미 투자 1호 사업, 어떻게 보시나요?",
+   "keywords": [
+    "대미투자",
+    "텍사스"
+   ]
+  },
+  {
+   "region": "고위당정 정년연장",
+   "short": "고위당정협의회 12/20: 정년연장 영향 종합 점검, 경제부총리 단장 '상생고용추진단'(가칭) 신설해 청년·고령층 상생 고용 지원방안 마련 · 공공기관 2차 지방이전 계획은 23일 발표 예정 (연합뉴스 12/20)",
+   "headline": "당정 정년연장\n상생고용추진단 신설\n공공기관 이전 23일 발표",
+   "ill": {
+    "kind": "icon",
+    "label": "이전 대상 기관은 아직 발표 전 (연합뉴스)"
+   },
+   "icon": [
+    "Classical building"
+   ],
+   "motion": "sway",
+   "stat1": "23일",
+   "stat1_label": "공공기관 2차 이전 계획 발표 예정",
+   "stat2": "추진단",
+   "stat2_label": "경제부총리 단장 · 가칭 상생고용추진단",
+   "source": "연합뉴스 (12/20 고위당정협의회 브리핑)",
+   "hook": {
+    "q": "당정 정년연장\n상생고용추진단 신설",
+    "hi": "공공기관 2차 이전 계획 23일 발표",
+    "count": false
+   },
+   "summary": "당정은 정년연장 영향을 점검하고 청년과 고령층의 상생 고용 지원 방안을 마련하기로 했습니다. 공공기관 2차 이전 계획은 23일 발표됩니다.",
+   "question": "정년연장, 어떻게 보시나요?",
+   "keywords": [
+    "정년연장",
+    "공공기관이전"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "메타",
+  "short": "메타, 12/18 Muse Glimmer 1.5 공개 · 300억 매개변수 · 코딩·여러 단계 작업 겨냥 · 소비자용 GPU 1개 PC·Mac에서 로컬 실행, 인터넷 없이도 사용 가능(메타 설명) · dev.meta.ai·허깅페이스 공개 (메타 공식 블로그)",
+  "headline": "메타\nPC에서 돌리는 AI 모델\n뮤즈 글리머 1.5",
+  "point1": "300억 매개변수",
+  "point1_sub": "코딩·여러 단계 작업 겨냥 (메타 설명)",
+  "point2": "클라우드 없이 실행",
+  "point2_sub": "지원 장비에서 로컬 실행 · 허깅페이스 공개",
+  "verdict": "지켜보기",
+  "source": "Meta 공식 블로그 (12/18)",
+  "icon": [
+   "Shooting star"
+  ]
+ },
+ "market": {
+  "date_label": "주말 휴장 · 현지 12/18(금) 종가",
+  "headline": "다우 +1.23%\nS&P +1.46%\n나스닥 +1.92%",
+  "dow": {
+   "value": 49574.63,
+   "pct": 1.23
+  },
+  "spx": {
+   "value": 7301.33,
+   "pct": 1.46
+  },
+  "ndx": {
+   "value": 24888.18,
+   "pct": 1.92
+  },
+  "note": "정규장 종가 · 전 거래일(12/17) 대비 · Yahoo Finance·AP",
+  "icon": [
+   "Flag in hole"
+  ]
+ },
+ "oneliner": "하이패스 감면 오늘 10시 신청\n대미 투자 76억 달러 추가 집행",
+ "scripts": [
+  "오늘부터 하이패스 감면 방식이 바뀝니다. 간밤 이슈, 핵심만 정리.",
+  "오늘 오전 10시부터 모바일 장애인등록증으로 하이패스 감면을 신청할 수 있습니다. 등록 1시간 뒤 이용됩니다.",
+  "정부가 텍사스 인공지능 데이터센터용 발전 사업에 2차 투자금 76억 달러 집행을 의결했습니다.",
+  "당정은 정년연장에 맞춰 청년과 고령층 상생 고용 방안을 마련하기로 했습니다. 공공기관 이전 계획은 23일 발표됩니다.",
+  "메타가 PC에서 실행되는 AI 모델 뮤즈 글리머 1.5를 공개했습니다. 지원 장비에서는 클라우드 없이 돌아갑니다.",
+  "주말이라 뉴욕 증시는 쉬었습니다. 18일 다우 1.23퍼센트, S&P 500 1.46퍼센트, 나스닥 1.92퍼센트 올랐습니다.",
+  "오늘의 한 줄. 하이패스 감면 오늘 10시 신청 시작, 대미 투자 76억 달러 추가 집행. 하이패스 감면, 주변에 알려줄 분 있으신가요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [
+  1,
+  2
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "gpt_script": {
+  "file": "2026-12-21_0600_am.md",
+  "drive_id": "18puOmfOYGGT0VuxwP-QaCKNdonJIcmgu",
+  "version": "v01",
+  "claude_added": [
+   "이슈3 고위당정협의회 정년연장·공공기관 2차 이전 발표 일정(지피디 원고 이슈 2건뿐, 연합뉴스 12/20)"
+  ]
+ },
+ "recent_icons": [
+  "Airplane departure",
+  "Anchor",
+  "Articulated lorry",
+  "Bank",
+  "Bar chart",
+  "Basket",
+  "Bell",
+  "Brain",
+  "Building construction",
+  "Camera with flash",
+  "Canned food",
+  "Card file box",
+  "Card index",
+  "Chart decreasing",
+  "Chart increasing",
+  "Chart increasing with yen",
+  "Cityscape",
+  "Cityscape at dusk",
+  "Clapper board",
+  "Classical building",
+  "Clipboard",
+  "Cloud",
+  "Coin",
+  "Computer disk",
+  "Computer mouse",
+  "Control knobs",
+  "Desktop computer",
+  "Dove",
+  "Down arrow",
+  "Electric plug",
+  "Envelope with arrow",
+  "Factory",
+  "Feather",
+  "Fire",
+  "Fuel pump",
+  "Gear",
+  "Globe showing americas",
+  "Hammer",
+  "Hammer and pick",
+  "Hammer and wrench",
+  "High voltage",
+  "Hotel",
+  "House",
+  "Hut",
+  "Incoming envelope",
+  "Joystick",
+  "Key",
+  "Keyboard",
+  "Laptop",
+  "Left-right arrow",
+  "Light bulb",
+  "Link",
+  "Locked with key",
+  "Luggage",
+  "Magnifying glass tilted left",
+  "Megaphone",
+  "Memo",
+  "Microscope",
+  "Mobile phone",
+  "Mobile phone with arrow",
+  "Money bag",
+  "Money with wings",
+  "Movie camera",
+  "Musical notes",
+  "Newspaper",
+  "Office building",
+  "Oncoming automobile",
+  "Open mailbox with raised flag",
+  "Optical disk",
+  "Outbox tray",
+  "Package",
+  "Palm tree",
+  "Parachute",
+  "Pause button",
+  "Pick",
+  "Puzzle piece",
+  "Receipt",
+  "Red triangle pointed down",
+  "Rocket",
+  "Satellite antenna",
+  "Seedling",
+  "Shield",
+  "Shopping bags",
+  "Shopping cart",
+  "Skier",
+  "Snow-capped mountain",
+  "Sparkler",
+  "Sparkles",
+  "Speaker medium volume",
+  "Spiral notepad",
+  "Spouting whale",
+  "Stop sign",
+  "Stopwatch",
+  "Straight ruler",
+  "Studio microphone",
+  "Sunset",
+  "Tear-off calendar",
+  "Telephone",
+  "Triangular ruler",
+  "Trophy",
+  "Up arrow",
+  "Up-right arrow",
+  "Upwards button",
+  "Video camera"
+ ]
+}
