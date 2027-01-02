@@ -1,0 +1,199 @@
+{
+ "topic": "ai",
+ "edition": "am",
+ "date_short": "1.2 SAT",
+ "title": "오늘의\nAI 소식\n핵심 정리",
+ "hook": {
+  "q": "제미나이 플래시\n새해부터 2배?",
+  "hi": "입력 1.5달러",
+  "count": false
+ },
+ "question": "AI 요금이 오르면 여러분은 어디서 아끼시겠어요?",
+ "keywords": [
+  "AI뉴스",
+  "제미나이",
+  "AI요금"
+ ],
+ "issues": [
+  {
+   "region": "구글 API 요금",
+   "short": "제미나이 플래시 API 2배",
+   "headline": "제미나이\n플래시 API\n새해부터 2배",
+   "ill": {
+    "kind": "number",
+    "value": 2,
+    "suffix": "배",
+    "label": "1월 1일부터 입력·출력 요금 (3.8·3.6 플래시)"
+   },
+   "icon": [
+    "Receipt",
+    "Money bag",
+    "Gear"
+   ],
+   "motion": "spin",
+   "stat1": "1.5달러",
+   "stat1_label": "입력 100만 토큰당 (0.75달러에서)",
+   "stat2": "7.5달러",
+   "stat2_label": "출력 100만 토큰당 (3.75달러에서)",
+   "source": "구글 AI 스튜디오 요금 문서 (1/1 적용)",
+   "hook": {
+    "q": "제미나이 플래시\n새해부터 2배?",
+    "hi": "입력 1.5달러",
+    "count": false
+   },
+   "summary": "구글이 제미나이 3.8 플래시와 3.6 플래시의 API 유료 요금을 1월 1일부터 두 배로 올렸습니다. 입력은 100만 토큰당 0.75달러에서 1.5달러, 출력은 3.75달러에서 7.5달러이고 배치 요금도 같은 비율로 올랐습니다. 무료 등급과 플래시 라이트 모델 요금은 요금 문서에 변동이 없습니다.",
+   "keywords": [
+    "제미나이",
+    "AI요금"
+   ]
+  },
+  {
+   "region": "리버 AI 새 모델",
+   "short": "4명이 60일, 2.66조 파라미터",
+   "headline": "4명이 60일\n2.66조\n파라미터 공개",
+   "ill": {
+    "kind": "number",
+    "value": 4,
+    "suffix": "명",
+    "label": "약 60일 만에 2.66조 파라미터 (회사 발표)"
+   },
+   "icon": [
+    "Water wave",
+    "Brain",
+    "Robot"
+   ],
+   "motion": "bob",
+   "stat1": "750만 달러",
+   "stat1_label": "학습 비용 추산 · GB300 2,304장 (회사 발표)",
+   "stat2": "100만",
+   "stat2_label": "컨텍스트 토큰 · 토큰당 활성 528억",
+   "source": "River AI 공식 발표 (12/31) · Implicator",
+   "hook": {
+    "q": "4명이 60일에\n2.66조 모델?",
+    "hi": "750만 달러로",
+    "count": false
+   },
+   "summary": "전 xAI 공동창업자 이고르 바부슈킨이 이끄는 리버 AI가 12월 31일 오픈 웨이트 모델 리버-1-베이스를 공개했습니다. 회사 설명으로는 4명이 약 60일 만에 엔비디아 GB300 2,304장으로 15.42조 토큰을 학습했고 총 2.66조 파라미터에 토큰당 활성 528억, 컨텍스트 100만 토큰이며 학습 비용은 약 750만 달러로 추산했습니다. 라이선스는 파생 모델 이름에 River를 넣으면 상업 이용도 허용하고, 딥시크 V4 프로 베이스보다 코딩·수학이 앞선다는 수치는 회사 자체 평가입니다.",
+   "keywords": [
+    "리버AI",
+    "오픈웨이트"
+   ]
+  },
+  {
+   "region": "유럽 은행 보안",
+   "short": "유럽 은행 18곳 온라인 제한",
+   "headline": "유럽 은행 18곳\n온라인 서비스\n제한",
+   "ill": {
+    "kind": "number",
+    "value": 18,
+    "suffix": "곳",
+    "label": "2주 새 온라인 서비스 제한한 유럽 은행 (The Record)"
+   },
+   "icon": [
+    "Bank",
+    "Locked"
+   ],
+   "motion": "pulse",
+   "stat1": "500만 명",
+   "stat1_label": "이탈리아 CSE 고객, 크리스마스 공격 뒤 접속 차단",
+   "stat2": "1,422건",
+   "stat2_label": "이탈리아 10/1~12/28 사이버 사고 (전년 137건)",
+   "source": "The Record (12/31) · Newsweek",
+   "hook": {
+    "q": "유럽 은행 18곳\n왜 문 닫았나?",
+    "hi": "사고 1,422건",
+    "count": false
+   },
+   "summary": "The Record에 따르면 유럽 6개국 은행 최소 18곳이 최근 2주 사이 온라인 서비스를 제한했습니다. 이탈리아에서 은행 223곳의 IT를 맡는 CSE는 크리스마스 사이버 공격으로 고객 약 500만 명의 온라인 뱅킹이 막혔다고 확인했고, 점검을 위해 1월 4일 월요일 아침까지 온라인 서비스를 중단합니다. 이탈리아 정부는 10월 1일부터 12월 28일까지 사이버 사고 1,422건을 기록해 전년 같은 기간 137건에서 크게 늘었다며, 증가의 원인을 인공지능, 특히 에이전트형 AI의 사용으로 봤습니다.",
+   "keywords": [
+    "사이버보안",
+    "유럽은행"
+   ]
+  }
+ ],
+ "ai": {
+  "company": "YapShelf",
+  "short": "AI 대화 내 PC에 모아 검색",
+  "headline": "챗GPT·클로드\n대화 기록\n내 PC에서 검색",
+  "point1": "챗GPT·클로드·제미나이 등 7곳 대화를 저장·검색",
+  "point1_sub": "무료 크롬 확장 · 오픈소스(GPL-3.0) · 계정 없음 · 자료는 내 브라우저와 지정 폴더에만",
+  "point2": "지난 AI 대화를 다시 찾을 때 쓰면 됩니다.",
+  "point2_sub": "메모·마크다운/PDF/워드 내보내기 · 저장 폴더는 암호화되지 않으니 비공개로 관리",
+  "verdict": "써먹기",
+  "source": "Product Hunt (1/1 집계) · GitHub pranaybathini/yapshelf",
+  "icon": [
+   "Bookmark tabs",
+   "Card index",
+   "Magnifying glass tilted right"
+  ]
+ },
+ "market": {
+  "date_label": "12/31 마감 · 주간 정리 (1/1 휴장)",
+  "headline": "연말 마지막 주\n나스닥\n주간 −2.8%",
+  "rows": [
+   {
+    "name": "나스닥",
+    "value": 24493.17,
+    "pct": -0.96
+   },
+   {
+    "name": "앤트로픽",
+    "value": 144.7,
+    "pct": -5.65
+   },
+   {
+    "name": "엔비디아",
+    "value": 134.85,
+    "pct": -1.33
+   }
+  ],
+  "note": "AP: 나스닥 주간 −2.8%, 2026년 연간 +5.4% · 1월 1일 휴장, 다음 거래일 1/4(월)",
+  "icon": [
+   "Chart decreasing",
+   "Calendar"
+  ]
+ },
+ "oneliner": "유료 AI는 오르고\n공개 모델은 커진다\n내 AI 청구서는\n내가 계산한다",
+ "scripts": [
+  "제미나이 플래시가 새해부터 2배? 입력 1.5달러. 오늘 AI, 핵심만 정리.",
+  "구글이 제미나이 3.8·3.6 플래시 API 값을 1월 1일부터 2배로. 무료 등급은 그대로입니다.",
+  "리버 AI 4명이 60일 만에 만든 2.66조 파라미터 모델을 공개했습니다. 상업 이용도 됩니다.",
+  "유럽 은행 18곳이 2주 새 온라인 서비스 제한. 이탈리아 정부는 사이버 사고 급증의 원인으로 AI를 꼽았습니다.",
+  "무료 크롬 확장 얍셸프. 챗GPT·클로드·제미나이 대화를 내 PC에 모아 검색. 지난 AI 대화를 다시 찾을 때 쓰면 됩니다.",
+  "나스닥 0.96, 앤트로픽 5.65, 엔비디아 1.33퍼센트 하락. 나스닥은 마지막 주 2.8퍼센트 하락.",
+  "오늘의 한 줄. 유료 AI는 오르고 공개 모델은 커집니다. 내 AI 청구서는 내가 계산합니다. AI 요금이 오르면 여러분은 어디서 아끼시겠어요? 댓글로 남겨 주세요. 내일도 보려면 팔로우."
+ ],
+ "shorts_to_build": [],
+ "recent_icons": [
+  "Desktop computer",
+  "Brain",
+  "Shield",
+  "Studio microphone",
+  "Chart decreasing",
+  "Telephone receiver",
+  "Rocket",
+  "Locked with key",
+  "Framed picture",
+  "Mechanical arm",
+  "Microphone",
+  "Scroll",
+  "Clapper board",
+  "Dollar banknote",
+  "Mobile phone",
+  "Laptop",
+  "Cloud",
+  "Hammer and wrench",
+  "Money with wings",
+  "Credit card",
+  "Computer disk",
+  "Key",
+  "Toolbox",
+  "Coin",
+  "Memo",
+  "Books",
+  "Card file box",
+  "Musical notes"
+ ],
+ "voice_id": "tc_68d4b115f0486108a7eefb37",
+ "no_countup": true
+}
